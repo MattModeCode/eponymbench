@@ -134,10 +134,10 @@ def test_a_new_system_is_one_file(tmp_path, monkeypatch):
 
 
 def test_every_result_quoted_in_prose_is_in_the_report():
-    report = (ROOT / "reports" / "results.md").read_text()
+    reported = set(re.findall(r"\d+\.\d+", (ROOT / "reports" / "results.md").read_text()))
     for name in ("README.md", "docs/writeup.md"):
-        for number in re.findall(r"\d+\.\d(?=%| points)", (ROOT / name).read_text()):
-            assert number in report, f"{name} quotes {number}, which the report does not contain"
+        quoted = set(re.findall(r"\d+\.\d+(?=%| points)", (ROOT / name).read_text()))
+        assert quoted and not quoted - reported, f"{name} quotes {quoted - reported}"
 
 
 def test_marked_copy_maps_back_to_the_original_note():
