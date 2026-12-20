@@ -1,0 +1,145 @@
+"""LoRA fine-tuning on the train split. Resumes from the last checkpoint.
+
+python -m eponymbench.train qwen_lora
+"""
+
+import argparse
+import json
+import random
+import shutil
+import time
+
+import torch
+from peft import LoraConfig, PeftModel, TaskType, get_peft_model, prepare_model_for_kbit_training
+
+from . import load_config, score
+from .cli import BENCHMARK
+from .generate import read_jsonl
+from .tagger import CHECKPOINTS, LABELS, encode, load_base, make_predict
+
+
+def example(tokenizer, note, repeat_input):
+    ids, start, offsets = encode(tokenizer, note["text"], repeat_input)
+    labels = [-100] * start
+    for begin, end in offsets:
+        if begin == end:  # special tokens
+            labels.append(-100)
+            continue
+        hit = [s["label"] for s in note["spans"] if s["start"] < end and s["end"] > begin]
+        labels.append(LABELS.index(hit[0] if hit else "OTHER"))
+    return ids, labels
+
+
+def collate(batch, pad_id, device):
+    width = max(len(ids) for ids, _ in batch)
+    ids = torch.tensor([i + [pad_id] * (width - len(i)) for i, _ in batch], device=device)
+    labels = torch.tensor([y + [-100] * (width - len(y)) for _, y in batch], device=device)
+    lengths = torch.tensor([len(i) for i, _ in batch], device=device)
+    mask = (torch.arange(width, device=device)[None] < lengths[:, None]).long()
+    return dict(input_ids=ids, attention_mask=mask, labels=labels)
+
+
+def validate(tokenizer, model, spec, notes):
+    predict = make_predict(tokenizer, model, spec)
+    rows = score.collect(notes, {n["id"]: predict(n["text"]) for n in notes})
+    model.train()
+    return {
+        kind: score.rate([r for r in rows if r["kind"] == kind], 0.5)
+        for kind in (score.LEAK, score.OVER)
+    }
+
+
+def save(folder, model, optimizer, step):
+    """Write to a side folder first, so a session killed mid-save keeps the previous checkpoint."""
+    partial = folder.with_name("partial")
+    shutil.rmtree(partial, ignore_errors=True)
+    model.save_pretrained(partial)
+    torch.save(dict(optimizer=optimizer.state_dict(), step=step), partial / "state.pt")
+    shutil.rmtree(folder, ignore_errors=True)
+    partial.rename(folder)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("key", help="model key in config.yaml")
+    parser.add_argument("--max-steps", type=int, help="stop early, for a smoke test")
+    args = parser.parse_args()
+    config = load_config()
+    spec, settings = config["models"][args.key], config["training"]
+    torch.manual_seed(config["seed"])
+    folder = CHECKPOINTS / args.key
+    last = folder / "last"
+
+    tokenizer, model = load_base(spec)
+    if spec["four_bit"]:
+        model = prepare_model_for_kbit_training(
+            model, activation_checkpointing_kwargs={"use_reentrant": False}
+        )
+    if last.exists():
+        model = PeftModel.from_pretrained(model, last, is_trainable=True)
+    else:
+        lora = LoraConfig(
+            task_type=TaskType.TOKEN_CLS,
+            r=settings["lora_rank"],
+            lora_alpha=settings["lora_alpha"],
+            lora_dropout=settings["lora_dropout"],
+            target_modules=spec["lora_targets"],
+        )
+        model = get_peft_model(model, lora)
+    model.print_trainable_parameters()
+
+    trainable = [p for p in model.parameters() if p.requires_grad]
+    optimizer = torch.optim.AdamW(trainable, lr=spec["learning_rate"], weight_decay=0.01)
+    step = 0
+    if last.exists():
+        state = torch.load(last / "state.pt", map_location=model.device)
+        optimizer.load_state_dict(state["optimizer"])
+        step = state["step"]
+        print(f"Resuming at step {step}")
+
+    notes = read_jsonl(BENCHMARK / "train.jsonl")
+    validation = read_jsonl(BENCHMARK / "validation.jsonl")
+    examples = [example(tokenizer, n, spec["repeat_input"]) for n in notes]
+    size = settings["batch_size"]
+    per_epoch = len(examples) // size
+    total = min(per_epoch * spec["epochs"], args.max_steps or 10**9)
+    order = []
+    for epoch in range(spec["epochs"]):  # the whole schedule is fixed, so a resume is exact
+        index = list(range(len(examples)))
+        random.Random(f"{config['seed']}:{epoch}").shuffle(index)
+        order += [index[i * size : (i + 1) * size] for i in range(per_epoch)]
+
+    model.train()
+    started, log = time.time(), open(CHECKPOINTS / f"{args.key}.log", "a")
+    while step < total:
+        rate = spec["learning_rate"] * min((step + 1) / 30, 1 - 0.9 * step / total)
+        for group in optimizer.param_groups:
+            group["lr"] = rate
+        batch = collate([examples[i] for i in order[step]], tokenizer.pad_token_id, model.device)
+        loss = model(**batch).loss
+        loss.backward()
+        torch.nn.utils.clip_grad_norm_(trainable, 1.0)
+        optimizer.step()
+        optimizer.zero_grad()
+        step += 1
+        record = None
+        if step % per_epoch == 0 or step == total:
+            record = dict(step=step, loss=loss.item(), validation=validate(
+                tokenizer, model, spec, validation))  # fmt: skip
+        elif step % 10 == 0:
+            record = dict(step=step, loss=loss.item(), minutes=(time.time() - started) / 60)
+        if record:
+            print(record, flush=True)
+            log.write(json.dumps(record) + "\n")
+            log.flush()
+        if step % settings["checkpoint_every"] == 0:
+            save(last, model, optimizer, step)
+
+    shutil.rmtree(folder / "final", ignore_errors=True)
+    model.save_pretrained(folder / "final")
+    print(f"Saved {folder / 'final'}")
+
+
+if __name__ == "__main__":
+    CHECKPOINTS.mkdir(exist_ok=True)
+    main()

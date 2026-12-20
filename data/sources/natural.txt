@@ -1,0 +1,104 @@
+# Free-form notes, separated by lines of dashes. Not generated from the frames in templates.py.
+# [N:x] target surname used for a person, [C:x] target eponym used for a condition,
+# [P:x] incidental person. One target eponym per note, all from the test split.
+54F w/ hx [C:graves] s/p RAI 2016, now on levothyroxine 112 mcg. TSH 2.1 last month. No tremor, no heat intolerance. Wants to know if she still needs yearly eye exams. Told her yes given prior orbitopathy.
+----
+Pt is [P:Linda] [N:Graves], 54F, levothyroxine 112 mcg daily. TSH 2.1 last month. She wants to know if she still needs yearly eye exams.
+----
+ENDO CONSULT
+Reason: thyrotoxicosis in pregnancy
+TRAb strongly positive, diffuse uptake not done (pregnant). This is [C:Graves'] rather than gestational thyrotoxicosis. Start PTU, recheck in 2 wks. Spoke w/ [N:Graves] from OB who will arrange growth scans.
+----
+Spoke to the pharmacy re [N:Graves] - they had the old address on file. Corrected. Methimazole will go out tomorrow by courier.
+----
+thyroid u/s: enlarged, heterogeneous, markedly increased vascularity. in keeping with known [C:Graves]. no discrete nodule.
+----
+EGD 3/14: salmon-coloured mucosa 4 cm above GEJ, biopsied x8. Path back today - intestinal metaplasia, no dysplasia. So this is [C:Barrett's], long segment. PPI bid, repeat scope in 3 yrs.
+----
+[N:BARRETT], [P:THOMAS] - EGD 3/14. Path back today, no dysplasia. Pt informed by phone. Repeat scope in 3 yrs.
+----
+Hi Dr. [P:Okafor], it's [P:Tom] [N:Barrett]. I got the letter about my [C:Barrett's] and I'm confused about whether I need the burning procedure or just the pills. Can someone call me after 4? Thanks
+----
+Surveillance list, GI: 11 pts due this quarter. 7 [C:Barrett], 3 post-polypectomy, 1 FAP. Two declined.
+----
+6 yo boy for enzyme infusion #41. Coarse facies, hepatosplenomegaly stable, hearing aids both sides. Mom says he is more tired this week. [C:Hunter] clinic at the children's hospital wants a repeat echo before the next visit.
+----
+6 yo boy for infusion #41, here with mom. [N:Hunter] family has moved, new number in the chart. Mom says he is more tired this week. Echo before next visit.
+----
+Genetics: IDS variant confirmed hemizygous, consistent with MPS II ([C:Hunter]). Mother is an obligate carrier. Recurrence risk discussed at length with both parents.
+----
+ortho f/u. R knee swelling behind the joint x 3 wks, worse w stairs. no calf pain, d-dimer neg. u/s shows popliteal collection = [C:baker's]. ice, nsaids, reassess 6 wks, aspirate if no better
+----
+ortho f/u. [N:baker] here for R knee, swelling x 3 wks, worse w stairs. no calf pain, d-dimer neg. ice, nsaids, reassess 6 wks
+----
+Ruptured [C:Baker] can look just like a DVT, so we scanned the leg first. No clot. Explained this to Mrs [N:Baker], who was relieved.
+----
+Discharge call, day 2. Spoke with husband, [P:Glen] [N:Baker]. Dressing dry, taking the antibiotics, no fever. Reminded him about the suture appointment on Friday.
+----
+20-wk anatomy scan: clenched hands, rocker-bottom feet, VSD, choroid plexus cysts. Findings raise concern for trisomy 18 ([C:Edwards]). Amniocentesis offered and accepted.
+----
+20-wk anatomy scan normal. Pt ([P:Dana] [N:Edwards]) given photos. Next visit 24 wks for glucose screen.
+----
+NICU family meeting. Present: both parents, [N:Edwards] (social work), palliative care, chaplain. Karyotype confirms [C:Edwards]. Parents asked for comfort-focused care and time at home if possible.
+----
+Derm: abrupt tender plaques on arms + neck, fever 38.9, WBC 17 w/ left shift, started 5 days after G-CSF. Bx: dense neutrophilic infiltrate, no vasculitis. Classic [C:Sweet]. Pred 40 and it should melt away.
+----
+Derm: new plaques on arms + neck, bx taken. Will phone [N:Sweet] with the result, best number is the mobile. Pred 40 in the meantime.
+----
+Heme/onc progress: AML d+12. New fever and tender nodules. ID and derm both by. Derm favours [C:Sweet's] over leukemia cutis; bx pending.
+----
+Seen at bedside w/ medical student. Na 124, K 6.1, BP 88/50, tanned creases. Cortisol 41. This is [C:Addison's] until proven otherwise, hydrocortisone 100 IV given.
+----
+Seen at bedside w/ medical student. [N:Addison] says the new tablets upset his stomach. Switched to EC. Na 138, K 4.1, BP 122/70.
+----
+Sick day rules reviewed: double the hydrocortisone for fever, injection kit if vomiting. She wears a bracelet that says [C:ADDISON]. Partner [P:Kim] can give the injection.
+----
+Psych intake. Father and paternal aunt both had [C:Huntington], father died at 52. She is 29, asymptomatic, undecided on testing. Not suicidal. Referred to genetic counselling.
+----
+Psych intake. Referred by school counsellor [N:Huntington]. 16 yo, low mood since September, not suicidal, sleeping 4-5 h. Parents aware she is here.
+----
+neuro: chorea worse, dropped 6 kg, choking on liquids x2. CAG 46. [C:huntington] stage 3. SLP + dietitian + start tetrabenazine 12.5
+----
+MOHS: 1.4 cm firm violaceous nodule L cheek, CK20+ TTF1-. [C:Merkel]. SLNB booked, rad onc aware. PET before clinic.
+----
+MOHS: BCC L cheek cleared in 2 stages. Closure by [N:Merkel], no complications. Sutures out 7 days.
+----
+Tumour board: case 3, 71M, [C:Merkel] w one positive node. Plan adjuvant RT, discuss avelumab if it recurs. Case 4 deferred.
+----
+Fertility: azoospermia x2, FSH 28, T 6.2, testes 4 mL. Karyotype 47,XXY. Explained what [C:Klinefelter] means and that micro-TESE is an option. Gave him time, will rebook in 2 wks.
+----
+Fertility: azoospermia x2, karyotype pending. Couple seen by [N:Klinefelter] NP today, will rebook in 2 wks once results are in.
+----
+Nephro: proteinuria 1.1 g, burning feet since childhood, angiokeratomas on trunk. a-Gal A undetectable. So it is [C:Fabry], and his brother needs testing too. ERT referral sent.
+----
+Nephro: proteinuria 1.1 g, unchanged. [N:Fabry] would rather not have a biopsy yet. Repeat ACR in 3 mo, on max ACEi.
+----
+Dialysis unit handover - chair 4 [P:Osei], access ok. chair 5 [N:Fabry], cramps at hour 3, UF reduced. chair 6 empty.
+----
+Hematology: factor IX 3%. Bleeding after dental extraction stopped with recombinant IX. Same thing as his grandfather, who was told he had [C:Christmas] back in the sixties.
+----
+Hematology: dental extraction went fine. Mr [N:Christmas] given written advice, call us if bleeding restarts.
+----
+ibd nurse line: [C:crohns] flare, 8-10 BMs/day, some blood, temp 37.9. last infliximab 6 wks ago. d/w GI on call - bring infusion fwd, stool cx + c diff, CRP
+----
+ibd nurse line: [N:crohn] called re infusion time. moved to thursday 0900. no new sx
+----
+MRE: 12 cm of terminal ileal thickening w/ comb sign, no abscess. Most in keeping w/ active [C:Crohn]. Copy of report to Dr [P:Lindqvist].
+----
+Rheum: fingers go white then blue in the cold, no ulcers, ANA neg, nailfolds normal. Primary [C:Raynaud]. Gloves, stop smoking, nifedipine if winter is bad.
+----
+Rheum: ANA neg, nailfolds normal. [N:Raynaud] rang to cancel, has the flu. Rebooked for the 9th.
+----
+ALP 410, GGT normal, skull film w/ cotton wool change. [C:Paget's]. Zoledronate 5 mg x1 today, tolerated ok.
+----
+Admitting: [N:Paget]. Covering overnight: [P:Desai]. ALP 410, GGT normal, cause not clear yet. Full bloods sent.
+----
+Spleen 18 cm, plt 61, bone pain in both hips. Glucocerebrosidase low, GBA N370S homozygous. Type 1 [C:Gaucher]; start imiglucerase q2wk. Dr [N:Gaucher] from metabolics to follow.
+----
+Ophtho: VA 20/200 OU, flecks throughout posterior pole, dark choroid on FA. ABCA4 biallelic. Fits [C:Stargardt]. Avoid vitamin A supplements. Low vision referral.
+----
+Ophtho: VA 20/25 OU, healthy maculae. [N:Stargardt] will need new glasses and nothing else. See in 2 yrs.
+----
+Barium swallow: posterior pouch at C5-6, 3 cm, retains contrast. This would be a [C:Zenker]. Explains the regurgitation and the halitosis. ENT to see re stapling.
+----
+Barium swallow normal. ENT ([N:Zenker]) to see re globus. Reassured, no red flags.

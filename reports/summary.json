@@ -1,0 +1,62 @@
+{
+  "encoder_lora": {
+    "natural": {
+      "leak": 0.08,
+      "over_scrub": 0.3
+    },
+    "test": {
+      "leak": 0.003968253968253968,
+      "over_scrub": 0.023809523809523808
+    }
+  },
+  "presidio": {
+    "natural": {
+      "leak": 0.24,
+      "over_scrub": 0.6666666666666666
+    },
+    "test": {
+      "leak": 0.07142857142857142,
+      "over_scrub": 0.8015873015873016
+    }
+  },
+  "presidio_lexicon": {
+    "natural": {
+      "leak": 0.24,
+      "over_scrub": 0.6666666666666666
+    },
+    "test": {
+      "leak": 0.07142857142857142,
+      "over_scrub": 0.49603174603174605
+    }
+  },
+  "roberta_i2b2": {
+    "natural": {
+      "leak": 0.08,
+      "over_scrub": 0.2
+    },
+    "test": {
+      "leak": 0.08333333333333333,
+      "over_scrub": 0.28174603174603174
+    }
+  },
+  "stanford": {
+    "natural": {
+      "leak": 0.28,
+      "over_scrub": 0.13333333333333333
+    },
+    "test": {
+      "leak": 0.25793650793650796,
+      "over_scrub": 0.13095238095238096
+    }
+  },
+  "stanford_lexicon": {
+    "natural": {
+      "leak": 0.28,
+      "over_scrub": 0.13333333333333333
+    },
+    "test": {
+      "leak": 0.25793650793650796,
+      "over_scrub": 0.10714285714285714
+    }
+  }
+}

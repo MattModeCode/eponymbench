@@ -1,0 +1,43 @@
+seed: 20261219
+
+# Eponyms per surname-frequency stratum (20 each) held out from training. The rest are train.
+eponyms_per_stratum: {test: 6, validation: 3}
+
+bootstrap_samples: 10000
+
+# A mention counts as redacted when its score reaches the threshold.
+default_threshold: 0.5
+# The deployment policy picks, on validation notes, the threshold with the least over-scrubbing
+# among those that keep the leak rate at or below this limit.
+max_leak: 0.01
+
+models:
+  stanford:
+    name: StanfordAIMI/stanford-deidentifier-base
+    revision: 661b9c1c717d3165512d440abc3700c386aefab6
+  roberta_i2b2:
+    name: obi/deid_roberta_i2b2
+    revision: 78f2152eb93ddd817290ce8dbe46f1a6685e09fc
+  privacy_filter:
+    name: openai/privacy-filter
+    revision: 7ffa9a043d54d1be65afb281eddf0ffbe629385b
+  # Fine-tuned on the train split by train.py. `repeat_input` shows a causal model the note twice
+  # and labels the second copy, so that every word is labelled with the whole note already read.
+  qwen_lora:
+    name: Qwen/Qwen3-4B
+    revision: 1cfa9a7208912126459214e8b04321603b3df60c
+    four_bit: true
+    repeat_input: true
+    lora_targets: [q_proj, k_proj, v_proj, o_proj]
+    learning_rate: 1.0e-4
+    epochs: 2
+  encoder_lora:
+    name: StanfordAIMI/stanford-deidentifier-base
+    revision: 661b9c1c717d3165512d440abc3700c386aefab6
+    four_bit: false
+    repeat_input: false
+    lora_targets: [query, key, value, dense]
+    learning_rate: 5.0e-4
+    epochs: 4
+
+training: {lora_rank: 16, lora_alpha: 32, lora_dropout: 0.05, batch_size: 4, checkpoint_every: 50}

@@ -1,0 +1,61 @@
+eponym,head,also,sex,mesh_id,mesh_heading,census_count,stratum,control,control_count
+Graves,disease,word,,D006111,Graves Disease,84179,common,Mckinney,83616
+Bell,palsy,word,,D020330,Bell Palsy,220599,common,Jenkins,222653
+Wilson,disease,given,,D006527,Hepatolenticular Degeneration,801882,common,Anderson,784404
+Turner,syndrome,surname,F,D014424,Turner Syndrome,348627,common,Diaz,347636
+Barrett,esophagus,given,,D001471,Barrett Esophagus,100104,common,Navarro,99807
+Bowen,disease,surname,,D001913,Bowen's Disease,78822,common,Paul,78256
+Gilbert,syndrome,given,,D005878,Gilbert Disease,114940,common,Sims,113374
+Lynch,syndrome,surname,,D003123,"Colorectal Neoplasms, Hereditary Nonpolyposis",117708,common,Dominguez,119304
+Gardner,syndrome,surname,,D005736,Gardner Syndrome,142894,common,Nichols,145584
+Williams,syndrome,surname,,D018980,Williams Syndrome,1625252,common,Jones,1425470
+Hunter,syndrome,word,M,D016532,Mucopolysaccharidosis II,162440,common,Simpson,163181
+Hansen,disease,surname,,D007918,Leprosy,137977,common,Vazquez,138322
+Baker,cyst,word,,D011151,Popliteal Cyst,419586,common,Adams,427865
+Morton,neuroma,given,,D000070607,Morton Neuroma,59213,common,Trevino,59882
+Edwards,syndrome,surname,,D000073842,Trisomy 18 Syndrome,332423,common,Cruz,334201
+Berger,disease,surname,,D005922,"Glomerulonephritis, IGA",43851,common,Chung,43110
+Sweet,syndrome,word,,D016463,Sweet Syndrome,30051,common,Mcallister,29544
+Best,disease,word,,D057826,Vitelliform Macular Dystrophy,37923,common,Dodson,37566
+Horner,syndrome,surname,,D006732,Horner Syndrome,23881,common,Mcghee,23461
+Kennedy,disease,given,M,D055534,"Bulbo-Spinal Atrophy, X-Linked",176865,common,Vargas,173835
+Parkinson,disease,surname,,D010300,Parkinson Disease,9767,uncommon,Mancuso,9711
+Addison,disease,given,,D000224,Addison Disease,18169,uncommon,Longoria,17818
+Cushing,syndrome,surname,,D003480,Cushing Syndrome,6480,uncommon,Sauls,6490
+Huntington,disease,surname,,D006816,Huntington Disease,7306,uncommon,Bobbitt,7230
+Hashimoto,disease,surname,,D050031,Hashimoto Disease,2694,uncommon,Millington,2741
+Kawasaki,disease,surname,,D009080,Mucocutaneous Lymph Node Syndrome,1235,uncommon,Hartranft,1252
+Down,syndrome,word,,D004314,Down Syndrome,1112,uncommon,Malchow,1120
+Still,disease,word,,D016706,"Still's Disease, Adult-Onset",12354,uncommon,Foust,12366
+Whipple,disease,surname,,D008061,Whipple Disease,13850,uncommon,Estrella,13758
+Merkel,cell carcinoma,surname,,D015266,"Carcinoma, Merkel Cell",6991,uncommon,Woodley,6982
+Noonan,syndrome,surname,,D009634,Noonan Syndrome,13286,uncommon,Gilliland,13351
+Klinefelter,syndrome,surname,M,D007713,Klinefelter Syndrome,1273,uncommon,Lafata,1269
+Conn,syndrome,surname,,D006929,Hyperaldosteronism,15089,uncommon,Boles,14946
+Usher,syndrome,word,,D052245,Usher Syndromes,7477,uncommon,Peeples,7499
+Castleman,disease,surname,,D005871,Castleman Disease,3025,uncommon,Duplessis,3044
+Fabry,disease,surname,,D000795,Fabry Disease,1217,uncommon,Tozzi,1199
+Sjogren,syndrome,surname,,D012859,Sjogren's Syndrome,1011,uncommon,Hershkowitz,1021
+Pick,disease,word,,D020774,Pick Disease of the Brain,3442,uncommon,Davie,3407
+Coats,disease,word,,D058456,Retinal Telangiectasis,15943,uncommon,Parham,15846
+Christmas,disease,word,,D002836,Hemophilia B,5599,uncommon,Arambula,5668
+Crohn,disease,surname,,D003424,Crohn Disease,251,rare,Mcilvoy,256
+Hodgkin,lymphoma,surname,,D006689,Hodgkin Disease,593,rare,Lisby,591
+Raynaud,disease,surname,,D011928,Raynaud Disease,132,rare,Vandis,130
+Paget,disease,surname,,D010001,Osteitis Deformans,874,rare,Hergert,883
+Gaucher,disease,surname,,D005776,Gaucher Disease,455,rare,Udoh,462
+Pompe,disease,surname,,D006009,Glycogen Storage Disease Type II,148,rare,Heisley,146
+Burkitt,lymphoma,surname,,D002051,Burkitt Lymphoma,501,rare,Zirkelbach,494
+Wilms,tumor,surname,,D009396,Wilms Tumor,820,rare,Bouman,815
+Goodpasture,syndrome,surname,,D019867,Anti-Glomerular Basement Membrane Disease,839,rare,Santella,839
+Stargardt,disease,surname,,D000080362,Stargardt Disease,169,rare,Pomykal,168
+Chagas,disease,surname,,D014355,Chagas Disease,275,rare,Schwehr,274
+Gitelman,syndrome,surname,,D053579,Gitelman Syndrome,278,rare,Ringwelski,275
+Adie,syndrome,surname,,D000270,Adie Syndrome,301,rare,Vansomeren,296
+Tietze,syndrome,surname,,D013991,Tietze's Syndrome,406,rare,Joanis,407
+Kikuchi,disease,surname,,D020042,Histiocytic Necrotizing Lymphadenitis,960,rare,Loeser,941
+Meckel,diverticulum,surname,,D008467,Meckel Diverticulum,460,rare,Housand,466
+Colles,fracture,surname,,D003100,Colles' Fracture,113,rare,Jungmeyer,114
+Zenker,diverticulum,surname,,D016672,Zenker Diverticulum,682,rare,Ybarbo,687
+Wernicke,encephalopathy,surname,,D014899,Wernicke Encephalopathy,298,rare,Leanna,296
+Eisenmenger,syndrome,surname,,D004541,Eisenmenger Complex,627,rare,Koirala,624
