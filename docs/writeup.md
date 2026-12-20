@@ -1,5 +1,7 @@
 # Mr. Graves has Graves disease
 
+This is version 1. [Version 2](writeup_v2.md) tests more clashes, every identifier and real notes.
+
 A clinical de-identifier must delete the patient and keep the diagnosis. When both are the same word,
 a tool can fail in two ways: it can leave a patient's surname in the record, or it can erase what the
 patient has. EponymBench measures both failures on the same 60 words.

@@ -37,6 +37,28 @@ def word_spans(text, offsets, probabilities, id2label, outside="O"):
     return spans
 
 
+def in_pieces(tokenizer, predict, limit=500):
+    """Let an encoder that reads 512 tokens handle longer notes, cut at a sentence or line end."""
+
+    def whole(text):
+        spans, start = [], 0
+        while True:
+            rest = text[start:]
+            offsets = tokenizer(rest, return_offsets_mapping=True, add_special_tokens=False)
+            offsets = offsets["offset_mapping"]
+            if len(offsets) > limit:
+                room = rest[: offsets[limit][0]]
+                cuts = [m.end() for m in re.finditer(r"[.?!]\s+|\n+", room)]
+                cuts = cuts or [m.end() for m in re.finditer(r"\s+", room)] or [len(room)]
+                rest = rest[: cuts[-1]]
+            spans += [s._replace(start=s.start + start, end=s.end + start) for s in predict(rest)]
+            start += len(rest)
+            if start >= len(text):
+                return spans
+
+    return whole
+
+
 def load_token_classifier(key):
     spec = load_config()["models"][key]
     tokenizer = AutoTokenizer.from_pretrained(spec["name"], revision=spec["revision"])
@@ -52,4 +74,4 @@ def load_token_classifier(key):
         logits = model(**batch.to(model.device)).logits[0]
         return word_spans(text, offsets, logits.softmax(-1).tolist(), model.config.id2label)
 
-    return predict
+    return in_pieces(tokenizer, predict)

@@ -1,0 +1,564 @@
+{"id": "case-PMC10024541-0", "spans": [[0, 2, "B-private_person", 0.9993], [4, 11, "E-private_person", 0.9996]]}
+{"id": "case-PMC10140541-0", "spans": []}
+{"id": "case-PMC10149425-0", "spans": [[0, 2, "B-private_person", 0.9983], [4, 7, "I-private_person", 0.9947], [8, 11, "I-private_person", 0.9999], [13, 20, "I-private_person", 1.0]]}
+{"id": "case-PMC10154735-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 13, "I-private_person", 1.0], [589, 591, "B-private_person", 1.0], [593, 602, "I-private_person", 1.0]]}
+{"id": "case-PMC10183249-0", "spans": []}
+{"id": "case-PMC10199422-0", "spans": [[44, 46, "B-private_person", 0.9358], [48, 54, "E-private_person", 0.9568], [413, 420, "B-private_date", 0.0034], [421, 422, "E-private_date", 0.0122]]}
+{"id": "case-PMC10205987-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 11, "I-private_person", 1.0], [884, 888, "I-private_person", 0.0012], [889, 896, "E-private_person", 0.0012]]}
+{"id": "case-PMC10247318-0", "spans": [[7, 9, "B-private_person", 0.8951], [11, 16, "E-private_person", 0.8688]]}
+{"id": "case-PMC10258656-0", "spans": []}
+{"id": "case-PMC10276951-0", "spans": [[38, 40, "B-private_person", 1.0], [42, 47, "I-private_person", 1.0], [90, 91, "B-private_date", 0.2314], [92, 96, "I-private_date", 0.3918], [97, 102, "E-private_date", 0.3325]]}
+{"id": "case-PMC10354683-0", "spans": [[7, 9, "B-private_person", 0.8906], [11, 17, "E-private_person", 0.9521], [38, 45, "E-private_person", 0.007], [271, 276, "B-private_person", 0.0029], [306, 311, "B-private_person", 0.0014]]}
+{"id": "case-PMC10361842-0", "spans": []}
+{"id": "case-PMC10405024-0", "spans": []}
+{"id": "case-PMC10469719-0", "spans": []}
+{"id": "case-PMC10500351-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "I-private_person", 1.0]]}
+{"id": "case-PMC10517882-0", "spans": [[7, 9, "B-private_person", 0.9999], [11, 18, "E-private_person", 1.0], [808, 815, "I-private_person", 0.0018], [837, 851, "I-private_email", 1.0], [852, 859, "I-private_email", 1.0], [860, 863, "E-private_email", 1.0], [867, 870, "B-private_phone", 1.0], [871, 874, "I-private_phone", 1.0], [875, 879, "E-private_phone", 1.0]]}
+{"id": "case-PMC10540710-0", "spans": []}
+{"id": "case-PMC10568303-0", "spans": []}
+{"id": "case-PMC10624456-0", "spans": [[0, 8, "B-private_person", 0.0018], [50, 64, "E-private_person", 0.0196], [91, 99, "E-private_person", 0.0052], [217, 231, "B-private_person", 0.0032]]}
+{"id": "case-PMC10640781-0", "spans": []}
+{"id": "case-PMC10673517-0", "spans": [[248, 258, "B-private_person", 0.0116], [259, 268, "I-private_person", 0.0061], [486, 488, "B-private_person", 0.9999], [490, 497, "I-private_person", 0.9996], [536, 545, "B-private_person", 0.0019]]}
+{"id": "case-PMC10688261-0", "spans": [[0, 2, "B-private_person", 0.9974], [3, 10, "I-private_person", 0.998], [11, 16, "E-private_person", 0.0999]]}
+{"id": "case-PMC10784759-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 8, "E-private_person", 1.0], [699, 703, "S-private_person", 0.0039], [753, 755, "B-private_date", 0.0021]]}
+{"id": "case-PMC10799339-0", "spans": [[337, 339, "B-private_person", 1.0], [341, 347, "I-private_person", 1.0]]}
+{"id": "case-PMC10860332-0", "spans": [[648, 650, "B-private_person", 0.7719], [652, 658, "E-private_person", 0.8411], [713, 722, "E-private_person", 0.0015], [761, 764, "I-private_phone", 1.0], [766, 769, "I-private_phone", 1.0], [770, 774, "I-private_phone", 1.0]]}
+{"id": "case-PMC10893999-0", "spans": [[10, 20, "I-private_person", 0.9999], [21, 29, "I-private_person", 0.9999]]}
+{"id": "case-PMC10934107-0", "spans": []}
+{"id": "case-PMC10960588-0", "spans": [[0, 2, "B-private_person", 0.9991], [4, 7, "I-private_person", 0.9991], [8, 11, "I-private_person", 1.0], [13, 18, "I-private_person", 1.0]]}
+{"id": "case-PMC10989740-0", "spans": [[7, 9, "B-private_person", 0.0015], [11, 16, "I-private_person", 0.002], [940, 948, "B-private_date", 0.0093], [949, 953, "I-private_date", 0.0124]]}
+{"id": "case-PMC10994209-0", "spans": []}
+{"id": "case-PMC11025203-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 51, "I-private_person", 1.0], [345, 347, "B-private_person", 1.0], [349, 354, "I-private_person", 1.0]]}
+{"id": "case-PMC11037443-0", "spans": [[7, 9, "B-private_person", 0.9999], [11, 18, "I-private_person", 1.0]]}
+{"id": "case-PMC11076001-0", "spans": [[540, 543, "B-private_person", 0.1447], [544, 550, "I-private_person", 0.1929]]}
+{"id": "case-PMC11108794-0", "spans": []}
+{"id": "case-PMC11114089-0", "spans": []}
+{"id": "case-PMC11140778-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 53, "I-private_person", 1.0], [71, 73, "B-private_person", 0.9999], [75, 82, "I-private_person", 1.0]]}
+{"id": "case-PMC11164613-0", "spans": [[38, 40, "B-private_person", 0.9997], [42, 48, "E-private_person", 0.9998], [336, 342, "S-private_person", 0.0031]]}
+{"id": "case-PMC11170036-0", "spans": []}
+{"id": "case-PMC11194021-0", "spans": [[0, 2, "B-private_person", 0.9986], [3, 9, "I-private_person", 0.9985], [10, 15, "E-private_person", 0.7633], [840, 842, "B-account_number", 0.0172], [843, 849, "I-account_number", 0.0142], [859, 863, "B-private_date", 0.0016], [864, 868, "I-private_date", 0.0041]]}
+{"id": "case-PMC11262883-0", "spans": [[0, 2, "B-private_person", 0.8969], [3, 9, "I-private_person", 0.8495], [10, 15, "E-private_person", 0.8396]]}
+{"id": "case-PMC11285729-0", "spans": []}
+{"id": "case-PMC11304406-0", "spans": [[13, 18, "B-private_person", 0.7414], [19, 25, "E-private_person", 0.752]]}
+{"id": "case-PMC11326052-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 11, "I-private_person", 1.0], [399, 402, "B-private_date", 0.0218], [403, 405, "E-private_date", 0.004], [464, 466, "B-private_person", 1.0], [468, 475, "I-private_person", 1.0], [603, 606, "B-private_date", 0.9995], [607, 609, "E-private_date", 0.9997], [611, 613, "B-private_person", 1.0], [615, 622, "I-private_person", 1.0]]}
+{"id": "case-PMC11346505-0", "spans": [[36, 38, "B-private_person", 0.9985]]}
+{"id": "case-PMC11380564-0", "spans": []}
+{"id": "case-PMC11402135-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 0.9997], [8, 11, "I-private_person", 0.9999], [13, 20, "I-private_person", 1.0], [70, 71, "E-private_person", 0.0025]]}
+{"id": "case-PMC11411342-0", "spans": [[638, 640, "B-private_person", 0.0797], [642, 648, "I-private_person", 0.2596], [911, 916, "I-private_person", 0.0096], [918, 920, "B-private_person", 0.9934], [922, 929, "I-private_person", 0.9998]]}
+{"id": "case-PMC11420005-0", "spans": []}
+{"id": "case-PMC11491143-0", "spans": [[30, 35, "B-private_person", 0.2057], [36, 40, "E-private_person", 0.2741]]}
+{"id": "case-PMC11576081-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 54, "I-private_person", 1.0]]}
+{"id": "case-PMC11576493-0", "spans": [[1005, 1010, "B-private_email", 0.9935], [1011, 1018, "I-private_email", 0.9966], [1019, 1022, "E-private_email", 0.9953], [1027, 1029, "I-private_phone", 0.9993], [1030, 1034, "I-private_phone", 0.9993], [1035, 1041, "E-private_phone", 0.9997]]}
+{"id": "case-PMC11582225-0", "spans": []}
+{"id": "case-PMC11588450-0", "spans": [[529, 531, "B-private_person", 0.9993], [533, 537, "E-private_person", 0.9996]]}
+{"id": "case-PMC11605484-0", "spans": [[10, 16, "B-private_person", 0.0015], [17, 21, "I-private_person", 0.0013]]}
+{"id": "case-PMC11606865-0", "spans": [[30, 32, "B-private_person", 1.0], [34, 42, "I-private_person", 1.0], [175, 177, "B-private_person", 0.9982], [179, 187, "I-private_person", 0.9992], [762, 764, "B-private_date", 1.0], [765, 766, "I-private_date", 1.0], [767, 771, "I-private_date", 1.0], [778, 786, "I-account_number", 0.9886]]}
+{"id": "case-PMC11618026-0", "spans": [[8, 13, "B-private_person", 0.0074], [14, 19, "I-private_person", 0.0043]]}
+{"id": "case-PMC11623997-0", "spans": [[10, 17, "E-private_person", 0.1031], [284, 286, "B-private_person", 0.9367], [288, 295, "I-private_person", 0.9378], [888, 896, "B-private_date", 0.0011], [897, 899, "E-private_date", 0.002]]}
+{"id": "case-PMC11625097-0", "spans": [[13, 21, "I-private_person", 1.0], [22, 27, "E-private_person", 1.0]]}
+{"id": "case-PMC11631200-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 10, "E-private_person", 1.0], [913, 922, "I-private_email", 1.0], [923, 927, "I-private_email", 1.0], [928, 935, "I-private_email", 1.0], [936, 939, "E-private_email", 1.0], [944, 947, "I-private_phone", 1.0], [949, 952, "I-private_phone", 1.0], [953, 957, "E-private_phone", 1.0]]}
+{"id": "case-PMC11650128-0", "spans": [[0, 2, "B-private_person", 0.0016], [4, 12, "E-private_person", 0.0024], [74, 80, "I-private_person", 0.0013], [356, 365, "B-private_person", 0.0024], [366, 378, "E-private_person", 0.0015], [821, 823, "B-private_person", 0.0056], [825, 833, "E-private_person", 0.0065]]}
+{"id": "case-PMC11680492-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "I-private_person", 1.0]]}
+{"id": "case-PMC11685107-0", "spans": [[4, 12, "I-private_person", 1.0], [13, 17, "E-private_person", 1.0], [179, 183, "S-private_person", 0.0013], [248, 250, "B-private_person", 1.0], [252, 256, "E-private_person", 1.0], [475, 478, "B-private_address", 0.0218], [479, 483, "I-private_address", 0.0165], [484, 490, "I-private_address", 0.0134], [492, 501, "I-private_address", 0.0065], [503, 507, "I-private_address", 0.0153], [508, 511, "E-private_address", 0.0096]]}
+{"id": "case-PMC11708641-0", "spans": [[443, 445, "B-private_person", 0.0012], [447, 450, "I-private_person", 0.0019], [808, 810, "B-private_person", 0.9997], [812, 816, "I-private_person", 0.9996], [872, 874, "B-private_person", 0.8682], [876, 883, "E-private_person", 0.9073]]}
+{"id": "case-PMC11726394-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 0.9998], [8, 11, "I-private_person", 0.9999], [13, 20, "E-private_person", 1.0], [40, 42, "B-private_person", 1.0], [44, 51, "E-private_person", 0.9999], [81, 89, "B-private_person", 0.0849], [365, 373, "E-private_person", 0.0592], [374, 375, "E-private_person", 0.006], [493, 501, "E-private_person", 0.0625]]}
+{"id": "case-PMC11727699-0", "spans": []}
+{"id": "case-PMC11750205-0", "spans": [[0, 8, "E-private_person", 0.001], [42, 47, "I-private_person", 0.1266], [48, 56, "I-private_person", 0.2096], [76, 78, "B-private_person", 0.9947], [80, 88, "I-private_person", 0.9904], [208, 216, "I-private_person", 0.005], [217, 218, "E-private_person", 0.0079], [323, 333, "I-private_person", 0.0015], [657, 659, "B-private_person", 0.9996], [661, 669, "I-private_person", 1.0], [670, 674, "I-private_person", 0.9997]]}
+{"id": "case-PMC11769705-0", "spans": [[926, 935, "I-private_email", 1.0], [936, 940, "I-private_email", 1.0], [941, 945, "I-private_email", 1.0], [946, 953, "I-private_email", 1.0], [954, 957, "E-private_email", 1.0], [962, 964, "I-private_phone", 0.9936], [965, 969, "I-private_phone", 0.9953], [970, 976, "E-private_phone", 0.9966]]}
+{"id": "case-PMC11773147-0", "spans": [[0, 2, "B-private_person", 0.0259], [3, 11, "I-private_person", 0.0282], [12, 17, "E-private_person", 0.0141], [280, 288, "E-private_person", 0.0036]]}
+{"id": "case-PMC11785353-0", "spans": [[887, 892, "I-private_email", 1.0], [893, 899, "I-private_email", 1.0], [900, 907, "I-private_email", 1.0], [908, 911, "E-private_email", 1.0], [915, 918, "B-private_phone", 1.0], [919, 922, "I-private_phone", 1.0], [923, 927, "E-private_phone", 1.0]]}
+{"id": "case-PMC11817950-0", "spans": [[7, 9, "B-private_person", 0.9943], [11, 16, "E-private_person", 0.9982]]}
+{"id": "case-PMC11822554-0", "spans": [[30, 36, "B-private_person", 0.3904], [37, 44, "E-private_person", 0.4498]]}
+{"id": "case-PMC11887040-0", "spans": [[16, 26, "B-private_person", 0.014], [33, 35, "E-private_date", 0.0013]]}
+{"id": "case-PMC11893199-0", "spans": [[0, 2, "B-private_person", 0.9998], [4, 7, "I-private_person", 0.9996], [8, 11, "I-private_person", 1.0], [13, 18, "I-private_person", 1.0], [357, 360, "B-private_phone", 0.0104], [361, 364, "I-private_phone", 0.0251], [365, 369, "E-private_phone", 0.0707]]}
+{"id": "case-PMC11900110-0", "spans": [[13, 18, "B-private_person", 0.9938], [19, 28, "I-private_person", 0.9885]]}
+{"id": "case-PMC11906829-0", "spans": [[457, 467, "B-private_person", 0.0101], [600, 604, "S-private_person", 0.0016], [849, 854, "I-private_email", 0.9942], [855, 864, "I-private_email", 0.9972], [865, 872, "I-private_email", 0.9954], [873, 876, "E-private_email", 0.9963], [880, 883, "B-private_phone", 0.9421], [884, 887, "I-private_phone", 0.9406], [888, 892, "E-private_phone", 0.9779]]}
+{"id": "case-PMC11912236-0", "spans": [[0, 2, "B-private_person", 0.5315], [4, 16, "E-private_person", 0.5915]]}
+{"id": "case-PMC11924971-0", "spans": []}
+{"id": "case-PMC11947501-0", "spans": [[468, 473, "I-private_phone", 0.9958], [474, 480, "I-private_phone", 0.9967]]}
+{"id": "case-PMC11948998-0", "spans": [[10, 15, "E-private_person", 0.9952], [234, 239, "B-private_person", 0.0014]]}
+{"id": "case-PMC11954682-0", "spans": []}
+{"id": "case-PMC11960553-0", "spans": [[0, 9, "B-private_person", 0.0016], [10, 17, "E-private_person", 0.0171], [331, 333, "B-private_person", 0.9993], [335, 342, "I-private_person", 0.999], [930, 933, "B-private_phone", 0.0121], [934, 937, "I-private_phone", 0.0206], [938, 942, "I-private_phone", 0.027], [943, 946, "I-private_phone", 0.0235], [947, 950, "E-private_phone", 0.0329]]}
+{"id": "case-PMC12006045-0", "spans": [[0, 2, "B-private_person", 0.9993], [4, 11, "I-private_person", 0.9996]]}
+{"id": "case-PMC12007485-0", "spans": [[0, 2, "B-private_person", 0.9992], [4, 11, "E-private_person", 0.9996]]}
+{"id": "case-PMC12009167-0", "spans": [[16, 18, "B-private_person", 1.0], [20, 30, "I-private_person", 1.0], [574, 576, "B-private_person", 0.964], [577, 585, "I-private_person", 0.9574], [586, 591, "E-private_person", 0.7796], [614, 621, "E-private_person", 0.0013]]}
+{"id": "case-PMC12009604-0", "spans": []}
+{"id": "case-PMC12058432-0", "spans": [[8, 17, "B-private_person", 0.0013]]}
+{"id": "case-PMC12061435-0", "spans": []}
+{"id": "case-PMC12071643-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 12, "E-private_person", 1.0]]}
+{"id": "case-PMC12077925-0", "spans": []}
+{"id": "case-PMC12089744-0", "spans": [[42, 44, "B-private_person", 0.8814], [46, 52, "I-private_person", 0.9198]]}
+{"id": "case-PMC12109713-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 11, "E-private_person", 1.0], [442, 448, "B-private_person", 0.02], [449, 454, "E-private_person", 0.0254]]}
+{"id": "case-PMC12116835-0", "spans": [[867, 872, "I-private_phone", 0.5919], [873, 879, "I-private_phone", 0.4897]]}
+{"id": "case-PMC12146683-0", "spans": [[0, 2, "B-private_person", 0.9941], [3, 9, "I-private_person", 0.9884], [10, 15, "E-private_person", 0.9885], [27, 33, "B-private_person", 0.9758], [34, 39, "E-private_person", 0.9818]]}
+{"id": "case-PMC12156899-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 55, "I-private_person", 1.0]]}
+{"id": "case-PMC12169696-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 12, "E-private_person", 1.0]]}
+{"id": "case-PMC12176315-0", "spans": [[0, 2, "B-private_person", 0.6655], [4, 10, "E-private_person", 0.5539]]}
+{"id": "case-PMC12178758-0", "spans": []}
+{"id": "case-PMC12182224-0", "spans": []}
+{"id": "case-PMC12183470-0", "spans": [[0, 2, "B-private_person", 1.0], [3, 10, "E-private_person", 1.0], [120, 127, "S-private_person", 0.0054]]}
+{"id": "case-PMC12196986-0", "spans": [[0, 2, "B-private_person", 0.9083], [4, 12, "I-private_person", 0.9304], [586, 592, "B-private_person", 0.0048]]}
+{"id": "case-PMC12246593-0", "spans": []}
+{"id": "case-PMC12258506-0", "spans": []}
+{"id": "case-PMC12262555-0", "spans": [[0, 3, "B-private_person", 0.0014], [4, 9, "I-private_person", 0.0022], [10, 15, "B-private_person", 0.9987], [16, 22, "E-private_person", 0.9995], [474, 480, "B-private_person", 0.0027], [583, 589, "B-private_person", 0.032], [590, 597, "E-private_person", 0.0093]]}
+{"id": "case-PMC12280978-0", "spans": [[0, 8, "B-private_person", 0.0203], [750, 757, "I-private_email", 1.0], [758, 765, "I-private_email", 1.0], [766, 769, "E-private_email", 1.0], [773, 778, "B-private_phone", 0.9996], [779, 785, "I-private_phone", 0.9999]]}
+{"id": "case-PMC12283090-0", "spans": [[30, 32, "B-private_person", 1.0], [34, 41, "I-private_person", 1.0], [220, 226, "B-private_address", 0.0649], [227, 231, "I-private_address", 0.0187], [232, 234, "I-private_address", 0.9737], [235, 241, "I-private_address", 0.9678], [243, 250, "I-private_address", 0.944], [251, 253, "I-private_address", 0.8265], [254, 258, "I-private_date", 0.7511]]}
+{"id": "case-PMC12329467-0", "spans": []}
+{"id": "case-PMC12331391-0", "spans": [[4, 10, "B-private_person", 0.0011]]}
+{"id": "case-PMC12332964-0", "spans": [[133, 135, "B-private_person", 0.877], [137, 143, "I-private_person", 0.7345], [377, 383, "E-private_person", 0.0048], [405, 415, "B-account_number", 0.9261], [425, 427, "B-private_date", 0.9358], [428, 432, "I-private_date", 0.956]]}
+{"id": "case-PMC12353688-0", "spans": []}
+{"id": "case-PMC12360918-0", "spans": [[13, 20, "I-private_person", 1.0], [21, 27, "I-private_person", 1.0], [501, 504, "B-private_phone", 0.1302], [505, 509, "E-private_phone", 0.0734]]}
+{"id": "case-PMC12388853-0", "spans": []}
+{"id": "case-PMC12401512-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "I-private_person", 1.0]]}
+{"id": "case-PMC12414440-0", "spans": [[36, 38, "B-private_person", 0.9999], [40, 48, "E-private_person", 1.0]]}
+{"id": "case-PMC12416997-0", "spans": [[9, 16, "B-private_person", 0.9248], [30, 36, "E-private_person", 0.0745]]}
+{"id": "case-PMC12444108-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 53, "E-private_person", 1.0]]}
+{"id": "case-PMC12447915-0", "spans": [[9, 14, "B-private_person", 0.9988], [28, 37, "S-private_person", 0.9999], [39, 45, "B-private_person", 0.9997], [46, 54, "I-private_person", 0.9999], [217, 225, "I-private_person", 0.9982], [226, 234, "I-private_person", 0.9979], [326, 332, "I-private_email", 1.0], [333, 340, "I-private_email", 1.0], [341, 344, "E-private_email", 1.0], [348, 351, "B-private_phone", 1.0], [352, 355, "I-private_phone", 1.0], [356, 360, "I-private_phone", 1.0], [361, 364, "I-private_phone", 1.0], [365, 368, "E-private_phone", 1.0]]}
+{"id": "case-PMC12463440-0", "spans": [[9, 17, "B-private_person", 1.0], [31, 37, "B-private_person", 1.0], [312, 320, "B-private_person", 0.0044]]}
+{"id": "case-PMC12479169-0", "spans": [[10, 18, "I-private_person", 1.0], [19, 23, "E-private_person", 1.0]]}
+{"id": "case-PMC12495941-0", "spans": [[13, 18, "B-private_person", 1.0], [19, 26, "I-private_person", 1.0]]}
+{"id": "case-PMC12496505-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 54, "I-private_person", 1.0], [211, 213, "B-private_person", 0.9995], [215, 221, "E-private_person", 0.9999], [385, 391, "B-private_person", 0.1157], [392, 393, "E-private_person", 0.0013]]}
+{"id": "case-PMC12507021-0", "spans": [[10, 19, "I-private_person", 0.5925], [42, 46, "I-private_person", 0.0012], [47, 51, "E-private_person", 0.0017], [221, 230, "B-private_person", 0.014], [231, 235, "E-private_person", 0.013], [239, 246, "I-private_person", 0.0026], [259, 267, "I-private_person", 0.0011], [270, 279, "I-private_person", 0.0213], [280, 289, "B-private_person", 0.0133], [290, 298, "I-private_person", 0.009], [304, 319, "E-private_person", 0.0192], [320, 330, "I-private_person", 0.0041], [331, 340, "E-private_person", 0.0136], [356, 364, "E-private_person", 0.005], [409, 414, "E-private_person", 0.001], [716, 725, "B-private_person", 0.0185], [727, 738, "E-private_person", 0.0077]]}
+{"id": "case-PMC12509424-0", "spans": []}
+{"id": "case-PMC12509931-0", "spans": []}
+{"id": "case-PMC12516098-0", "spans": []}
+{"id": "case-PMC12520253-0", "spans": [[16, 20, "S-private_person", 0.058], [635, 642, "S-private_person", 0.003]]}
+{"id": "case-PMC12524242-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 1.0], [8, 11, "I-private_person", 1.0], [13, 18, "E-private_person", 1.0], [194, 195, "I-private_person", 0.0027], [262, 263, "B-private_person", 0.0041], [264, 265, "I-private_person", 0.0059], [266, 271, "E-private_person", 0.0045]]}
+{"id": "case-PMC12540098-0", "spans": []}
+{"id": "case-PMC12550533-0", "spans": [[7, 9, "B-private_person", 0.0065], [11, 17, "I-private_person", 0.0055]]}
+{"id": "case-PMC12574248-0", "spans": []}
+{"id": "case-PMC12587093-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 51, "I-private_person", 1.0], [593, 594, "B-private_date", 0.9735], [595, 597, "I-private_date", 0.9794], [598, 600, "E-private_date", 0.9462], [607, 610, "B-account_number", 0.139], [611, 615, "I-account_number", 0.0671]]}
+{"id": "case-PMC12593152-0", "spans": [[0, 2, "B-private_person", 0.8053], [3, 9, "I-private_person", 0.8198]]}
+{"id": "case-PMC12593657-0", "spans": [[0, 6, "B-private_person", 0.0022], [16, 24, "E-private_person", 0.3858], [31, 33, "E-private_date", 0.0015], [347, 355, "I-private_person", 0.0136], [372, 373, "B-private_date", 0.1185], [374, 376, "E-private_date", 0.1378], [398, 399, "B-private_date", 0.0493], [400, 402, "E-private_date", 0.049]]}
+{"id": "case-PMC12594220-0", "spans": [[7, 9, "B-private_person", 1.0], [11, 17, "I-private_person", 1.0]]}
+{"id": "case-PMC12595256-0", "spans": [[29, 35, "S-private_person", 0.9597], [37, 42, "I-private_person", 0.3404], [43, 52, "I-private_person", 0.4395], [53, 58, "E-private_person", 0.0681], [186, 188, "B-private_person", 1.0], [190, 196, "E-private_person", 1.0]]}
+{"id": "case-PMC12606680-0", "spans": [[36, 38, "B-private_person", 0.1166], [40, 44, "E-private_person", 0.143]]}
+{"id": "case-PMC12612961-0", "spans": [[0, 2, "B-private_person", 0.9856], [4, 12, "I-private_person", 0.9869]]}
+{"id": "case-PMC12615141-0", "spans": [[13, 17, "B-private_person", 1.0], [18, 26, "I-private_person", 1.0]]}
+{"id": "case-PMC12629141-0", "spans": [[323, 325, "B-account_number", 0.0038], [326, 332, "I-account_number", 0.0013], [342, 344, "B-private_date", 0.0039], [345, 349, "I-private_date", 0.0039]]}
+{"id": "case-PMC12641326-0", "spans": [[42, 44, "B-private_person", 0.9999], [46, 50, "E-private_person", 1.0], [373, 375, "B-private_person", 0.9845], [377, 381, "I-private_person", 0.9548], [571, 579, "I-private_person", 0.0016]]}
+{"id": "case-PMC12646723-0", "spans": []}
+{"id": "case-PMC12648549-0", "spans": []}
+{"id": "case-PMC12651324-0", "spans": [[0, 2, "B-private_person", 0.9882], [4, 7, "I-private_person", 0.9754], [8, 11, "I-private_person", 0.983], [13, 21, "E-private_person", 0.9884]]}
+{"id": "case-PMC12653159-0", "spans": [[7, 9, "B-private_person", 0.9997], [11, 19, "I-private_person", 0.9999]]}
+{"id": "case-PMC12660018-0", "spans": []}
+{"id": "case-PMC12661128-0", "spans": [[0, 2, "B-private_person", 0.998], [4, 10, "E-private_person", 0.9992]]}
+{"id": "case-PMC12666916-0", "spans": [[4, 12, "B-private_person", 0.0042], [13, 19, "E-private_person", 0.0027]]}
+{"id": "case-PMC12674092-0", "spans": []}
+{"id": "case-PMC12674189-0", "spans": []}
+{"id": "case-PMC12675964-0", "spans": [[909, 912, "B-private_phone", 0.9998], [913, 916, "I-private_phone", 0.9998], [917, 921, "I-private_phone", 1.0], [922, 925, "I-private_phone", 1.0], [926, 929, "E-private_phone", 0.9999]]}
+{"id": "case-PMC12675992-0", "spans": [[16, 26, "I-private_person", 0.2373], [818, 820, "B-private_date", 0.7548], [821, 823, "I-private_date", 0.5787], [824, 828, "E-private_date", 0.7988], [835, 838, "B-private_date", 0.348], [839, 843, "I-private_date", 0.2493]]}
+{"id": "case-PMC12705384-0", "spans": [[4, 12, "I-private_person", 1.0], [13, 23, "I-private_person", 1.0]]}
+{"id": "case-PMC12713633-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 56, "I-private_person", 1.0]]}
+{"id": "case-PMC12728243-0", "spans": []}
+{"id": "case-PMC12744394-0", "spans": [[10, 15, "E-private_person", 0.4222], [74, 76, "B-private_person", 0.9992], [78, 83, "E-private_person", 1.0], [493, 496, "B-private_phone", 1.0], [497, 500, "I-private_phone", 1.0], [501, 505, "I-private_phone", 1.0]]}
+{"id": "case-PMC12745298-0", "spans": [[38, 40, "B-private_person", 0.9973], [42, 48, "E-private_person", 0.9985]]}
+{"id": "case-PMC12749547-0", "spans": [[10, 16, "E-private_person", 0.005]]}
+{"id": "case-PMC12786112-0", "spans": [[36, 38, "B-private_person", 1.0], [40, 47, "I-private_person", 1.0]]}
+{"id": "case-PMC12788695-0", "spans": []}
+{"id": "case-PMC12798717-0", "spans": [[7, 9, "B-private_person", 1.0], [11, 16, "E-private_person", 1.0], [897, 907, "E-account_number", 1.0], [917, 924, "B-private_date", 0.4995], [925, 929, "I-private_date", 0.6646]]}
+{"id": "case-PMC12807581-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 11, "I-private_person", 1.0]]}
+{"id": "case-PMC12810073-0", "spans": [[9, 17, "E-private_person", 0.0348], [31, 36, "E-private_person", 0.2249]]}
+{"id": "case-PMC12810208-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 56, "E-private_person", 1.0], [813, 815, "B-private_date", 0.0429], [816, 820, "I-private_date", 0.051], [821, 825, "I-private_date", 0.0432], [832, 839, "B-account_number", 0.0741]]}
+{"id": "case-PMC12811927-0", "spans": [[0, 2, "B-private_person", 0.9024], [4, 12, "E-private_person", 0.8817]]}
+{"id": "case-PMC12817145-0", "spans": [[247, 249, "I-private_phone", 0.5361], [250, 254, "I-private_phone", 0.4215], [255, 261, "E-private_phone", 0.2919]]}
+{"id": "case-PMC12821681-0", "spans": [[396, 398, "B-private_person", 1.0], [400, 408, "I-private_person", 1.0], [761, 763, "B-private_person", 1.0], [765, 772, "I-private_person", 1.0]]}
+{"id": "case-PMC12825689-0", "spans": [[13, 19, "B-private_person", 0.9817], [20, 27, "E-private_person", 0.9856], [446, 455, "I-private_email", 1.0], [456, 463, "I-private_email", 1.0], [464, 467, "E-private_email", 1.0], [471, 474, "B-private_phone", 1.0], [475, 478, "I-private_phone", 1.0], [479, 483, "I-private_phone", 1.0], [484, 487, "I-private_phone", 1.0], [488, 491, "E-private_phone", 1.0]]}
+{"id": "case-PMC12831650-0", "spans": [[42, 44, "B-private_person", 0.9906], [46, 56, "I-private_person", 0.992]]}
+{"id": "case-PMC12846850-0", "spans": [[9, 13, "S-private_person", 0.0151], [27, 32, "B-private_person", 0.0283], [334, 338, "B-private_person", 0.0828], [546, 551, "I-private_phone", 1.0], [552, 558, "E-private_phone", 1.0], [560, 563, "E-private_phone", 0.0039]]}
+{"id": "case-PMC12852494-0", "spans": [[0, 2, "B-private_person", 0.0072], [4, 8, "I-private_person", 0.0251]]}
+{"id": "case-PMC12871941-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 11, "I-private_person", 0.9999]]}
+{"id": "case-PMC12874182-0", "spans": []}
+{"id": "case-PMC12880855-0", "spans": []}
+{"id": "case-PMC12891906-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 52, "I-private_person", 1.0], [799, 803, "S-private_person", 0.1731]]}
+{"id": "case-PMC12916001-0", "spans": [[0, 9, "B-private_person", 0.0024], [10, 17, "B-private_person", 0.9452]]}
+{"id": "case-PMC12920266-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 52, "E-private_person", 1.0]]}
+{"id": "case-PMC12922459-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 13, "I-private_person", 1.0], [291, 294, "B-private_address", 0.9997], [295, 299, "I-private_address", 0.9998], [300, 304, "I-private_address", 0.9998], [306, 313, "I-private_address", 0.9999], [315, 319, "I-private_address", 0.9999], [320, 323, "I-private_address", 0.9998]]}
+{"id": "case-PMC12926673-0", "spans": []}
+{"id": "case-PMC12929068-0", "spans": []}
+{"id": "case-PMC12929200-0", "spans": []}
+{"id": "case-PMC12942878-0", "spans": []}
+{"id": "case-PMC12947599-0", "spans": [[38, 40, "B-private_person", 0.9999], [42, 46, "I-private_person", 1.0], [371, 373, "B-private_date", 0.008], [374, 375, "I-private_date", 0.0053], [376, 380, "I-private_date", 0.0108], [387, 395, "B-account_number", 0.0311]]}
+{"id": "case-PMC12950361-0", "spans": []}
+{"id": "case-PMC12950523-0", "spans": [[22, 27, "S-private_person", 0.0053]]}
+{"id": "case-PMC12958783-0", "spans": [[10, 17, "B-private_person", 0.5963], [18, 24, "I-private_person", 0.5402]]}
+{"id": "case-PMC12960532-0", "spans": [[253, 258, "I-private_person", 0.001], [419, 421, "B-private_person", 0.9995], [423, 430, "I-private_person", 0.9999], [654, 659, "S-private_person", 0.0012], [677, 683, "B-private_person", 0.0485], [684, 691, "E-private_person", 0.0648]]}
+{"id": "case-PMC12964233-0", "spans": [[8, 16, "B-private_person", 0.0028], [17, 22, "I-private_person", 0.0017]]}
+{"id": "case-PMC12966791-0", "spans": [[0, 2, "B-private_person", 0.0268], [3, 9, "E-private_person", 0.0224], [123, 130, "E-private_person", 0.0028]]}
+{"id": "case-PMC12973375-0", "spans": [[0, 2, "B-private_person", 0.0096], [4, 9, "E-private_person", 0.0358]]}
+{"id": "case-PMC12983455-0", "spans": [[30, 34, "B-private_person", 0.0185], [35, 42, "E-private_person", 0.0253]]}
+{"id": "case-PMC12984033-0", "spans": [[13, 18, "B-private_person", 0.9956], [19, 29, "E-private_person", 0.9958]]}
+{"id": "case-PMC12986061-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 13, "I-private_person", 1.0]]}
+{"id": "case-PMC12989157-0", "spans": []}
+{"id": "case-PMC12989330-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 12, "I-private_person", 1.0], [226, 229, "B-private_date", 0.9955], [230, 235, "I-private_date", 0.9987], [236, 239, "E-private_date", 0.9948], [241, 243, "B-private_person", 1.0], [245, 253, "I-private_person", 1.0]]}
+{"id": "case-PMC13001125-0", "spans": [[38, 40, "B-private_person", 0.9997], [42, 47, "E-private_person", 0.9999], [255, 259, "B-private_person", 0.0362], [260, 265, "E-private_person", 0.0655], [556, 560, "B-private_person", 0.0126], [561, 566, "E-private_person", 0.0131]]}
+{"id": "case-PMC13005282-0", "spans": [[415, 417, "B-private_person", 1.0], [419, 427, "I-private_person", 1.0]]}
+{"id": "case-PMC13008507-0", "spans": [[9, 17, "S-private_person", 0.1475], [31, 36, "S-private_person", 0.7515], [955, 956, "B-private_date", 0.0339], [957, 961, "E-private_date", 0.0239]]}
+{"id": "case-PMC13008976-0", "spans": []}
+{"id": "case-PMC13015865-0", "spans": []}
+{"id": "case-PMC13021451-0", "spans": []}
+{"id": "case-PMC13049788-0", "spans": [[4, 9, "B-private_person", 0.0029], [10, 16, "E-private_person", 0.0043], [901, 907, "S-private_person", 0.4085]]}
+{"id": "case-PMC13058970-0", "spans": [[10, 17, "B-private_person", 0.9287], [18, 26, "E-private_person", 0.9667], [270, 278, "E-private_person", 0.0022]]}
+{"id": "case-PMC13067016-0", "spans": []}
+{"id": "case-PMC13092300-0", "spans": [[729, 732, "B-private_phone", 0.0808], [733, 737, "I-private_phone", 0.063]]}
+{"id": "case-PMC13100452-0", "spans": [[4, 11, "E-private_person", 0.0047]]}
+{"id": "case-PMC13105895-0", "spans": []}
+{"id": "case-PMC13106371-0", "spans": [[0, 2, "B-private_person", 0.1518], [4, 16, "I-private_person", 0.3098]]}
+{"id": "case-PMC13106666-0", "spans": []}
+{"id": "case-PMC13110233-0", "spans": [[359, 365, "B-private_date", 0.0356], [366, 370, "I-private_date", 0.012], [371, 375, "I-account_number", 0.908], [376, 379, "I-account_number", 0.9194], [380, 383, "E-account_number", 0.7603], [385, 392, "I-private_date", 0.0593], [393, 395, "B-private_date", 0.6023], [396, 400, "E-private_date", 0.7554]]}
+{"id": "case-PMC13134983-0", "spans": []}
+{"id": "case-PMC13135420-0", "spans": []}
+{"id": "case-PMC13135448-0", "spans": [[0, 2, "B-private_person", 0.0253], [4, 13, "I-private_person", 0.0256]]}
+{"id": "case-PMC13135701-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 51, "I-private_person", 1.0], [229, 231, "B-private_person", 1.0], [233, 238, "I-private_person", 1.0], [413, 416, "B-private_phone", 1.0], [417, 420, "I-private_phone", 1.0], [421, 425, "E-private_phone", 1.0]]}
+{"id": "case-PMC13137892-0", "spans": [[499, 508, "B-private_date", 0.0083], [509, 511, "E-private_date", 0.0044]]}
+{"id": "case-PMC13142142-0", "spans": [[42, 44, "B-private_person", 0.9999], [46, 53, "E-private_person", 1.0], [764, 766, "I-private_phone", 0.9969], [767, 771, "I-private_phone", 0.9967], [772, 778, "E-private_phone", 0.9966], [780, 783, "E-private_phone", 0.1163]]}
+{"id": "case-PMC13142144-0", "spans": []}
+{"id": "case-PMC13147303-0", "spans": []}
+{"id": "case-PMC13154074-0", "spans": [[862, 866, "B-private_date", 0.0608], [867, 870, "I-private_date", 0.1026]]}
+{"id": "case-PMC13155746-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 10, "E-private_person", 0.9999]]}
+{"id": "case-PMC13157120-0", "spans": []}
+{"id": "case-PMC13157323-0", "spans": []}
+{"id": "case-PMC13171345-0", "spans": [[298, 300, "B-private_person", 1.0], [302, 310, "I-private_person", 1.0], [516, 517, "B-private_date", 0.011], [518, 519, "E-private_date", 0.0019], [543, 544, "B-private_date", 0.2572], [545, 547, "E-private_date", 0.1266], [672, 680, "B-private_person", 0.0036], [690, 692, "B-private_date", 0.8143], [693, 695, "E-private_date", 0.8885], [804, 810, "B-private_person", 1.0], [811, 817, "I-private_person", 1.0], [819, 827, "B-private_date", 0.0045], [832, 833, "B-private_date", 0.1735], [834, 836, "E-private_date", 0.2361]]}
+{"id": "case-PMC13180863-0", "spans": [[4, 10, "B-private_person", 0.9992], [632, 636, "E-secret", 0.0018], [839, 845, "I-private_email", 1.0], [846, 853, "I-private_email", 0.9999], [854, 857, "E-private_email", 1.0], [862, 864, "I-private_phone", 1.0], [865, 869, "I-private_phone", 1.0], [870, 876, "E-private_phone", 1.0]]}
+{"id": "case-PMC13181299-0", "spans": [[13, 20, "B-private_person", 0.0083], [21, 27, "E-private_person", 0.0085]]}
+{"id": "case-PMC13188652-0", "spans": [[8, 14, "B-private_person", 0.0033]]}
+{"id": "case-PMC13193273-0", "spans": [[9, 14, "B-private_person", 0.9976], [28, 34, "B-private_person", 1.0], [288, 292, "B-private_person", 0.0043], [298, 308, "E-private_person", 0.0015], [322, 324, "B-private_person", 0.0023], [326, 331, "B-private_person", 0.9914]]}
+{"id": "case-PMC13193884-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 54, "I-private_person", 1.0], [341, 346, "I-private_person", 0.9999], [347, 354, "I-private_person", 1.0], [355, 363, "I-private_person", 0.9998], [489, 502, "I-private_email", 1.0], [503, 510, "I-private_email", 1.0], [511, 514, "E-private_email", 1.0], [519, 521, "I-private_phone", 1.0], [522, 526, "I-private_phone", 1.0], [527, 533, "E-private_phone", 1.0]]}
+{"id": "case-PMC13197015-0", "spans": []}
+{"id": "case-PMC13198855-0", "spans": [[30, 36, "I-private_person", 1.0], [37, 45, "I-private_person", 1.0], [995, 1000, "I-private_phone", 0.7849], [1001, 1007, "I-private_phone", 0.7975], [1009, 1015, "I-private_phone", 0.0067]]}
+{"id": "case-PMC13198910-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 1.0], [8, 11, "I-private_person", 1.0], [13, 20, "I-private_person", 1.0], [40, 42, "B-private_person", 0.9639], [44, 51, "I-private_person", 0.9121], [250, 258, "E-private_person", 0.0057]]}
+{"id": "case-PMC13214823-0", "spans": [[0, 2, "B-private_person", 0.9987], [3, 6, "I-private_person", 0.9995], [7, 12, "E-private_person", 0.0656]]}
+{"id": "case-PMC13214918-0", "spans": [[7, 9, "B-private_person", 0.9993], [11, 15, "I-private_person", 0.9998], [41, 45, "I-private_person", 0.001], [148, 156, "B-private_person", 0.0017]]}
+{"id": "case-PMC13216839-0", "spans": [[4, 9, "I-private_person", 0.9984], [10, 18, "I-private_person", 0.9991], [875, 878, "B-private_phone", 0.9885], [879, 882, "I-private_phone", 0.9929], [883, 887, "E-private_phone", 0.9906]]}
+{"id": "case-PMC13220665-0", "spans": []}
+{"id": "case-PMC13221964-0", "spans": [[0, 2, "B-private_person", 0.215], [4, 10, "I-private_person", 0.253]]}
+{"id": "case-PMC13222096-0", "spans": [[0, 2, "B-private_person", 0.9997], [4, 12, "E-private_person", 0.9999], [41, 45, "B-private_date", 0.0629], [46, 48, "I-private_date", 0.0287], [49, 52, "I-private_date", 0.0054], [53, 54, "E-private_date", 0.0112], [81, 83, "B-private_date", 0.002], [96, 98, "B-private_date", 0.0375], [99, 101, "I-private_date", 0.0034], [102, 104, "E-private_date", 0.0299], [399, 401, "S-private_date", 0.0107]]}
+{"id": "case-PMC13223346-0", "spans": [[65, 70, "S-private_person", 0.0283], [615, 620, "S-private_person", 0.0104]]}
+{"id": "case-PMC13231480-0", "spans": [[9, 18, "B-private_person", 0.0035], [32, 37, "S-private_person", 0.0017]]}
+{"id": "case-PMC13231810-0", "spans": [[0, 2, "B-private_person", 0.9997], [3, 15, "I-private_person", 0.9998], [437, 446, "E-private_person", 0.0021], [571, 572, "B-private_date", 0.9986], [573, 582, "I-private_date", 0.9989], [583, 587, "E-private_date", 0.9989], [594, 601, "I-account_number", 0.0538]]}
+{"id": "case-PMC13237427-0", "spans": []}
+{"id": "case-PMC13241178-0", "spans": []}
+{"id": "case-PMC13242173-0", "spans": [[921, 927, "I-private_email", 1.0], [928, 934, "I-private_email", 1.0], [935, 942, "I-private_email", 1.0], [943, 946, "E-private_email", 1.0], [950, 955, "B-private_phone", 0.9999], [956, 962, "E-private_phone", 1.0]]}
+{"id": "case-PMC13242652-0", "spans": [[10, 15, "B-private_person", 0.0575], [246, 252, "I-private_person", 0.0094], [253, 262, "E-private_person", 0.0017], [268, 273, "B-private_person", 0.3666]]}
+{"id": "case-PMC13245298-0", "spans": [[10, 21, "I-private_person", 1.0], [93, 104, "I-private_person", 0.9999], [384, 394, "I-account_number", 0.0012]]}
+{"id": "case-PMC13248710-0", "spans": []}
+{"id": "case-PMC13264217-0", "spans": [[10, 17, "B-private_person", 0.0028], [18, 23, "E-private_person", 0.0023]]}
+{"id": "case-PMC13264674-0", "spans": [[7, 9, "B-private_person", 0.9161], [11, 17, "E-private_person", 0.9242]]}
+{"id": "case-PMC13274792-0", "spans": [[0, 2, "B-private_person", 0.9995], [4, 7, "I-private_person", 0.9989], [8, 11, "I-private_person", 1.0], [13, 21, "I-private_person", 1.0]]}
+{"id": "case-PMC13278829-0", "spans": [[10, 15, "B-private_person", 0.003], [16, 25, "E-private_person", 0.0035]]}
+{"id": "case-PMC13282885-0", "spans": []}
+{"id": "case-PMC13283045-0", "spans": []}
+{"id": "case-PMC13283346-0", "spans": [[7, 9, "B-private_person", 0.9994], [11, 18, "I-private_person", 1.0], [127, 134, "B-private_person", 0.1293], [135, 140, "E-private_person", 0.0495], [221, 227, "B-private_person", 0.8194], [339, 343, "B-private_date", 0.0011], [344, 347, "I-private_date", 0.0159], [348, 357, "I-private_date", 0.0019], [358, 362, "E-private_date", 0.0059], [452, 454, "B-private_address", 0.9974], [455, 459, "I-private_address", 0.9975], [460, 462, "I-private_address", 0.9941], [464, 473, "I-private_address", 0.9817], [475, 480, "E-private_address", 0.9992]]}
+{"id": "case-PMC13283780-0", "spans": []}
+{"id": "case-PMC13293647-0", "spans": [[0, 2, "B-private_person", 0.1725], [3, 8, "I-private_person", 0.0965], [9, 14, "E-private_person", 0.1417]]}
+{"id": "case-PMC13293901-0", "spans": [[7, 9, "B-private_person", 0.9854], [11, 19, "E-private_person", 0.99], [1022, 1028, "I-private_email", 1.0], [1029, 1036, "I-private_email", 1.0], [1037, 1040, "E-private_email", 1.0], [1044, 1047, "B-private_phone", 0.999], [1048, 1052, "E-private_phone", 0.997]]}
+{"id": "case-PMC13307920-0", "spans": [[10, 17, "B-private_person", 0.9996], [120, 122, "B-private_person", 0.9999], [124, 131, "I-private_person", 1.0], [311, 319, "B-private_person", 0.9986]]}
+{"id": "case-PMC13308578-0", "spans": [[886, 888, "B-private_date", 0.0074], [889, 890, "I-private_date", 0.0127], [891, 893, "E-private_date", 0.0096], [900, 908, "B-account_number", 0.002]]}
+{"id": "case-PMC13316699-0", "spans": [[0, 2, "B-private_person", 0.9973], [8, 11, "I-private_person", 0.9999], [13, 18, "E-private_person", 0.9999]]}
+{"id": "case-PMC13317805-0", "spans": []}
+{"id": "case-PMC13319939-0", "spans": []}
+{"id": "case-PMC13322796-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 57, "I-private_person", 1.0], [380, 382, "B-private_person", 1.0], [384, 393, "I-private_person", 1.0], [926, 928, "S-private_date", 0.005]]}
+{"id": "case-PMC13323657-0", "spans": []}
+{"id": "case-PMC13325182-0", "spans": [[488, 491, "B-private_address", 0.0016], [506, 513, "E-private_person", 0.0026], [515, 520, "E-private_address", 0.0025]]}
+{"id": "case-PMC13331757-0", "spans": []}
+{"id": "case-PMC13333627-0", "spans": [[0, 2, "B-private_person", 0.9883], [8, 11, "B-private_person", 0.9992], [13, 19, "I-private_person", 0.9996]]}
+{"id": "case-PMC13333767-0", "spans": [[504, 506, "B-private_person", 1.0], [508, 514, "I-private_person", 1.0], [762, 764, "B-private_person", 1.0], [766, 772, "I-private_person", 1.0], [890, 895, "B-private_person", 0.9996], [896, 902, "E-private_person", 0.9444], [916, 918, "B-account_number", 0.0113], [919, 925, "E-account_number", 0.005], [935, 937, "B-private_date", 0.9998], [938, 942, "I-private_date", 1.0]]}
+{"id": "case-PMC13340645-0", "spans": [[8, 12, "B-private_person", 0.0011], [13, 21, "I-private_person", 0.001], [386, 394, "E-private_person", 0.0993], [542, 545, "B-private_phone", 0.9384], [546, 549, "I-private_phone", 0.9562], [550, 554, "I-private_phone", 0.9621]]}
+{"id": "case-PMC13346098-0", "spans": [[38, 40, "B-private_person", 1.0], [42, 47, "I-private_person", 1.0]]}
+{"id": "case-PMC13355521-0", "spans": []}
+{"id": "case-PMC13356905-0", "spans": [[7, 9, "B-private_person", 1.0], [11, 21, "I-private_person", 1.0]]}
+{"id": "case-PMC13357135-0", "spans": []}
+{"id": "case-PMC13358743-0", "spans": [[38, 40, "B-private_person", 0.0467], [42, 50, "I-private_person", 0.0219], [1053, 1054, "B-private_address", 0.5542], [1055, 1058, "I-private_address", 0.3332], [1059, 1063, "I-private_address", 0.2851], [1065, 1072, "I-private_address", 0.5174], [1074, 1077, "I-private_address", 0.6504], [1078, 1081, "I-private_address", 0.2121]]}
+{"id": "case-PMC13360052-0", "spans": [[10, 18, "I-private_person", 0.0012], [19, 27, "I-private_person", 0.0033], [480, 482, "I-private_phone", 0.0018], [483, 487, "I-private_phone", 0.003], [488, 494, "E-private_phone", 0.0077]]}
+{"id": "case-PMC13366264-0", "spans": [[141, 143, "B-private_person", 0.9999], [145, 149, "E-private_person", 1.0], [317, 319, "B-private_person", 0.9997], [320, 325, "I-private_person", 0.9999], [326, 331, "I-private_person", 0.2449], [348, 355, "B-private_date", 0.8707], [356, 357, "I-private_date", 0.8214], [359, 363, "E-private_date", 0.8325], [370, 378, "I-account_number", 1.0]]}
+{"id": "case-PMC13367219-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 13, "I-private_person", 1.0]]}
+{"id": "case-PMC13372737-0", "spans": []}
+{"id": "case-PMC13373716-0", "spans": [[13, 19, "B-private_person", 1.0], [20, 28, "E-private_person", 1.0]]}
+{"id": "case-PMC13374809-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "E-private_person", 1.0], [536, 543, "B-private_person", 0.0026], [544, 550, "E-private_person", 0.0018], [726, 732, "B-private_person", 0.0017], [733, 738, "E-private_person", 0.0017]]}
+{"id": "case-PMC13378869-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 12, "I-private_person", 1.0], [42, 47, "I-private_date", 0.0018], [217, 225, "B-private_person", 0.2033]]}
+{"id": "case-PMC13379680-0", "spans": []}
+{"id": "case-PMC13379820-0", "spans": [[53, 59, "I-private_date", 0.0013], [518, 528, "I-private_email", 1.0], [529, 536, "I-private_email", 1.0], [537, 540, "E-private_email", 1.0], [544, 547, "B-private_phone", 1.0], [548, 551, "I-private_phone", 1.0], [552, 556, "E-private_phone", 1.0]]}
+{"id": "case-PMC13379869-0", "spans": [[62, 64, "B-private_person", 0.999], [66, 74, "I-private_person", 0.9986], [75, 84, "E-private_person", 0.9905], [543, 545, "B-private_person", 0.9999], [547, 555, "I-private_person", 1.0]]}
+{"id": "case-PMC13379912-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 51, "E-private_person", 1.0]]}
+{"id": "case-PMC13382138-0", "spans": [[22, 30, "S-private_person", 0.0021]]}
+{"id": "case-PMC13382334-0", "spans": []}
+{"id": "case-PMC13384874-0", "spans": [[897, 905, "I-private_email", 0.5699], [906, 913, "I-private_email", 0.5829], [914, 917, "E-private_email", 0.5639], [921, 924, "B-private_phone", 0.3004], [925, 928, "I-private_phone", 0.4553], [929, 933, "E-private_phone", 0.6087]]}
+{"id": "case-PMC13387961-0", "spans": [[8, 14, "B-private_person", 0.4135], [15, 19, "I-private_person", 0.3614], [21, 23, "E-private_person", 0.3331]]}
+{"id": "case-PMC13389259-0", "spans": [[10, 15, "S-private_person", 1.0], [374, 379, "S-private_person", 0.0147], [538, 539, "B-private_date", 0.0179], [540, 544, "E-private_date", 0.0146]]}
+{"id": "case-PMC13394684-0", "spans": [[841, 851, "I-private_email", 1.0], [852, 859, "I-private_email", 1.0], [860, 863, "E-private_email", 1.0], [868, 871, "I-private_phone", 1.0], [873, 876, "I-private_phone", 1.0], [877, 881, "E-private_phone", 1.0]]}
+{"id": "case-PMC13400233-0", "spans": []}
+{"id": "case-PMC13402550-0", "spans": []}
+{"id": "case-PMC13410484-0", "spans": [[0, 2, "B-private_person", 0.058], [3, 11, "I-private_person", 0.0667]]}
+{"id": "case-PMC13411672-0", "spans": [[504, 514, "I-account_number", 0.8155], [524, 526, "B-private_date", 0.0286], [527, 531, "I-private_date", 0.0578]]}
+{"id": "case-PMC13412110-0", "spans": [[0, 2, "B-private_person", 0.9995], [4, 12, "E-private_person", 0.9999], [500, 502, "B-private_date", 0.0135], [503, 506, "E-private_date", 0.0161]]}
+{"id": "case-PMC13412856-0", "spans": [[9, 16, "I-private_person", 0.0306], [30, 36, "B-private_person", 0.0518]]}
+{"id": "case-PMC13414741-0", "spans": [[10, 15, "E-private_person", 0.0146], [16, 20, "E-private_person", 0.012], [981, 984, "B-private_address", 0.9175], [985, 988, "I-private_address", 0.7529], [989, 993, "I-private_address", 0.6859], [995, 1004, "I-private_address", 0.6118], [1006, 1011, "I-private_address", 0.8701]]}
+{"id": "case-PMC13418522-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 12, "I-private_person", 1.0], [354, 360, "I-private_person", 1.0], [361, 368, "I-private_person", 1.0]]}
+{"id": "case-PMC13419862-0", "spans": []}
+{"id": "case-PMC13422397-0", "spans": [[13, 20, "I-private_person", 1.0], [21, 29, "E-private_person", 1.0], [112, 117, "S-private_person", 0.0013]]}
+{"id": "case-PMC13428984-0", "spans": []}
+{"id": "case-PMC13429436-0", "spans": [[175, 177, "B-private_person", 0.9999], [179, 184, "I-private_person", 1.0], [410, 411, "E-private_person", 0.003], [545, 551, "I-private_person", 0.0679], [552, 556, "I-private_person", 0.0631], [557, 560, "E-private_person", 0.0885]]}
+{"id": "case-PMC13429480-0", "spans": [[40, 42, "B-private_person", 0.5355], [44, 51, "E-private_person", 0.7037], [575, 577, "B-private_person", 0.1543], [579, 586, "I-private_person", 0.2495]]}
+{"id": "case-PMC13429746-0", "spans": [[9, 15, "B-private_person", 1.0], [29, 39, "B-private_person", 1.0], [777, 779, "B-private_person", 1.0], [781, 787, "I-private_person", 1.0]]}
+{"id": "case-PMC13429997-0", "spans": [[30, 34, "B-private_person", 1.0], [35, 47, "I-private_person", 1.0], [497, 499, "S-private_date", 0.0015]]}
+{"id": "case-PMC13430966-0", "spans": [[0, 2, "B-private_person", 0.2064], [4, 11, "I-private_person", 0.314]]}
+{"id": "case-PMC13448544-0", "spans": [[450, 452, "B-private_person", 0.0011], [592, 598, "B-private_person", 0.1098], [599, 607, "E-private_person", 0.1027], [609, 611, "E-private_person", 0.0022], [612, 616, "B-private_date", 0.0045], [617, 618, "B-private_date", 0.9588], [619, 620, "I-private_date", 0.9435], [621, 623, "E-private_date", 0.9438], [630, 637, "B-account_number", 0.0833]]}
+{"id": "case-PMC13451969-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "I-private_person", 1.0], [204, 206, "B-private_person", 1.0], [208, 213, "I-private_person", 1.0], [286, 291, "I-private_person", 0.0448], [292, 299, "I-private_person", 0.0035]]}
+{"id": "case-PMC13456767-0", "spans": [[0, 2, "B-private_person", 0.9822], [4, 9, "E-private_person", 0.9891]]}
+{"id": "case-PMC13460341-0", "spans": []}
+{"id": "case-PMC13461095-0", "spans": [[42, 44, "B-private_person", 0.086], [46, 50, "E-private_person", 0.0996], [865, 872, "I-private_email", 0.9439], [873, 880, "I-private_email", 0.9201], [881, 884, "E-private_email", 0.9829], [889, 891, "I-private_phone", 0.4801], [892, 896, "I-private_phone", 0.6306], [897, 903, "E-private_phone", 0.6999]]}
+{"id": "case-PMC13468001-0", "spans": [[577, 580, "B-private_phone", 1.0], [581, 584, "I-private_phone", 1.0], [585, 589, "I-private_phone", 1.0], [590, 593, "I-private_phone", 1.0], [594, 597, "E-private_phone", 1.0]]}
+{"id": "case-PMC13469638-0", "spans": []}
+{"id": "case-PMC13472603-0", "spans": [[7, 9, "B-private_person", 0.9983], [11, 17, "I-private_person", 0.9992], [962, 969, "B-private_email", 0.999], [970, 977, "I-private_email", 0.9977], [978, 981, "E-private_email", 0.9996], [985, 990, "B-private_phone", 0.9997], [991, 997, "E-private_phone", 0.9992]]}
+{"id": "case-PMC13474190-0", "spans": [[9, 15, "E-private_person", 0.9051], [29, 35, "B-private_person", 1.0], [51, 53, "B-private_person", 0.9999], [55, 61, "I-private_person", 0.9999]]}
+{"id": "case-PMC13475036-0", "spans": [[4, 8, "E-private_person", 0.0984], [153, 155, "B-private_person", 0.9998], [157, 161, "I-private_person", 0.9998], [454, 467, "I-private_person", 0.0755], [551, 553, "B-private_person", 0.9995], [555, 559, "E-private_person", 0.9996]]}
+{"id": "case-PMC13484732-0", "spans": [[0, 2, "B-private_person", 0.9994], [4, 10, "E-private_person", 0.9997]]}
+{"id": "case-PMC13491629-0", "spans": [[0, 2, "B-private_person", 0.9988], [4, 7, "I-private_person", 0.998], [8, 11, "I-private_person", 0.9985], [13, 20, "E-private_person", 0.999], [112, 117, "B-private_person", 0.0068], [118, 120, "I-private_person", 0.0047], [121, 128, "S-private_person", 0.0065], [265, 271, "B-account_number", 0.0012], [277, 279, "B-account_number", 0.7719], [280, 286, "I-account_number", 0.6943], [288, 295, "B-private_date", 0.0095], [296, 304, "B-private_date", 0.0952], [305, 309, "I-private_date", 0.1846]]}
+{"id": "case-PMC13492178-0", "spans": []}
+{"id": "case-PMC13492260-0", "spans": [[256, 266, "B-private_person", 0.0011], [472, 475, "B-private_phone", 0.0477], [476, 479, "I-private_phone", 0.0607], [480, 484, "E-private_phone", 0.0983]]}
+{"id": "case-PMC13495540-0", "spans": []}
+{"id": "case-PMC13498670-0", "spans": []}
+{"id": "case-PMC13499494-0", "spans": [[250, 252, "B-private_date", 0.7476], [253, 255, "I-private_date", 0.721], [256, 260, "I-private_date", 0.6498], [262, 266, "B-account_number", 0.0078], [267, 275, "B-account_number", 0.2526]]}
+{"id": "case-PMC13499947-0", "spans": []}
+{"id": "case-PMC13503375-0", "spans": []}
+{"id": "case-PMC13506154-0", "spans": [[8, 15, "S-private_person", 0.0112], [388, 393, "S-private_person", 0.0198], [394, 397, "I-private_person", 0.0021], [398, 407, "S-private_person", 0.0258]]}
+{"id": "case-PMC13508884-0", "spans": [[7, 9, "B-private_person", 0.001], [11, 17, "I-private_person", 0.0024]]}
+{"id": "case-PMC13510472-0", "spans": [[0, 2, "B-private_person", 0.0029], [8, 11, "B-private_person", 0.053], [13, 19, "E-private_person", 0.0653]]}
+{"id": "case-PMC13517993-0", "spans": []}
+{"id": "case-PMC13519806-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 12, "E-private_person", 1.0]]}
+{"id": "case-PMC13533029-0", "spans": [[9, 16, "B-private_person", 0.955], [30, 35, "S-private_person", 0.9692], [699, 701, "B-private_person", 0.9925], [703, 710, "I-private_person", 0.9952]]}
+{"id": "case-PMC13541090-0", "spans": [[16, 21, "S-private_person", 0.0032]]}
+{"id": "case-PMC13543009-0", "spans": []}
+{"id": "case-PMC13544677-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "I-private_person", 1.0]]}
+{"id": "case-PMC13550960-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 0.9998], [8, 11, "I-private_person", 1.0], [13, 21, "E-private_person", 1.0]]}
+{"id": "case-PMC13563460-0", "spans": [[0, 2, "B-private_person", 0.6369], [4, 7, "I-private_person", 0.01], [8, 11, "B-private_person", 0.5978], [13, 19, "E-private_person", 0.8013]]}
+{"id": "case-PMC13568741-0", "spans": [[14, 16, "B-private_person", 1.0], [18, 25, "E-private_person", 1.0], [276, 278, "B-private_person", 0.9995], [280, 286, "E-private_person", 1.0], [294, 300, "I-private_date", 0.0081], [301, 310, "E-private_date", 0.0066], [323, 330, "E-private_person", 0.001]]}
+{"id": "case-PMC13571261-0", "spans": []}
+{"id": "case-PMC13573176-0", "spans": []}
+{"id": "case-PMC13576241-0", "spans": [[819, 822, "B-private_phone", 0.0147], [823, 826, "I-private_phone", 0.007], [827, 831, "E-private_phone", 0.026]]}
+{"id": "case-PMC13577860-0", "spans": [[532, 535, "B-private_address", 0.044], [536, 542, "I-private_address", 0.0199], [543, 545, "I-private_address", 0.0132], [547, 559, "I-private_address", 0.0102], [561, 566, "E-private_address", 0.0315]]}
+{"id": "case-PMC13579644-0", "spans": [[8, 14, "B-private_person", 0.0014], [15, 20, "I-private_person", 0.0014], [22, 24, "E-private_person", 0.0019]]}
+{"id": "case-PMC13580694-0", "spans": [[9, 16, "I-private_person", 1.0], [30, 39, "I-private_person", 1.0], [619, 622, "B-private_address", 0.0038], [659, 663, "B-private_date", 0.9998], [664, 667, "E-private_date", 1.0]]}
+{"id": "case-PMC13584301-0", "spans": [[564, 571, "I-private_email", 1.0], [572, 576, "I-private_email", 1.0], [577, 584, "I-private_email", 1.0], [585, 588, "E-private_email", 1.0], [592, 595, "B-private_phone", 1.0], [596, 599, "I-private_phone", 1.0], [600, 604, "E-private_phone", 1.0]]}
+{"id": "case-PMC13587022-0", "spans": []}
+{"id": "case-PMC13588468-0", "spans": []}
+{"id": "case-PMC13588474-0", "spans": []}
+{"id": "case-PMC13589352-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 10, "E-private_person", 1.0], [154, 162, "B-private_person", 0.0271], [203, 205, "B-private_person", 0.9998], [207, 213, "I-private_person", 0.9999], [475, 481, "S-private_person", 0.0212], [491, 500, "S-private_person", 0.0468], [523, 528, "B-private_person", 0.0122], [529, 534, "E-private_person", 0.0209]]}
+{"id": "case-PMC13590458-0", "spans": [[30, 36, "I-private_person", 0.0032], [37, 42, "I-private_person", 0.007], [575, 577, "B-private_date", 0.9984], [578, 580, "I-private_date", 0.9986], [581, 583, "E-private_date", 0.9934], [590, 597, "E-account_number", 0.2388]]}
+{"id": "case-PMC13591739-0", "spans": [[0, 2, "B-private_person", 0.0031], [4, 9, "E-private_person", 0.0045]]}
+{"id": "case-PMC13598386-0", "spans": [[857, 859, "B-private_person", 0.9999], [861, 871, "I-private_person", 1.0]]}
+{"id": "case-PMC13600141-0", "spans": [[29, 31, "B-private_person", 1.0], [33, 38, "I-private_person", 1.0], [339, 342, "B-private_phone", 1.0], [343, 346, "I-private_phone", 1.0], [347, 351, "E-private_phone", 1.0]]}
+{"id": "case-PMC13600327-0", "spans": []}
+{"id": "case-PMC13600763-0", "spans": [[36, 38, "B-private_person", 0.9993], [40, 46, "E-private_person", 0.9994]]}
+{"id": "case-PMC13604307-0", "spans": []}
+{"id": "case-PMC13605737-0", "spans": [[0, 2, "B-private_person", 0.8916], [8, 11, "B-private_person", 0.9211], [13, 18, "E-private_person", 0.9787]]}
+{"id": "case-PMC13612149-0", "spans": []}
+{"id": "case-PMC13615768-0", "spans": []}
+{"id": "case-PMC13616212-0", "spans": []}
+{"id": "case-PMC13616442-0", "spans": []}
+{"id": "case-PMC13619177-0", "spans": []}
+{"id": "case-PMC13623231-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 53, "E-private_person", 1.0], [79, 83, "B-private_date", 0.0021], [623, 625, "B-private_person", 1.0], [627, 632, "E-private_person", 1.0]]}
+{"id": "case-PMC13623267-0", "spans": [[36, 38, "B-private_person", 0.0044], [40, 50, "E-private_person", 0.0034]]}
+{"id": "case-PMC13623569-0", "spans": [[0, 2, "B-private_person", 0.2608], [4, 9, "I-private_person", 0.2961]]}
+{"id": "case-PMC13627352-0", "spans": [[9, 16, "S-private_person", 0.9997], [30, 37, "S-private_person", 0.9998]]}
+{"id": "case-PMC13637814-0", "spans": [[38, 40, "B-private_person", 0.9999], [42, 47, "I-private_person", 0.9999]]}
+{"id": "case-PMC13643588-0", "spans": []}
+{"id": "case-PMC13645890-0", "spans": [[7, 9, "B-private_person", 0.9891], [11, 19, "E-private_person", 0.9911]]}
+{"id": "case-PMC13646150-0", "spans": [[0, 2, "B-private_person", 0.0874], [4, 12, "I-private_person", 0.0824], [601, 609, "E-private_person", 0.0084]]}
+{"id": "case-PMC13649980-0", "spans": [[9, 16, "B-private_person", 0.002], [30, 36, "B-private_person", 0.0026]]}
+{"id": "case-PMC13653492-0", "spans": []}
+{"id": "case-PMC13656835-0", "spans": []}
+{"id": "case-PMC13657957-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 9, "E-private_person", 1.0]]}
+{"id": "case-PMC13661184-0", "spans": [[13, 21, "B-private_person", 0.673], [22, 26, "E-private_person", 0.7237], [290, 302, "I-private_person", 0.3053]]}
+{"id": "case-PMC13668062-0", "spans": []}
+{"id": "case-PMC13668426-0", "spans": [[10, 17, "I-private_person", 1.0], [18, 22, "I-private_person", 1.0], [100, 104, "E-private_person", 0.3715], [489, 492, "S-private_person", 0.0018]]}
+{"id": "case-PMC13669895-0", "spans": []}
+{"id": "case-PMC13670939-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 8, "I-private_person", 1.0]]}
+{"id": "case-PMC13671380-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 9, "E-private_person", 1.0]]}
+{"id": "case-PMC13671734-0", "spans": [[36, 38, "B-private_person", 0.9993], [40, 45, "I-private_person", 0.9995]]}
+{"id": "case-PMC13672811-0", "spans": [[7, 9, "B-private_person", 0.1202], [11, 18, "E-private_person", 0.1132]]}
+{"id": "case-PMC13675108-0", "spans": []}
+{"id": "case-PMC13676353-0", "spans": []}
+{"id": "case-PMC13676776-0", "spans": [[0, 2, "B-private_person", 0.961], [4, 12, "E-private_person", 0.9761]]}
+{"id": "case-PMC13677117-0", "spans": [[0, 2, "B-private_person", 0.0102], [4, 8, "E-private_person", 0.0184]]}
+{"id": "case-PMC13680730-0", "spans": [[42, 44, "B-private_person", 0.9839], [46, 56, "I-private_person", 0.9936], [58, 64, "E-private_person", 0.0691]]}
+{"id": "case-PMC13682492-0", "spans": [[0, 2, "B-private_person", 0.0017], [4, 12, "I-private_person", 0.0021]]}
+{"id": "case-PMC13682603-0", "spans": [[36, 38, "B-private_person", 0.9999], [40, 45, "E-private_person", 1.0], [218, 223, "E-private_person", 0.993], [224, 225, "E-private_person", 0.0868]]}
+{"id": "case-PMC13683597-0", "spans": [[0, 2, "B-private_person", 0.9998], [4, 7, "I-private_person", 0.9999], [8, 11, "I-private_person", 1.0], [13, 18, "I-private_person", 1.0], [180, 189, "E-private_person", 0.0109]]}
+{"id": "case-PMC13684896-0", "spans": []}
+{"id": "case-PMC13688289-0", "spans": [[9, 14, "E-private_person", 0.8289], [28, 37, "B-private_person", 0.9731], [438, 440, "S-private_person", 0.0168], [545, 546, "B-private_date", 0.8321], [547, 550, "E-private_date", 0.8465]]}
+{"id": "case-PMC13688329-0", "spans": [[13, 22, "B-private_person", 0.0184], [23, 28, "I-private_person", 0.0177], [458, 468, "I-private_person", 0.0015], [834, 839, "B-private_phone", 0.9975], [840, 846, "E-private_phone", 0.9957]]}
+{"id": "case-PMC13688684-0", "spans": [[0, 2, "B-private_person", 0.0016], [3, 11, "I-private_person", 0.0015], [12, 17, "E-private_person", 0.0021], [993, 998, "I-private_email", 1.0], [999, 1003, "I-private_email", 1.0], [1004, 1011, "I-private_email", 1.0], [1012, 1015, "E-private_email", 1.0], [1020, 1023, "I-private_phone", 0.9999], [1025, 1028, "I-private_phone", 0.9999], [1029, 1033, "E-private_phone", 0.9999]]}
+{"id": "case-PMC13689294-0", "spans": []}
+{"id": "case-PMC13690063-0", "spans": [[0, 2, "B-private_person", 0.6689], [3, 8, "E-private_person", 0.5655], [102, 107, "S-private_person", 0.8661], [184, 197, "B-private_date", 0.0025], [198, 201, "B-private_date", 0.0047], [202, 204, "E-private_date", 0.0021], [685, 689, "B-private_date", 0.6466], [690, 694, "I-private_date", 0.9994], [695, 697, "I-private_date", 0.9997], [698, 700, "E-private_date", 0.9978], [707, 715, "I-account_number", 0.999]]}
+{"id": "case-PMC13690673-0", "spans": []}
+{"id": "case-PMC13693568-0", "spans": [[19, 27, "E-private_person", 0.0012]]}
+{"id": "case-PMC13693573-0", "spans": []}
+{"id": "case-PMC13693819-0", "spans": [[0, 2, "B-private_person", 0.9916], [4, 7, "I-private_person", 0.9325], [8, 11, "I-private_person", 0.9034], [13, 19, "I-private_person", 0.9706], [39, 43, "B-private_person", 0.001], [318, 326, "B-private_person", 0.0016]]}
+{"id": "case-PMC13695496-0", "spans": [[13, 21, "B-private_person", 0.9996], [22, 30, "E-private_person", 0.9997]]}
+{"id": "case-PMC13695500-0", "spans": [[93, 96, "B-private_date", 0.0015], [452, 454, "B-private_person", 0.9999], [456, 463, "E-private_person", 1.0], [1001, 1003, "B-private_person", 0.9996], [1005, 1013, "I-private_person", 0.9998], [1039, 1041, "B-private_date", 0.0055], [1042, 1044, "I-private_date", 0.0116], [1045, 1049, "E-private_date", 0.0207]]}
+{"id": "case-PMC13695978-0", "spans": [[0, 2, "B-private_person", 0.9994], [4, 12, "I-private_person", 0.9997]]}
+{"id": "case-PMC13696064-0", "spans": [[36, 38, "B-private_person", 1.0], [40, 45, "I-private_person", 1.0]]}
+{"id": "case-PMC13703123-0", "spans": [[25, 27, "B-private_person", 0.9204], [29, 33, "I-private_person", 0.9521], [286, 293, "B-private_person", 0.988], [294, 302, "I-private_person", 0.983]]}
+{"id": "case-PMC13703165-0", "spans": []}
+{"id": "case-PMC13705135-0", "spans": []}
+{"id": "case-PMC13713667-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 7, "I-private_person", 0.9999], [8, 11, "I-private_person", 1.0], [13, 24, "I-private_person", 1.0]]}
+{"id": "case-PMC13716984-0", "spans": []}
+{"id": "case-PMC13718258-0", "spans": []}
+{"id": "case-PMC13720681-0", "spans": [[0, 9, "B-private_person", 0.0022], [10, 17, "E-private_person", 0.052], [297, 299, "B-private_person", 0.9998], [301, 308, "I-private_person", 0.9998], [407, 414, "B-private_person", 0.0395], [415, 423, "E-private_person", 0.0035], [530, 532, "B-private_person", 0.9996], [534, 541, "I-private_person", 0.9997], [662, 667, "S-private_person", 0.0337]]}
+{"id": "case-PMC13722500-0", "spans": []}
+{"id": "case-PMC13723258-0", "spans": [[376, 378, "B-private_date", 0.9646], [379, 381, "I-private_date", 0.9803], [382, 386, "E-private_date", 0.9502], [393, 401, "B-account_number", 0.9981]]}
+{"id": "case-PMC13723287-0", "spans": []}
+{"id": "case-PMC13726744-0", "spans": []}
+{"id": "case-PMC13730793-0", "spans": [[8, 17, "B-private_person", 0.0041], [18, 23, "E-private_person", 0.0019]]}
+{"id": "case-PMC13730796-0", "spans": [[8, 12, "I-private_person", 0.0089], [13, 18, "I-private_person", 0.0069]]}
+{"id": "case-PMC13730924-0", "spans": [[7, 9, "B-private_person", 0.9999], [11, 18, "E-private_person", 1.0]]}
+{"id": "case-PMC13736085-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 0.9999], [8, 11, "I-private_person", 1.0], [13, 21, "I-private_person", 1.0]]}
+{"id": "case-PMC13738059-0", "spans": [[9, 17, "I-private_person", 1.0], [31, 36, "B-private_person", 1.0], [936, 943, "I-private_email", 0.9998], [944, 951, "I-private_email", 0.9993], [952, 955, "E-private_email", 0.9996], [959, 962, "B-private_phone", 0.9941], [963, 966, "I-private_phone", 0.9967], [967, 971, "E-private_phone", 0.9981]]}
+{"id": "case-PMC13740697-0", "spans": []}
+{"id": "case-PMC13744408-0", "spans": [[374, 382, "E-private_person", 0.0019], [499, 506, "B-private_person", 0.9958], [508, 513, "B-private_person", 0.008], [519, 525, "E-private_person", 0.7609]]}
+{"id": "case-PMC13746961-0", "spans": [[36, 38, "B-private_person", 1.0], [40, 47, "I-private_person", 1.0]]}
+{"id": "case-PMC13747378-0", "spans": [[0, 2, "B-private_person", 0.3598], [4, 9, "E-private_person", 0.3507], [587, 594, "I-private_email", 0.9998], [595, 602, "I-private_email", 0.9997], [603, 606, "E-private_email", 0.9999], [610, 613, "B-private_phone", 0.9999], [614, 617, "I-private_phone", 0.9999], [618, 622, "E-private_phone", 1.0]]}
+{"id": "case-PMC13747863-0", "spans": [[38, 40, "B-private_person", 0.9882], [42, 47, "E-private_person", 0.9845]]}
+{"id": "case-PMC13750364-0", "spans": [[0, 2, "B-private_person", 0.9783], [3, 11, "I-private_person", 0.9976], [41, 48, "S-private_person", 0.0011], [557, 565, "I-private_person", 0.0523], [566, 574, "I-private_person", 0.0268], [735, 739, "B-private_date", 0.6848], [740, 742, "I-private_date", 0.1313], [743, 745, "E-private_date", 0.2338], [752, 755, "B-private_phone", 0.9695], [756, 760, "I-private_phone", 0.9878]]}
+{"id": "case-PMC13750469-0", "spans": []}
+{"id": "case-PMC13750831-0", "spans": [[9, 16, "S-private_person", 0.7058], [30, 35, "E-private_person", 0.9711], [630, 633, "B-private_phone", 0.9952], [634, 637, "I-private_phone", 0.9935], [638, 642, "E-private_phone", 0.9977]]}
+{"id": "case-PMC13751396-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 10, "E-private_person", 0.9999]]}
+{"id": "case-PMC13751594-0", "spans": [[22, 32, "E-private_person", 0.973], [112, 122, "B-private_person", 0.0049], [125, 129, "E-private_person", 0.0016]]}
+{"id": "case-PMC13752678-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 10, "I-private_person", 1.0], [179, 186, "E-private_person", 0.0011]]}
+{"id": "case-PMC13752997-0", "spans": []}
+{"id": "case-PMC13754513-0", "spans": [[238, 240, "B-private_person", 1.0], [242, 247, "E-private_person", 1.0], [371, 373, "B-private_person", 1.0], [375, 380, "E-private_person", 1.0], [577, 579, "B-private_person", 0.9998], [580, 583, "I-private_person", 0.9998], [584, 589, "E-private_person", 0.9865]]}
+{"id": "case-PMC13755461-0", "spans": []}
+{"id": "case-PMC13755702-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 14, "E-private_person", 1.0]]}
+{"id": "case-PMC13764520-0", "spans": []}
+{"id": "case-PMC13764600-0", "spans": [[10, 16, "B-private_person", 0.9994], [17, 25, "I-private_person", 0.9996], [526, 534, "E-private_person", 0.0036]]}
+{"id": "case-PMC13770202-0", "spans": [[13, 20, "B-private_person", 0.0012], [21, 30, "E-private_person", 0.0014]]}
+{"id": "case-PMC13771073-0", "spans": []}
+{"id": "case-PMC13773630-0", "spans": []}
+{"id": "case-PMC13777655-0", "spans": [[36, 38, "B-private_person", 1.0], [40, 50, "I-private_person", 1.0]]}
+{"id": "case-PMC13778485-0", "spans": [[13, 19, "B-private_person", 0.1313], [20, 25, "I-private_person", 0.0852]]}
+{"id": "case-PMC13780987-0", "spans": [[556, 558, "B-private_person", 1.0], [560, 566, "I-private_person", 1.0], [854, 860, "B-private_person", 0.9902], [863, 870, "I-private_person", 0.9994], [901, 903, "S-private_date", 0.0021]]}
+{"id": "case-PMC13781718-0", "spans": []}
+{"id": "case-PMC13783524-0", "spans": [[44, 46, "B-private_person", 0.9983], [48, 53, "E-private_person", 1.0]]}
+{"id": "case-PMC13784514-0", "spans": [[0, 2, "B-private_person", 0.0184], [4, 10, "E-private_person", 0.0227], [734, 743, "I-private_email", 1.0], [744, 751, "I-private_email", 1.0], [752, 755, "E-private_email", 1.0], [760, 762, "I-private_phone", 1.0], [763, 767, "I-private_phone", 1.0], [768, 774, "E-private_phone", 1.0]]}
+{"id": "case-PMC13784994-0", "spans": []}
+{"id": "case-PMC13785422-0", "spans": [[36, 38, "B-private_person", 0.0012]]}
+{"id": "case-PMC13788761-0", "spans": [[836, 837, "B-private_date", 0.9988], [838, 847, "I-private_date", 0.9984], [848, 852, "I-private_date", 0.9958], [859, 867, "I-account_number", 0.9977]]}
+{"id": "case-PMC13788943-0", "spans": [[4, 12, "B-private_person", 0.1509], [13, 20, "E-private_person", 0.0913]]}
+{"id": "case-PMC13788972-0", "spans": [[10, 15, "S-private_person", 0.9986], [191, 195, "B-private_person", 0.9963], [196, 201, "E-private_person", 0.9984], [609, 612, "B-private_phone", 0.9805], [613, 616, "I-private_phone", 0.9847], [617, 621, "I-private_phone", 0.9885], [622, 625, "I-private_phone", 0.9926], [626, 629, "E-private_phone", 0.9974]]}
+{"id": "case-PMC13793071-0", "spans": []}
+{"id": "case-PMC13794067-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 7, "I-private_person", 1.0], [8, 11, "I-private_person", 1.0], [13, 19, "E-private_person", 1.0], [172, 173, "I-private_person", 0.0031], [174, 180, "S-private_person", 0.9877]]}
+{"id": "case-PMC13797052-0", "spans": [[532, 541, "I-private_email", 1.0], [542, 549, "I-private_email", 1.0], [550, 553, "E-private_email", 1.0], [557, 562, "B-private_phone", 1.0], [563, 569, "E-private_phone", 1.0]]}
+{"id": "case-PMC13797508-0", "spans": [[679, 687, "I-private_email", 1.0], [688, 695, "I-private_email", 1.0], [696, 699, "E-private_email", 1.0], [703, 708, "B-private_phone", 1.0], [709, 715, "E-private_phone", 1.0]]}
+{"id": "case-PMC13797644-0", "spans": [[0, 2, "B-private_person", 0.9999], [4, 7, "I-private_person", 1.0], [8, 11, "I-private_person", 1.0], [13, 17, "I-private_person", 1.0], [588, 595, "E-private_person", 0.9391]]}
+{"id": "case-PMC13801812-0", "spans": [[8, 11, "I-private_person", 0.9998], [13, 20, "I-private_person", 0.9997], [78, 85, "E-private_person", 0.0046], [252, 254, "B-private_person", 0.0035], [256, 263, "E-private_person", 0.0112]]}
+{"id": "case-PMC13802079-0", "spans": []}
+{"id": "case-PMC13803288-0", "spans": [[8, 15, "I-private_person", 0.1527], [16, 21, "I-private_person", 0.1451], [23, 25, "E-private_person", 0.0011], [913, 924, "I-private_email", 1.0], [925, 932, "I-private_email", 1.0], [933, 936, "E-private_email", 1.0], [940, 943, "B-private_phone", 1.0], [944, 947, "I-private_phone", 1.0], [948, 952, "E-private_phone", 1.0]]}
+{"id": "case-PMC13811322-0", "spans": []}
+{"id": "case-PMC13811532-0", "spans": [[38, 40, "B-private_person", 0.9999], [42, 49, "E-private_person", 0.9999]]}
+{"id": "case-PMC13811701-0", "spans": []}
+{"id": "case-PMC13812681-0", "spans": []}
+{"id": "case-PMC13812696-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 7, "I-private_person", 1.0], [8, 11, "I-private_person", 1.0], [13, 23, "I-private_person", 1.0]]}
+{"id": "case-PMC13815762-0", "spans": [[44, 46, "B-private_person", 1.0], [48, 56, "E-private_person", 1.0], [110, 112, "B-private_date", 0.0094], [113, 115, "E-private_date", 0.0023], [142, 144, "B-private_date", 0.0019], [365, 367, "B-private_date", 0.4507], [368, 370, "E-private_date", 0.5147]]}
+{"id": "case-PMC13816027-0", "spans": [[16, 21, "E-private_person", 0.0013], [274, 276, "B-private_date", 0.0028], [277, 279, "E-private_date", 0.001], [668, 673, "I-private_email", 1.0], [674, 682, "I-private_email", 1.0], [683, 687, "I-private_email", 1.0], [688, 695, "I-private_email", 1.0], [696, 699, "E-private_email", 1.0], [703, 706, "B-private_phone", 1.0], [707, 710, "I-private_phone", 1.0], [711, 715, "I-private_phone", 1.0], [716, 719, "I-private_phone", 1.0], [720, 723, "E-private_phone", 1.0]]}
+{"id": "case-PMC13816164-0", "spans": []}
+{"id": "case-PMC13816389-0", "spans": [[0, 2, "B-private_person", 0.0017], [4, 10, "I-private_person", 1.0], [11, 19, "E-private_person", 1.0], [100, 104, "I-private_person", 1.0], [105, 110, "E-private_person", 1.0]]}
+{"id": "case-PMC13816538-0", "spans": [[10, 17, "I-private_person", 0.1943]]}
+{"id": "case-PMC13817867-0", "spans": []}
+{"id": "case-PMC13817896-0", "spans": [[7, 9, "B-private_person", 1.0], [11, 20, "I-private_person", 1.0], [55, 57, "B-private_date", 0.1092], [58, 64, "I-private_date", 0.0696], [65, 69, "E-private_date", 0.0151], [70, 75, "I-private_date", 0.003], [76, 85, "E-private_date", 0.0011], [950, 954, "B-private_date", 0.0067], [955, 957, "E-private_date", 0.0147]]}
+{"id": "case-PMC13821578-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 10, "I-private_person", 1.0], [175, 177, "B-private_person", 1.0], [179, 185, "I-private_person", 1.0], [365, 367, "B-private_person", 1.0], [369, 375, "I-private_person", 1.0], [441, 444, "I-account_number", 0.0025], [445, 449, "I-account_number", 0.0031], [450, 451, "I-account_number", 0.0042], [452, 457, "E-account_number", 0.0065]]}
+{"id": "case-PMC13821755-0", "spans": [[36, 38, "B-private_person", 0.9999], [40, 45, "I-private_person", 1.0]]}
+{"id": "case-PMC13830035-0", "spans": [[8, 18, "B-private_person", 0.0181], [384, 393, "B-private_address", 0.0035], [409, 411, "B-private_date", 0.9988], [412, 417, "E-private_date", 0.9993]]}
+{"id": "case-PMC13831213-0", "spans": [[427, 429, "B-private_person", 0.9998], [431, 436, "I-private_person", 0.9999], [437, 441, "I-private_person", 0.9993], [442, 452, "I-private_person", 0.9997], [822, 829, "B-private_person", 1.0], [830, 842, "I-private_person", 1.0], [871, 874, "B-private_address", 0.9972], [875, 882, "I-private_address", 0.997], [883, 885, "I-private_address", 0.9988], [887, 894, "I-private_address", 0.9987], [896, 901, "E-private_address", 0.9989]]}
+{"id": "case-PMC13835398-0", "spans": []}
+{"id": "case-PMC13840335-0", "spans": [[91, 93, "B-private_person", 0.8823], [95, 100, "E-private_person", 0.9384]]}
+{"id": "case-PMC13840718-0", "spans": [[4, 8, "B-private_person", 0.0194], [9, 15, "I-private_person", 0.0174], [210, 212, "B-private_person", 0.0072], [214, 220, "E-private_person", 0.0128], [766, 768, "E-private_date", 0.0013]]}
+{"id": "case-PMC13842642-0", "spans": [[0, 2, "B-private_person", 0.9864], [4, 7, "I-private_person", 0.6948], [8, 11, "I-private_person", 0.9795], [13, 18, "E-private_person", 0.9974]]}
+{"id": "case-PMC13844634-0", "spans": []}
+{"id": "case-PMC13847139-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 55, "I-private_person", 1.0]]}
+{"id": "case-PMC13847234-0", "spans": [[30, 34, "I-private_person", 1.0], [35, 41, "I-private_person", 1.0], [375, 382, "B-private_person", 0.9994], [415, 422, "B-private_person", 0.951]]}
+{"id": "case-PMC13847253-0", "spans": []}
+{"id": "case-PMC13847776-0", "spans": [[0, 2, "B-private_person", 0.9991], [4, 7, "I-private_person", 0.9994], [8, 11, "I-private_person", 0.9995], [13, 18, "E-private_person", 0.9996], [38, 40, "B-private_person", 0.9996], [42, 47, "I-private_person", 1.0], [430, 438, "B-private_person", 0.7052], [439, 445, "I-private_person", 0.062], [446, 451, "E-private_person", 0.3198], [452, 459, "E-private_person", 0.0037]]}
+{"id": "case-PMC13847861-0", "spans": []}
+{"id": "case-PMC13848103-0", "spans": [[24, 26, "B-private_person", 1.0], [28, 33, "I-private_person", 1.0], [761, 763, "B-private_person", 0.9966], [764, 769, "I-private_person", 0.9974], [770, 775, "E-private_person", 0.0045]]}
+{"id": "case-PMC13849032-0", "spans": []}
+{"id": "case-PMC13849885-0", "spans": []}
+{"id": "case-PMC13850042-0", "spans": [[13, 18, "I-private_person", 1.0], [19, 23, "I-private_person", 1.0], [130, 138, "E-private_person", 0.0022], [238, 247, "I-private_email", 1.0], [248, 252, "I-private_email", 1.0], [253, 260, "I-private_email", 1.0], [261, 264, "E-private_email", 1.0], [268, 273, "I-private_phone", 1.0], [274, 280, "I-private_phone", 1.0]]}
+{"id": "case-PMC13850730-0", "spans": [[8, 12, "B-private_person", 0.0267], [13, 20, "E-private_person", 0.0232]]}
+{"id": "case-PMC13851202-0", "spans": []}
+{"id": "case-PMC13854062-0", "spans": []}
+{"id": "case-PMC13856032-0", "spans": []}
+{"id": "case-PMC13856380-0", "spans": [[122, 124, "B-private_person", 0.9999], [126, 135, "I-private_person", 0.9999], [470, 479, "B-private_person", 0.0067], [651, 653, "B-private_person", 0.9999], [655, 664, "I-private_person", 1.0], [862, 868, "B-private_person", 0.9643], [869, 875, "I-private_person", 0.9602], [877, 879, "E-private_person", 0.7531], [880, 884, "E-private_person", 0.0101], [885, 887, "B-private_date", 0.9999], [888, 891, "I-private_date", 1.0], [892, 896, "E-private_date", 1.0], [903, 910, "E-private_phone", 0.92]]}
+{"id": "case-PMC13858971-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 10, "E-private_person", 1.0], [580, 583, "S-private_person", 0.0053], [727, 729, "B-private_person", 0.9997], [731, 737, "E-private_person", 0.9998]]}
+{"id": "case-PMC13859940-0", "spans": []}
+{"id": "case-PMC13860213-0", "spans": [[0, 2, "B-private_person", 0.0562], [8, 11, "I-private_person", 0.1883], [13, 17, "I-private_person", 0.4134]]}
+{"id": "case-PMC13861018-0", "spans": [[9, 18, "B-private_person", 0.9981], [32, 40, "B-private_person", 1.0], [42, 54, "B-private_person", 0.7639], [55, 62, "I-private_person", 0.1234], [116, 118, "B-private_person", 0.9989], [120, 129, "I-private_person", 1.0], [365, 367, "B-private_person", 0.0034]]}
+{"id": "case-PMC13862720-0", "spans": []}
+{"id": "case-PMC13864148-0", "spans": [[30, 35, "B-private_person", 0.8594], [36, 42, "E-private_person", 0.9311], [214, 220, "I-private_person", 0.0166], [221, 228, "I-private_person", 0.0036]]}
+{"id": "case-PMC13866207-0", "spans": [[272, 275, "I-private_person", 0.0228], [276, 278, "E-private_person", 0.0475], [453, 455, "I-private_date", 0.0017], [609, 611, "B-private_person", 0.9857], [613, 621, "I-private_person", 0.9786], [803, 805, "B-private_person", 0.9865], [807, 814, "I-private_person", 0.9915]]}
+{"id": "case-PMC13871290-0", "spans": []}
+{"id": "case-PMC13873242-0", "spans": [[38, 40, "B-private_person", 1.0], [42, 50, "I-private_person", 1.0], [669, 671, "I-private_phone", 0.9999], [672, 676, "I-private_phone", 0.9999], [677, 683, "E-private_phone", 1.0]]}
+{"id": "case-PMC13873590-0", "spans": [[47, 49, "B-private_person", 0.9999], [51, 58, "I-private_person", 1.0], [256, 261, "I-private_person", 0.2041], [262, 268, "I-private_person", 0.2436], [270, 272, "I-private_person", 0.1521], [273, 281, "E-private_person", 0.0535]]}
+{"id": "case-PMC13875723-0", "spans": [[7, 9, "B-private_person", 0.9999], [11, 16, "I-private_person", 0.9999], [632, 640, "I-private_email", 0.0244], [641, 648, "I-private_email", 0.0182], [649, 652, "E-private_email", 0.0152], [657, 659, "I-private_phone", 0.0091], [660, 664, "I-private_phone", 0.0169], [665, 671, "E-private_phone", 0.0217]]}
+{"id": "case-PMC13875951-0", "spans": [[28, 30, "B-private_date", 0.002], [31, 33, "E-private_date", 0.0013], [421, 424, "B-private_address", 0.9879], [425, 430, "I-private_address", 0.9933], [431, 439, "I-private_address", 0.9744], [441, 448, "I-private_address", 0.9949], [450, 453, "I-account_number", 0.9999], [454, 457, "I-account_number", 0.9998]]}
+{"id": "case-PMC13877130-0", "spans": [[262, 265, "B-private_address", 0.9996], [266, 271, "I-private_address", 0.9995], [272, 278, "I-private_address", 0.9994], [280, 287, "I-private_address", 0.9996], [289, 294, "E-private_address", 0.9995]]}
+{"id": "case-PMC13877420-0", "spans": []}
+{"id": "case-PMC3163770-0", "spans": [[8, 11, "B-private_person", 0.0012]]}
+{"id": "case-PMC3418019-0", "spans": [[0, 2, "B-private_person", 0.9996], [3, 7, "E-private_person", 0.9996], [204, 211, "E-private_person", 0.035], [524, 535, "B-private_person", 0.0016], [540, 542, "B-private_address", 0.688], [543, 545, "E-private_address", 0.8522], [651, 660, "B-private_person", 0.0096], [776, 778, "B-private_address", 0.9999], [779, 782, "I-private_address", 0.9997], [783, 787, "I-private_address", 0.9998], [789, 798, "I-private_address", 0.9999], [800, 803, "I-private_address", 0.9997], [804, 807, "I-private_address", 0.9995]]}
+{"id": "case-PMC4391887-0", "spans": [[0, 2, "B-private_person", 0.0057], [4, 11, "I-private_person", 0.0112], [804, 806, "B-private_person", 0.0101], [808, 818, "E-private_person", 0.0176]]}
+{"id": "case-PMC4461945-0", "spans": [[9, 16, "S-private_person", 0.9832], [30, 34, "S-private_person", 0.9988]]}
+{"id": "case-PMC4855352-0", "spans": []}
+{"id": "case-PMC4997775-0", "spans": []}
+{"id": "case-PMC5704831-0", "spans": []}
+{"id": "case-PMC6015693-0", "spans": [[24, 26, "B-private_person", 1.0], [28, 37, "I-private_person", 1.0], [354, 358, "B-private_person", 0.9994], [359, 368, "E-private_person", 0.9997]]}
+{"id": "case-PMC6159111-0", "spans": [[9, 16, "E-private_person", 0.9456], [30, 36, "B-private_person", 0.9999], [46, 52, "B-private_person", 0.0301], [53, 58, "E-private_person", 0.0178], [686, 688, "B-private_person", 1.0], [690, 697, "I-private_person", 1.0]]}
+{"id": "case-PMC6216074-0", "spans": []}
+{"id": "case-PMC6310935-0", "spans": [[0, 2, "B-private_person", 0.9425], [8, 11, "B-private_person", 0.974], [13, 18, "E-private_person", 0.992]]}
+{"id": "case-PMC6510939-0", "spans": [[0, 7, "E-private_person", 0.0014], [10, 16, "B-private_person", 0.0026], [358, 361, "B-private_address", 0.1062], [362, 366, "I-private_address", 0.0462], [367, 369, "I-private_address", 0.0417], [370, 379, "I-private_address", 0.0357], [380, 388, "I-private_address", 0.0112], [389, 394, "E-private_address", 0.0065], [395, 402, "B-private_date", 0.0057], [403, 407, "E-private_date", 0.011]]}
+{"id": "case-PMC6830004-0", "spans": [[9, 14, "B-private_person", 0.9998], [28, 33, "S-private_person", 0.9999], [94, 102, "B-private_date", 0.0016], [103, 104, "B-private_date", 0.9997], [105, 110, "I-private_date", 0.9992], [111, 114, "E-private_date", 0.9992], [728, 738, "B-account_number", 0.9996], [740, 747, "B-private_date", 0.0015], [748, 750, "B-private_date", 0.9713], [751, 755, "E-private_date", 0.9802]]}
+{"id": "case-PMC6867760-0", "spans": []}
+{"id": "case-PMC6889750-0", "spans": [[16, 22, "S-private_person", 0.9348]]}
+{"id": "case-PMC6890271-0", "spans": [[4, 12, "B-private_person", 0.9985], [13, 19, "E-private_person", 0.9888]]}
+{"id": "case-PMC7012542-0", "spans": []}
+{"id": "case-PMC7035533-0", "spans": [[7, 9, "B-private_person", 0.9999], [11, 18, "I-private_person", 1.0]]}
+{"id": "case-PMC7036116-0", "spans": [[647, 649, "B-private_person", 1.0], [651, 656, "I-private_person", 1.0], [812, 814, "B-private_person", 1.0], [816, 822, "I-private_person", 1.0]]}
+{"id": "case-PMC7104118-0", "spans": []}
+{"id": "case-PMC7201821-0", "spans": [[150, 152, "B-private_person", 1.0], [154, 161, "I-private_person", 1.0], [453, 456, "B-private_phone", 1.0], [457, 461, "I-private_phone", 1.0]]}
+{"id": "case-PMC7201851-0", "spans": [[10, 14, "I-private_person", 0.9878], [15, 20, "I-private_person", 0.9872], [462, 468, "B-private_person", 0.0013]]}
+{"id": "case-PMC7417093-0", "spans": [[42, 44, "B-private_person", 0.9999], [46, 53, "E-private_person", 0.9998]]}
+{"id": "case-PMC7418900-0", "spans": []}
+{"id": "case-PMC7535877-0", "spans": []}
+{"id": "case-PMC7760855-0", "spans": []}
+{"id": "case-PMC7864280-0", "spans": [[16, 21, "E-private_person", 0.0153], [441, 447, "B-private_person", 0.0026]]}
+{"id": "case-PMC7899883-0", "spans": []}
+{"id": "case-PMC8021331-0", "spans": [[9, 15, "I-private_person", 0.8966], [29, 35, "S-private_person", 1.0], [869, 882, "B-private_person", 0.0133], [902, 906, "S-private_person", 0.8126]]}
+{"id": "case-PMC8213290-0", "spans": [[0, 6, "I-private_person", 0.0013], [202, 206, "S-private_person", 0.6084], [727, 730, "B-private_date", 0.0027]]}
+{"id": "case-PMC8216845-0", "spans": [[9, 16, "E-private_person", 0.0047], [30, 34, "S-private_person", 0.9665]]}
+{"id": "case-PMC8459803-0", "spans": [[42, 44, "B-private_person", 1.0], [46, 52, "E-private_person", 1.0]]}
+{"id": "case-PMC8558856-0", "spans": [[148, 150, "B-private_person", 1.0], [152, 159, "I-private_person", 1.0], [492, 494, "B-private_person", 1.0], [496, 503, "I-private_person", 1.0], [828, 835, "B-private_person", 0.8656], [836, 842, "E-private_person", 0.8526], [878, 881, "I-private_phone", 0.9295], [883, 886, "I-private_phone", 0.965], [887, 891, "E-private_phone", 0.9711]]}
+{"id": "case-PMC8572625-0", "spans": [[9, 13, "B-private_person", 1.0], [27, 36, "B-private_person", 1.0], [371, 373, "B-private_person", 1.0], [375, 379, "I-private_person", 1.0], [869, 872, "B-private_date", 0.9999], [873, 876, "E-private_date", 1.0]]}
+{"id": "case-PMC8683236-0", "spans": []}
+{"id": "case-PMC8688610-0", "spans": [[7, 9, "B-private_person", 0.0023], [11, 17, "E-private_person", 0.0033]]}
+{"id": "case-PMC8688966-0", "spans": [[0, 2, "B-private_person", 0.0064], [4, 11, "I-private_person", 0.014]]}
+{"id": "case-PMC8752414-0", "spans": [[36, 38, "B-private_person", 0.0028], [40, 49, "E-private_person", 0.0111]]}
+{"id": "case-PMC8842887-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 10, "I-private_person", 1.0], [195, 199, "S-private_person", 0.0021], [659, 661, "B-private_person", 0.9998], [663, 669, "I-private_person", 1.0], [842, 846, "I-private_date", 0.9995], [847, 849, "I-private_date", 0.9998], [850, 852, "E-private_date", 0.9998], [859, 862, "B-private_phone", 0.5868], [863, 867, "E-private_phone", 0.1978]]}
+{"id": "case-PMC8955572-0", "spans": [[0, 2, "B-private_person", 1.0], [4, 12, "I-private_person", 1.0], [841, 843, "B-private_person", 0.9999], [844, 850, "I-private_person", 1.0]]}
+{"id": "case-PMC9109350-0", "spans": []}
+{"id": "case-PMC9283680-0", "spans": []}
+{"id": "case-PMC9294320-0", "spans": [[0, 9, "B-private_person", 0.0493], [10, 17, "B-private_person", 0.0123], [36, 39, "B-private_person", 0.0424], [40, 44, "I-private_person", 0.0279], [45, 49, "E-private_person", 0.0175], [76, 85, "B-private_person", 0.7308], [120, 124, "B-private_person", 0.0038], [142, 144, "B-private_person", 0.8108], [146, 153, "I-private_person", 0.4316], [154, 163, "E-private_person", 0.3067], [181, 182, "B-private_person", 0.7152], [183, 189, "I-private_person", 0.8063], [190, 195, "I-private_person", 0.6821], [256, 258, "B-private_person", 0.9957], [260, 267, "I-private_person", 0.9948], [307, 311, "B-private_person", 0.0085], [457, 463, "B-private_person", 0.0097], [464, 470, "E-private_person", 0.0026], [591, 595, "I-private_person", 0.0033], [596, 602, "E-private_person", 0.0052]]}
+{"id": "case-PMC9329888-0", "spans": [[9, 17, "S-private_person", 0.9871], [31, 40, "B-private_person", 1.0], [42, 45, "I-private_person", 0.0043], [46, 51, "I-private_person", 0.0087], [52, 53, "I-private_person", 0.0011], [54, 57, "E-private_person", 0.0047], [212, 219, "B-private_person", 0.0016], [220, 224, "E-private_person", 0.0021]]}
+{"id": "case-PMC9336865-0", "spans": [[905, 907, "B-private_date", 0.0047], [908, 911, "I-private_date", 0.0023]]}
+{"id": "case-PMC9343207-0", "spans": [[0, 2, "B-private_person", 0.9998], [3, 8, "I-private_person", 0.9999], [29, 44, "I-private_person", 0.0014]]}
+{"id": "case-PMC9441780-0", "spans": []}
+{"id": "case-PMC9444287-0", "spans": [[0, 2, "B-private_person", 0.9945], [4, 10, "I-private_person", 0.9964], [11, 17, "E-private_person", 0.9936], [45, 55, "I-private_person", 0.0021], [320, 324, "I-account_number", 0.998], [325, 328, "I-account_number", 0.9956], [329, 332, "E-account_number", 0.9652], [342, 345, "B-private_date", 0.2483], [346, 350, "E-private_date", 0.3886]]}
+{"id": "case-PMC9522389-0", "spans": []}
+{"id": "case-PMC9600881-0", "spans": []}
+{"id": "case-PMC9637209-0", "spans": [[38, 40, "B-private_person", 1.0], [42, 48, "I-private_person", 1.0]]}
+{"id": "case-PMC9682117-0", "spans": [[36, 38, "B-private_person", 0.9998], [40, 46, "E-private_person", 0.9997], [231, 232, "B-private_person", 0.0024], [240, 245, "E-private_person", 0.0018], [324, 326, "B-private_address", 0.1737], [328, 332, "E-private_person", 0.1837], [403, 407, "S-private_person", 0.298], [439, 441, "B-private_address", 0.0036], [443, 447, "S-private_person", 0.0363]]}
+{"id": "case-PMC9693119-0", "spans": [[0, 2, "B-private_person", 0.9999], [3, 9, "I-private_person", 0.9999], [10, 15, "E-private_person", 0.9884], [678, 682, "I-private_email", 1.0], [683, 689, "I-private_email", 1.0], [690, 697, "I-private_email", 1.0], [698, 701, "E-private_email", 1.0], [706, 708, "I-private_phone", 1.0], [709, 713, "I-private_phone", 1.0], [714, 720, "E-private_phone", 1.0]]}
+{"id": "case-PMC9697739-0", "spans": [[30, 37, "I-private_person", 0.0016], [38, 42, "E-private_person", 0.0013]]}
+{"id": "case-PMC9745756-0", "spans": []}
+{"id": "case-PMC9794560-0", "spans": [[502, 504, "B-private_person", 1.0], [506, 513, "I-private_person", 1.0]]}
+{"id": "case-PMC9908034-0", "spans": []}
+{"id": "case-PMC9949277-0", "spans": [[10, 17, "E-private_person", 0.0687], [99, 101, "B-private_person", 0.9992], [103, 110, "I-private_person", 0.9991], [111, 112, "E-private_person", 0.2584], [207, 210, "B-private_person", 0.4429], [291, 304, "B-private_person", 0.1417], [305, 310, "E-private_person", 0.406], [311, 312, "E-private_person", 0.0205], [545, 551, "B-private_person", 0.002], [600, 603, "B-private_date", 0.0382], [604, 606, "E-private_date", 0.0736]]}
+{"id": "case-PMC9993576-0", "spans": [[30, 35, "B-private_person", 0.0912], [36, 41, "E-private_person", 0.0218]]}

@@ -1,0 +1,1 @@
+\b(?P<term>barr[eé]|guillain|blumberg|crohn|doppler|foley|giordano|guedel|hodgkin|holter|lachman|merkel|mingazzini|murphy|paget|parkinson|ringer|romberg|valsalva|venturi|willis)\b

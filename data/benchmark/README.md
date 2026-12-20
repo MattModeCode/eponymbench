@@ -15,6 +15,11 @@ configs:
   - config_name: natural
     data_files:
       - {split: test, path: natural.jsonl}
+  - config_name: v2
+    data_files:
+      - {split: train, path: v2/train.jsonl}
+      - {split: validation, path: v2/validation.jsonl}
+      - {split: test, path: v2/test.jsonl}
 ---
 
 # EponymBench
@@ -31,7 +36,12 @@ from datasets import load_dataset
 
 notes = load_dataset("MattModeCode/eponymbench", "generated", split="test")
 free_form = load_dataset("MattModeCode/eponymbench", "natural", split="test")
+version_2 = load_dataset("MattModeCode/eponymbench", "v2", split="test")
 ```
+
+The `v2` configuration is a separate, larger set: 406 clashes of six kinds, with every identifier labelled. It has
+its own [datasheet](https://github.com/MattModeCode/eponymbench/blob/main/data/v2/README.md). The rest of this page
+is about version 1.
 
 ## Purpose
 

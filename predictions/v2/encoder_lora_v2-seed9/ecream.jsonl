@@ -1,0 +1,712 @@
+{"id": "ecream-train-747", "spans": [[152, 160, "NAME", 0.0296], [873, 879, "DATE", 1.0], [880, 884, "DATE", 0.9999], [1039, 1043, "ORG", 0.3216]]}
+{"id": "ecream-train-1998", "spans": [[42, 46, "NAME", 0.0023], [231, 234, "NAME", 0.0354], [630, 631, "NAME", 0.9999], [632, 633, "NAME", 0.9999]]}
+{"id": "ecream-train-1570", "spans": [[79, 89, "NAME", 0.0096], [94, 101, "NAME", 0.0274]]}
+{"id": "ecream-train-751", "spans": []}
+{"id": "ecream-train-783", "spans": [[14, 17, "NAME", 0.9997]]}
+{"id": "ecream-train-1999", "spans": []}
+{"id": "ecream-train-348", "spans": [[226, 228, "DATE", 0.9993], [229, 230, "DATE", 0.9994]]}
+{"id": "ecream-train-1115", "spans": []}
+{"id": "ecream-train-824", "spans": []}
+{"id": "ecream-train-182", "spans": [[959, 960, "NAME", 0.9993], [962, 963, "NAME", 0.9993], [965, 969, "NAME", 0.9998], [971, 976, "CONTACT", 0.9987], [977, 983, "CONTACT", 0.9986]]}
+{"id": "ecream-train-799", "spans": []}
+{"id": "ecream-train-1495", "spans": []}
+{"id": "ecream-train-1997", "spans": []}
+{"id": "ecream-train-1081", "spans": []}
+{"id": "ecream-train-498", "spans": []}
+{"id": "ecream-train-996", "spans": []}
+{"id": "ecream-train-507", "spans": []}
+{"id": "ecream-train-187", "spans": [[968, 970, "DATE", 0.9931], [971, 975, "DATE", 0.9977]]}
+{"id": "ecream-train-1189", "spans": [[129, 140, "NAME", 0.0027]]}
+{"id": "ecream-train-349", "spans": []}
+{"id": "ecream-train-496", "spans": []}
+{"id": "ecream-train-1110", "spans": []}
+{"id": "ecream-train-534", "spans": [[85, 95, "NAME", 0.0018], [149, 155, "NAME", 0.0019], [210, 216, "LOCATION", 0.0019]]}
+{"id": "ecream-train-2003", "spans": []}
+{"id": "ecream-train-2050", "spans": []}
+{"id": "ecream-train-329", "spans": []}
+{"id": "ecream-train-1873", "spans": []}
+{"id": "ecream-train-1945", "spans": [[33, 36, "CONTACT", 0.0145]]}
+{"id": "ecream-train-1358", "spans": [[66, 72, "DATE", 0.0038], [581, 589, "DATE", 0.0018], [770, 776, "DATE", 0.0021], [813, 819, "DATE", 0.0158], [820, 827, "DATE", 0.0034], [995, 1000, "ORG", 1.0], [1001, 1009, "ORG", 1.0], [1206, 1211, "DATE", 0.022], [1224, 1230, "DATE", 0.0093], [1234, 1240, "DATE", 0.0071], [1306, 1313, "NAME", 1.0], [1482, 1485, "NAME", 0.0022]]}
+{"id": "ecream-train-830", "spans": []}
+{"id": "ecream-train-266", "spans": []}
+{"id": "ecream-train-399", "spans": [[702, 706, "DATE", 0.2655]]}
+{"id": "ecream-train-284", "spans": []}
+{"id": "ecream-train-359", "spans": [[72, 80, "NAME", 0.9391], [85, 90, "NAME", 0.7852]]}
+{"id": "ecream-train-1258", "spans": []}
+{"id": "ecream-train-628", "spans": []}
+{"id": "ecream-train-437", "spans": []}
+{"id": "ecream-train-681", "spans": []}
+{"id": "ecream-train-1046", "spans": [[70, 72, "DATE", 0.9999], [73, 75, "DATE", 0.9999], [343, 349, "ORG", 0.1566], [350, 360, "ORG", 0.0088], [361, 367, "ORG", 0.0024], [448, 452, "DATE", 0.0229]]}
+{"id": "ecream-train-518", "spans": [[312, 317, "DATE", 1.0], [318, 322, "DATE", 1.0], [336, 338, "DATE", 0.9999], [339, 340, "DATE", 0.9999], [341, 345, "DATE", 0.9999]]}
+{"id": "ecream-train-1893", "spans": []}
+{"id": "ecream-train-793", "spans": [[535, 537, "DATE", 0.9999], [538, 540, "DATE", 0.9995]]}
+{"id": "ecream-train-838", "spans": [[75, 83, "DATE", 0.0037]]}
+{"id": "ecream-train-992", "spans": []}
+{"id": "ecream-train-819", "spans": [[114, 117, "NAME", 0.0014]]}
+{"id": "ecream-train-795", "spans": []}
+{"id": "ecream-train-815", "spans": []}
+{"id": "ecream-train-1899", "spans": []}
+{"id": "ecream-train-1335", "spans": [[199, 200, "DATE", 0.9962], [201, 203, "DATE", 0.9881], [674, 676, "DATE", 1.0], [677, 678, "DATE", 1.0], [679, 683, "DATE", 1.0], [687, 690, "NAME", 0.0224], [696, 701, "NAME", 0.9941], [998, 1001, "DATE", 0.0043], [1002, 1004, "DATE", 0.012], [1005, 1009, "DATE", 0.9999], [1010, 1014, "DATE", 0.9999], [1018, 1021, "ORG", 0.0238], [1027, 1035, "NAME", 0.9885], [1056, 1058, "DATE", 1.0], [1059, 1060, "DATE", 1.0], [1061, 1063, "DATE", 0.9998], [1099, 1101, "DATE", 0.9999], [1102, 1103, "DATE", 0.9999], [1172, 1174, "DATE", 1.0], [1175, 1179, "DATE", 1.0], [1320, 1329, "DATE", 1.0], [1330, 1334, "DATE", 1.0]]}
+{"id": "ecream-train-686", "spans": [[120, 123, "NAME", 1.0]]}
+{"id": "ecream-train-1963", "spans": [[33, 37, "NAME", 0.0011], [514, 523, "NAME", 0.0018]]}
+{"id": "ecream-train-1585", "spans": []}
+{"id": "ecream-train-1699", "spans": [[1508, 1512, "DATE", 0.0016], [1513, 1520, "DATE", 0.0018]]}
+{"id": "ecream-train-1870", "spans": [[905, 907, "DATE", 0.0021], [908, 910, "DATE", 0.0019], [1303, 1312, "DATE", 0.001], [1400, 1404, "DATE", 0.0016]]}
+{"id": "ecream-train-868", "spans": []}
+{"id": "ecream-train-416", "spans": []}
+{"id": "ecream-train-1887", "spans": [[209, 215, "NAME", 1.0]]}
+{"id": "ecream-train-364", "spans": [[236, 240, "DATE", 0.064], [241, 243, "DATE", 0.0284], [244, 248, "DATE", 0.543], [296, 297, "DATE", 1.0], [298, 302, "DATE", 0.9999], [344, 346, "DATE", 0.9999], [347, 348, "DATE", 1.0], [349, 351, "DATE", 0.9999], [361, 365, "DATE", 0.0031], [425, 426, "DATE", 1.0], [427, 431, "DATE", 1.0], [764, 766, "DATE", 1.0], [767, 768, "DATE", 1.0], [969, 975, "NAME", 0.0033]]}
+{"id": "ecream-train-817", "spans": [[91, 101, "ORG", 0.9998], [102, 106, "ORG", 0.9991], [107, 111, "ORG", 0.997], [112, 116, "ORG", 0.9996]]}
+{"id": "ecream-train-1415", "spans": [[554, 555, "DATE", 0.0019], [557, 558, "DATE", 0.0023], [559, 560, "DATE", 0.0014]]}
+{"id": "ecream-train-441", "spans": []}
+{"id": "ecream-train-1890", "spans": [[459, 467, "NAME", 0.0134]]}
+{"id": "ecream-train-398", "spans": []}
+{"id": "ecream-train-442", "spans": []}
+{"id": "ecream-train-224", "spans": [[30, 33, "CONTACT", 0.0376], [34, 43, "CONTACT", 0.0037]]}
+{"id": "ecream-train-833", "spans": [[113, 115, "LOCATION", 0.002], [116, 118, "LOCATION", 0.0016], [180, 181, "DATE", 0.9985], [182, 184, "DATE", 0.9929]]}
+{"id": "ecream-train-76", "spans": [[135, 144, "NAME", 0.03]]}
+{"id": "ecream-train-1847", "spans": []}
+{"id": "ecream-train-307", "spans": []}
+{"id": "ecream-train-1542", "spans": [[33, 37, "NAME", 0.0014]]}
+{"id": "ecream-train-1345", "spans": [[16, 21, "DATE", 0.0051], [171, 175, "DATE", 0.1063], [211, 215, "DATE", 0.2448], [345, 347, "DATE", 0.9707], [348, 350, "DATE", 0.8966], [542, 543, "DATE", 1.0], [544, 546, "DATE", 0.9999], [547, 551, "DATE", 0.9999], [716, 720, "ORG", 0.9969], [919, 926, "NAME", 0.0011], [928, 929, "DATE", 0.0032], [930, 931, "DATE", 0.0024], [932, 933, "DATE", 0.002], [936, 942, "NAME", 0.0032]]}
+{"id": "ecream-train-270", "spans": []}
+{"id": "ecream-train-497", "spans": [[46, 49, "LOCATION", 0.0043]]}
+{"id": "ecream-train-511", "spans": []}
+{"id": "ecream-train-1943", "spans": []}
+{"id": "ecream-train-1738", "spans": [[225, 226, "CONTACT", 0.0058], [227, 229, "CONTACT", 0.0036], [230, 233, "CONTACT", 0.0017]]}
+{"id": "ecream-train-1539", "spans": [[73, 75, "NAME", 0.003], [76, 79, "NAME", 0.0055], [80, 83, "NAME", 0.0011], [84, 86, "NAME", 0.0017], [87, 89, "NAME", 0.0023], [90, 93, "DATE", 0.0024], [94, 97, "NAME", 0.0023]]}
+{"id": "ecream-train-198", "spans": []}
+{"id": "ecream-train-888", "spans": []}
+{"id": "ecream-train-1783", "spans": [[238, 241, "LOCATION", 0.0288], [242, 247, "LOCATION", 0.0058], [251, 253, "DATE", 1.0], [254, 256, "DATE", 1.0], [257, 259, "DATE", 0.9999]]}
+{"id": "ecream-train-409", "spans": [[74, 77, "NAME", 0.0034], [117, 118, "DATE", 0.0011]]}
+{"id": "ecream-train-978", "spans": [[14, 23, "ORG", 0.0021], [98, 99, "DATE", 0.0013], [100, 101, "DATE", 0.0023]]}
+{"id": "ecream-train-19", "spans": [[108, 110, "NAME", 0.0083]]}
+{"id": "ecream-train-171", "spans": [[615, 616, "DATE", 1.0], [617, 621, "DATE", 1.0], [754, 763, "ORG", 0.9996], [889, 890, "DATE", 1.0], [891, 893, "DATE", 1.0], [894, 896, "DATE", 1.0], [931, 933, "DATE", 0.0014], [936, 940, "DATE", 0.0044], [1033, 1034, "DATE", 1.0], [1035, 1039, "DATE", 1.0], [1146, 1152, "NAME", 0.9999], [1154, 1163, "ORG", 1.0], [1164, 1172, "ORG", 1.0], [1571, 1574, "DATE", 0.0014], [1601, 1606, "CONTACT", 0.9988], [1607, 1613, "CONTACT", 0.9992]]}
+{"id": "ecream-train-695", "spans": []}
+{"id": "ecream-train-1706", "spans": []}
+{"id": "ecream-train-230", "spans": []}
+{"id": "ecream-train-1337", "spans": [[38, 44, "NAME", 1.0], [187, 190, "DATE", 0.5753], [191, 195, "DATE", 0.992], [218, 222, "DATE", 0.0018], [223, 230, "DATE", 0.0032], [536, 538, "DATE", 0.9992], [539, 540, "DATE", 0.9994], [541, 543, "DATE", 0.9973], [841, 842, "DATE", 0.9996], [843, 845, "DATE", 0.9984]]}
+{"id": "ecream-train-1574", "spans": []}
+{"id": "ecream-train-485", "spans": []}
+{"id": "ecream-train-1722", "spans": [[155, 158, "LOCATION", 0.0019]]}
+{"id": "ecream-train-1318", "spans": [[24, 31, "DATE", 0.0042], [32, 34, "DATE", 0.001], [35, 37, "DATE", 0.0035], [38, 40, "DATE", 0.0017], [180, 190, "ORG", 0.1633], [194, 196, "DATE", 0.9999], [197, 199, "DATE", 0.9999]]}
+{"id": "ecream-train-471", "spans": []}
+{"id": "ecream-train-1008", "spans": [[53, 56, "ORG", 0.6326]]}
+{"id": "ecream-train-1254", "spans": []}
+{"id": "ecream-train-476", "spans": [[29, 32, "ORG", 0.0097], [33, 38, "ORG", 0.0021], [64, 69, "NAME", 0.0023], [106, 111, "NAME", 0.0034], [400, 410, "NAME", 0.0022]]}
+{"id": "ecream-train-1320", "spans": [[333, 338, "DATE", 0.0148], [341, 346, "DATE", 0.0011], [874, 881, "DATE", 1.0], [882, 886, "DATE", 0.9999]]}
+{"id": "ecream-train-1664", "spans": [[0, 2, "DATE", 0.0022], [246, 251, "DATE", 0.968]]}
+{"id": "ecream-train-1565", "spans": [[657, 658, "ID", 0.0023], [659, 663, "ID", 0.0029], [664, 671, "ID", 0.0019]]}
+{"id": "ecream-train-1802", "spans": [[25, 28, "CONTACT", 0.0132], [29, 38, "NAME", 0.001]]}
+{"id": "ecream-train-371", "spans": []}
+{"id": "ecream-train-1055", "spans": []}
+{"id": "ecream-train-529", "spans": []}
+{"id": "ecream-train-86", "spans": [[769, 777, "NAME", 0.9975], [782, 789, "NAME", 0.9999]]}
+{"id": "ecream-train-418", "spans": []}
+{"id": "ecream-train-23", "spans": []}
+{"id": "ecream-train-968", "spans": [[180, 184, "NAME", 1.0], [400, 405, "NAME", 0.9999], [572, 578, "NAME", 1.0], [778, 783, "CONTACT", 0.9994], [785, 788, "CONTACT", 0.9995], [789, 792, "CONTACT", 0.9996]]}
+{"id": "ecream-train-1264", "spans": [[571, 580, "NAME", 1.0], [858, 863, "DATE", 0.0019], [920, 922, "DATE", 1.0], [923, 925, "DATE", 1.0], [926, 928, "DATE", 1.0], [1077, 1084, "NAME", 0.9998], [1122, 1129, "DATE", 1.0], [1130, 1134, "DATE", 1.0], [1203, 1205, "DATE", 1.0], [1206, 1208, "DATE", 1.0], [1209, 1211, "DATE", 1.0], [1419, 1431, "NAME", 0.0015]]}
+{"id": "ecream-train-325", "spans": []}
+{"id": "ecream-train-1740", "spans": [[17, 20, "CONTACT", 0.0358]]}
+{"id": "ecream-train-820", "spans": [[331, 337, "NAME", 0.002]]}
+{"id": "ecream-train-539", "spans": [[24, 31, "NAME", 0.0024]]}
+{"id": "ecream-train-444", "spans": []}
+{"id": "ecream-train-79", "spans": [[8, 15, "NAME", 0.0015], [33, 35, "DATE", 1.0], [36, 37, "DATE", 1.0], [219, 224, "NAME", 0.8292]]}
+{"id": "ecream-train-1599", "spans": [[47, 50, "NAME", 0.002]]}
+{"id": "ecream-train-350", "spans": [[22, 27, "NAME", 1.0]]}
+{"id": "ecream-train-56", "spans": [[40, 46, "NAME", 1.0], [378, 382, "DATE", 0.0527], [784, 785, "DATE", 0.9993], [786, 790, "DATE", 0.9994], [844, 846, "DATE", 1.0], [847, 848, "DATE", 1.0], [849, 853, "DATE", 1.0]]}
+{"id": "ecream-train-1879", "spans": [[16, 19, "ORG", 0.0019], [34, 36, "DATE", 0.9997], [37, 38, "DATE", 0.9997], [225, 227, "DATE", 0.9995], [228, 229, "DATE", 0.9996], [523, 531, "NAME", 0.0158], [867, 870, "DATE", 0.0132], [871, 872, "DATE", 0.9909], [873, 874, "DATE", 0.9975], [946, 951, "DATE", 0.9998], [952, 956, "DATE", 0.9994]]}
+{"id": "ecream-train-415", "spans": []}
+{"id": "ecream-train-1975", "spans": [[67, 76, "ORG", 0.7983], [139, 146, "DATE", 0.9849], [363, 365, "DATE", 0.9988], [366, 368, "DATE", 0.9974], [1006, 1013, "DATE", 0.141], [1364, 1369, "NAME", 0.9999], [1373, 1374, "LOCATION", 0.099], [1376, 1383, "LOCATION", 0.4178], [1403, 1412, "DATE", 0.0139], [1474, 1483, "ORG", 0.0012], [1510, 1516, "NAME", 0.9999], [1655, 1661, "DATE", 0.0015], [1662, 1669, "DATE", 0.0012], [2034, 2037, "DATE", 0.002], [2038, 2041, "DATE", 0.001], [2042, 2047, "DATE", 0.0013], [2048, 2057, "DATE", 0.0182], [2058, 2059, "DATE", 0.0018], [2060, 2071, "DATE", 0.0011], [2079, 2088, "ORG", 0.0023], [2232, 2241, "NAME", 0.0488], [2247, 2256, "DATE", 0.0116], [2295, 2304, "ORG", 0.0015]]}
+{"id": "ecream-train-1182", "spans": []}
+{"id": "ecream-train-2048", "spans": [[114, 116, "DATE", 1.0], [117, 119, "DATE", 1.0]]}
+{"id": "ecream-train-788", "spans": []}
+{"id": "ecream-train-696", "spans": []}
+{"id": "ecream-train-504", "spans": [[25, 28, "LOCATION", 0.0102], [29, 38, "NAME", 0.0021]]}
+{"id": "ecream-train-93", "spans": []}
+{"id": "ecream-train-92", "spans": []}
+{"id": "ecream-train-1993", "spans": [[24, 27, "LOCATION", 0.0013], [404, 406, "DATE", 0.9998], [407, 411, "DATE", 0.9999], [473, 475, "DATE", 0.9995], [476, 480, "DATE", 0.9998]]}
+{"id": "ecream-train-741", "spans": [[41, 45, "DATE", 0.0018], [46, 52, "DATE", 0.001], [135, 140, "NAME", 0.0011]]}
+{"id": "ecream-train-483", "spans": []}
+{"id": "ecream-train-199", "spans": [[69, 70, "NAME", 0.9999], [71, 72, "NAME", 1.0]]}
+{"id": "ecream-train-1741", "spans": []}
+{"id": "ecream-train-671", "spans": []}
+{"id": "ecream-train-864", "spans": [[543, 544, "NAME", 0.9999], [545, 547, "NAME", 1.0]]}
+{"id": "ecream-train-722", "spans": []}
+{"id": "ecream-train-1299", "spans": [[179, 182, "ORG", 0.9991], [190, 198, "NAME", 1.0], [378, 380, "DATE", 1.0], [381, 382, "DATE", 1.0], [383, 387, "DATE", 1.0], [551, 553, "DATE", 1.0], [554, 556, "DATE", 1.0], [557, 559, "DATE", 1.0], [666, 668, "DATE", 1.0], [669, 671, "DATE", 1.0], [672, 674, "DATE", 1.0], [744, 752, "ID", 0.0011]]}
+{"id": "ecream-train-769", "spans": [[669, 670, "NAME", 0.7641], [671, 673, "NAME", 0.8247]]}
+{"id": "ecream-train-143", "spans": []}
+{"id": "ecream-train-694", "spans": []}
+{"id": "ecream-train-502", "spans": []}
+{"id": "ecream-train-1643", "spans": [[8, 12, "NAME", 0.0034], [13, 20, "NAME", 0.0014], [561, 565, "NAME", 0.1608]]}
+{"id": "ecream-train-692", "spans": []}
+{"id": "ecream-train-1910", "spans": []}
+{"id": "ecream-train-1770", "spans": []}
+{"id": "ecream-train-1301", "spans": [[662, 663, "DATE", 0.9999], [664, 668, "DATE", 0.9999], [887, 892, "CONTACT", 0.9991], [893, 896, "CONTACT", 0.9993], [897, 900, "CONTACT", 0.9993]]}
+{"id": "ecream-train-547", "spans": []}
+{"id": "ecream-train-490", "spans": []}
+{"id": "ecream-train-580", "spans": [[479, 482, "NAME", 0.0983], [585, 588, "NAME", 0.1134]]}
+{"id": "ecream-train-1197", "spans": []}
+{"id": "ecream-train-1322", "spans": [[170, 172, "DATE", 1.0], [173, 175, "DATE", 0.9999], [195, 201, "NAME", 1.0], [660, 661, "DATE", 1.0], [662, 666, "DATE", 0.9999], [787, 789, "DATE", 0.9999], [790, 792, "DATE", 0.9999], [947, 950, "ORG", 0.0645], [1223, 1227, "DATE", 0.8282], [1662, 1666, "CONTACT", 0.9939], [1667, 1670, "CONTACT", 0.9943], [1671, 1675, "CONTACT", 0.9959]]}
+{"id": "ecream-train-1821", "spans": []}
+{"id": "ecream-train-669", "spans": [[36, 39, "NAME", 0.001]]}
+{"id": "ecream-train-690", "spans": [[0, 7, "NAME", 0.0053], [35, 40, "LOCATION", 0.003], [41, 44, "LOCATION", 0.0123]]}
+{"id": "ecream-train-724", "spans": [[19, 22, "NAME", 0.0573]]}
+{"id": "ecream-train-6", "spans": []}
+{"id": "ecream-train-1842", "spans": []}
+{"id": "ecream-train-1390", "spans": [[23, 26, "ORG", 0.9999], [27, 35, "ORG", 0.9997], [154, 163, "ORG", 0.9835], [185, 187, "DATE", 1.0], [188, 189, "DATE", 1.0], [190, 192, "DATE", 1.0], [248, 252, "ORG", 0.9846], [276, 278, "DATE", 0.9999], [279, 280, "DATE", 0.9999], [594, 597, "LOCATION", 0.0046]]}
+{"id": "ecream-train-1934", "spans": [[20, 23, "AGE", 0.0918], [24, 27, "NAME", 0.0065]]}
+{"id": "ecream-train-1729", "spans": []}
+{"id": "ecream-train-384", "spans": []}
+{"id": "ecream-train-575", "spans": []}
+{"id": "ecream-train-1225", "spans": []}
+{"id": "ecream-train-104", "spans": [[350, 357, "LOCATION", 0.0026], [358, 364, "LOCATION", 0.0033]]}
+{"id": "ecream-train-1374", "spans": [[383, 386, "DATE", 0.0016], [387, 389, "DATE", 0.0214], [390, 395, "DATE", 0.0301], [974, 982, "NAME", 0.3432]]}
+{"id": "ecream-train-602", "spans": []}
+{"id": "ecream-train-1294", "spans": []}
+{"id": "ecream-train-174", "spans": []}
+{"id": "ecream-train-1291", "spans": []}
+{"id": "ecream-train-591", "spans": []}
+{"id": "ecream-train-1745", "spans": []}
+{"id": "ecream-train-235", "spans": [[23, 25, "DATE", 0.9998], [26, 28, "DATE", 0.9993], [45, 47, "DATE", 0.6567], [48, 50, "DATE", 0.8438], [455, 457, "DATE", 0.9963], [458, 460, "DATE", 0.9952], [746, 751, "DATE", 0.0109], [936, 938, "DATE", 0.9996], [939, 943, "DATE", 0.9991]]}
+{"id": "ecream-train-2049", "spans": [[30, 33, "LOCATION", 0.0086], [34, 43, "NAME", 0.0011]]}
+{"id": "ecream-train-590", "spans": [[9, 15, "NAME", 0.0062]]}
+{"id": "ecream-train-1069", "spans": [[112, 113, "DATE", 0.0012], [117, 119, "DATE", 0.0036], [120, 122, "DATE", 0.0022], [123, 125, "DATE", 0.0016], [126, 128, "DATE", 0.0014], [452, 454, "DATE", 0.9999], [455, 458, "DATE", 0.9998], [459, 461, "DATE", 0.9998]]}
+{"id": "ecream-train-1348", "spans": [[184, 190, "DATE", 0.0031], [598, 600, "DATE", 0.8645], [601, 603, "DATE", 0.8166], [752, 754, "DATE", 0.8792], [755, 757, "DATE", 0.6011]]}
+{"id": "ecream-train-1835", "spans": []}
+{"id": "ecream-train-987", "spans": []}
+{"id": "ecream-train-1354", "spans": [[19, 20, "DATE", 1.0], [21, 23, "DATE", 0.9999], [65, 69, "DATE", 0.0028], [162, 164, "DATE", 0.9999], [165, 167, "DATE", 0.9998], [288, 290, "DATE", 0.9999], [291, 293, "DATE", 0.9999], [631, 633, "DATE", 0.0016], [709, 710, "DATE", 0.9999], [711, 713, "DATE", 0.9996], [989, 990, "DATE", 0.9996], [991, 992, "DATE", 0.9994], [1070, 1072, "DATE", 0.9991], [1073, 1074, "DATE", 0.9989], [1184, 1191, "NAME", 0.0024], [1192, 1197, "NAME", 0.0014]]}
+{"id": "ecream-train-448", "spans": [[53, 55, "NAME", 0.0345]]}
+{"id": "ecream-train-2035", "spans": [[67, 68, "DATE", 0.9996], [69, 70, "DATE", 0.9987], [111, 112, "DATE", 0.9999], [113, 114, "DATE", 0.9999], [115, 119, "DATE", 0.9999]]}
+{"id": "ecream-train-386", "spans": []}
+{"id": "ecream-train-813", "spans": [[4, 9, "NAME", 0.995]]}
+{"id": "ecream-train-758", "spans": [[29, 32, "CONTACT", 0.0246], [33, 42, "NAME", 0.0014]]}
+{"id": "ecream-train-1138", "spans": []}
+{"id": "ecream-train-112", "spans": [[151, 156, "DATE", 0.0044]]}
+{"id": "ecream-train-818", "spans": [[521, 522, "NAME", 0.0042], [525, 528, "NAME", 0.0018]]}
+{"id": "ecream-train-593", "spans": [[52, 58, "NAME", 0.0205], [127, 130, "NAME", 0.0014], [258, 261, "NAME", 0.0029]]}
+{"id": "ecream-train-1823", "spans": [[166, 171, "DATE", 0.0148]]}
+{"id": "ecream-train-1830", "spans": []}
+{"id": "ecream-train-20", "spans": [[951, 959, "NAME", 0.9997], [964, 969, "NAME", 1.0]]}
+{"id": "ecream-train-286", "spans": [[24, 30, "ORG", 0.9902], [31, 42, "ORG", 0.958], [43, 51, "ORG", 0.7928], [917, 923, "ORG", 0.972], [924, 935, "ORG", 0.4787], [936, 944, "ORG", 0.0495], [945, 950, "CONTACT", 0.9997], [951, 954, "CONTACT", 0.9998], [955, 958, "CONTACT", 0.9994], [982, 988, "NAME", 0.9997], [989, 997, "NAME", 0.9975], [998, 1003, "CONTACT", 0.9999], [1004, 1010, "CONTACT", 0.9999], [1057, 1060, "DATE", 0.6897], [1061, 1067, "DATE", 0.5572], [1069, 1074, "CONTACT", 0.9999], [1075, 1081, "CONTACT", 0.9999]]}
+{"id": "ecream-train-5", "spans": []}
+{"id": "ecream-train-719", "spans": [[81, 87, "ORG", 1.0], [88, 90, "ORG", 0.9999], [91, 97, "ORG", 1.0], [98, 106, "ORG", 1.0]]}
+{"id": "ecream-train-1723", "spans": []}
+{"id": "ecream-train-1781", "spans": []}
+{"id": "ecream-train-1914", "spans": [[226, 231, "NAME", 0.003]]}
+{"id": "ecream-train-413", "spans": []}
+{"id": "ecream-train-767", "spans": [[23, 26, "LOCATION", 0.0139], [128, 133, "NAME", 0.0012]]}
+{"id": "ecream-train-1924", "spans": [[3, 5, "DATE", 0.0011], [6, 8, "DATE", 0.002], [99, 106, "NAME", 0.0103]]}
+{"id": "ecream-train-1388", "spans": [[518, 522, "DATE", 0.007], [769, 776, "NAME", 1.0]]}
+{"id": "ecream-train-388", "spans": []}
+{"id": "ecream-train-1689", "spans": [[555, 558, "LOCATION", 0.0013], [1159, 1165, "ORG", 0.9999], [1166, 1175, "ORG", 0.9998], [1176, 1184, "ORG", 0.9964], [1194, 1197, "LOCATION", 0.9989], [1198, 1208, "LOCATION", 0.9999], [1209, 1213, "LOCATION", 0.9991], [1215, 1224, "LOCATION", 0.9994], [1225, 1227, "LOCATION", 0.6575], [1228, 1232, "LOCATION", 0.9959], [1238, 1243, "CONTACT", 0.9999], [1244, 1250, "CONTACT", 0.9999], [1251, 1256, "CONTACT", 0.9999], [1257, 1263, "CONTACT", 0.9999], [1295, 1299, "CONTACT", 0.9998], [1300, 1311, "CONTACT", 0.9998], [1312, 1318, "CONTACT", 0.9997], [1319, 1327, "CONTACT", 0.9987], [1328, 1330, "CONTACT", 0.9968], [1370, 1376, "DATE", 0.0016], [1377, 1382, "DATE", 0.0019], [1385, 1392, "DATE", 0.0155], [1393, 1395, "DATE", 0.0463], [1396, 1398, "DATE", 0.023], [1401, 1403, "DATE", 0.0514], [1404, 1406, "DATE", 0.0207], [1408, 1417, "DATE", 0.0295], [1418, 1420, "DATE", 0.2559], [1421, 1423, "DATE", 0.1893], [1426, 1428, "DATE", 0.2438], [1429, 1431, "DATE", 0.1027], [1433, 1439, "DATE", 0.0684], [1440, 1442, "DATE", 0.366], [1443, 1445, "DATE", 0.2947], [1448, 1450, "DATE", 0.3112], [1451, 1453, "DATE", 0.1303], [1455, 1462, "LOCATION", 0.4939], [1463, 1466, "LOCATION", 0.9261], [1468, 1471, "LOCATION", 0.9262], [1472, 1476, "LOCATION", 0.9864], [1477, 1481, "LOCATION", 0.9467], [1482, 1485, "CONTACT", 0.0024], [1487, 1489, "CONTACT", 0.9969], [1490, 1493, "CONTACT", 0.9978], [1495, 1501, "CONTACT", 0.9999]]}
+{"id": "ecream-train-910", "spans": [[14, 17, "ORG", 0.0695], [18, 27, "NAME", 0.0074]]}
+{"id": "ecream-train-2053", "spans": [[60, 65, "DATE", 0.0015]]}
+{"id": "ecream-train-44", "spans": [[510, 516, "DATE", 0.0017], [517, 519, "DATE", 1.0], [520, 522, "DATE", 1.0], [523, 527, "DATE", 1.0]]}
+{"id": "ecream-train-1725", "spans": []}
+{"id": "ecream-train-255", "spans": []}
+{"id": "ecream-train-595", "spans": [[108, 113, "NAME", 1.0]]}
+{"id": "ecream-train-1988", "spans": []}
+{"id": "ecream-train-757", "spans": [[152, 161, "ORG", 1.0], [162, 164, "ORG", 0.991]]}
+{"id": "ecream-train-842", "spans": [[98, 99, "CONTACT", 0.0028], [100, 105, "NAME", 0.0093]]}
+{"id": "ecream-train-921", "spans": [[14, 17, "NAME", 0.9992]]}
+{"id": "ecream-train-532", "spans": [[25, 28, "LOCATION", 0.0046], [29, 38, "NAME", 0.0019], [105, 110, "NAME", 0.0013]]}
+{"id": "ecream-train-1818", "spans": []}
+{"id": "ecream-train-202", "spans": [[702, 704, "NAME", 0.9999], [705, 710, "NAME", 1.0], [750, 756, "NAME", 0.9999], [1031, 1033, "DATE", 0.0011], [1035, 1036, "DATE", 0.0019], [1037, 1043, "DATE", 0.0014], [1060, 1061, "DATE", 0.0016]]}
+{"id": "ecream-train-1752", "spans": [[287, 293, "DATE", 0.9784]]}
+{"id": "ecream-train-1546", "spans": []}
+{"id": "ecream-train-1764", "spans": [[134, 144, "NAME", 0.0011]]}
+{"id": "ecream-train-860", "spans": [[677, 680, "DATE", 0.0029], [683, 685, "DATE", 0.0025], [844, 845, "DATE", 0.9997], [846, 850, "DATE", 0.9984], [933, 936, "NAME", 0.0025], [980, 983, "DATE", 0.0713], [984, 987, "DATE", 0.494], [990, 993, "DATE", 0.0022], [994, 997, "DATE", 0.0014], [998, 1001, "DATE", 0.0207], [1002, 1005, "NAME", 0.0893]]}
+{"id": "ecream-train-1219", "spans": []}
+{"id": "ecream-train-1202", "spans": []}
+{"id": "ecream-train-1231", "spans": []}
+{"id": "ecream-train-480", "spans": []}
+{"id": "ecream-train-1166", "spans": [[462, 465, "DATE", 0.0072]]}
+{"id": "ecream-train-981", "spans": [[220, 223, "NAME", 0.9557]]}
+{"id": "ecream-train-1039", "spans": []}
+{"id": "ecream-train-114", "spans": [[115, 123, "NAME", 0.0013]]}
+{"id": "ecream-train-1025", "spans": []}
+{"id": "ecream-train-223", "spans": [[927, 930, "NAME", 0.9999], [935, 940, "NAME", 1.0]]}
+{"id": "ecream-train-542", "spans": []}
+{"id": "ecream-train-1834", "spans": []}
+{"id": "ecream-train-382", "spans": [[17, 18, "DATE", 0.6232], [19, 21, "DATE", 0.6765], [22, 24, "DATE", 0.2017]]}
+{"id": "ecream-train-1654", "spans": [[66, 72, "NAME", 1.0], [111, 116, "DATE", 0.0012], [389, 394, "DATE", 0.0011], [500, 507, "NAME", 1.0]]}
+{"id": "ecream-train-1744", "spans": []}
+{"id": "ecream-train-1357", "spans": [[322, 327, "DATE", 0.0011], [456, 465, "DATE", 0.0013], [466, 468, "DATE", 0.0211], [469, 476, "DATE", 0.9883], [592, 600, "DATE", 1.0], [603, 610, "DATE", 1.0], [611, 615, "DATE", 0.9999], [876, 878, "DATE", 0.9998], [879, 880, "DATE", 0.9994], [1036, 1043, "NAME", 0.0036], [1044, 1046, "DATE", 0.0029], [1071, 1077, "LOCATION", 0.012], [1078, 1083, "CONTACT", 0.9977], [1084, 1087, "CONTACT", 0.9989], [1088, 1091, "CONTACT", 0.9987]]}
+{"id": "ecream-train-1398", "spans": []}
+{"id": "ecream-train-438", "spans": [[119, 127, "DATE", 1.0], [128, 130, "DATE", 1.0]]}
+{"id": "ecream-train-1263", "spans": [[85, 91, "NAME", 0.0091]]}
+{"id": "ecream-train-570", "spans": [[116, 122, "NAME", 0.0061]]}
+{"id": "ecream-train-533", "spans": []}
+{"id": "ecream-train-301", "spans": [[63, 69, "NAME", 0.0063]]}
+{"id": "ecream-train-617", "spans": []}
+{"id": "ecream-train-60", "spans": [[108, 113, "NAME", 0.0018]]}
+{"id": "ecream-train-1793", "spans": []}
+{"id": "ecream-train-155", "spans": []}
+{"id": "ecream-train-937", "spans": []}
+{"id": "ecream-train-46", "spans": [[103, 107, "NAME", 1.0], [108, 113, "NAME", 1.0], [129, 133, "ID", 0.9723]]}
+{"id": "ecream-train-676", "spans": [[107, 108, "DATE", 0.9999], [109, 110, "DATE", 0.9999], [111, 113, "DATE", 0.9998]]}
+{"id": "ecream-train-1212", "spans": []}
+{"id": "ecream-train-972", "spans": []}
+{"id": "ecream-train-808", "spans": []}
+{"id": "ecream-train-1497", "spans": [[87, 92, "DATE", 0.0062]]}
+{"id": "ecream-train-1160", "spans": []}
+{"id": "ecream-train-1282", "spans": []}
+{"id": "ecream-train-1463", "spans": []}
+{"id": "ecream-train-691", "spans": []}
+{"id": "ecream-train-1080", "spans": [[170, 174, "NAME", 0.0014]]}
+{"id": "ecream-train-1268", "spans": []}
+{"id": "ecream-train-1982", "spans": []}
+{"id": "ecream-train-1162", "spans": [[6, 14, "DATE", 0.0011], [219, 221, "DATE", 0.9999], [222, 223, "DATE", 1.0], [231, 235, "DATE", 0.997], [390, 394, "DATE", 0.3711], [745, 747, "DATE", 1.0], [748, 749, "DATE", 0.9999]]}
+{"id": "ecream-train-1782", "spans": [[47, 49, "DATE", 0.0051], [50, 52, "LOCATION", 0.0077], [230, 231, "NAME", 0.0031]]}
+{"id": "ecream-train-1895", "spans": [[779, 790, "NAME", 0.3838]]}
+{"id": "ecream-train-1", "spans": []}
+{"id": "ecream-train-1807", "spans": []}
+{"id": "ecream-train-1805", "spans": []}
+{"id": "ecream-train-1428", "spans": []}
+{"id": "ecream-train-1659", "spans": [[510, 511, "ORG", 1.0], [513, 519, "ORG", 1.0], [520, 524, "ORG", 1.0], [525, 533, "ORG", 1.0], [535, 536, "NAME", 0.0107], [537, 539, "NAME", 0.0081]]}
+{"id": "ecream-train-261", "spans": []}
+{"id": "ecream-train-451", "spans": [[97, 101, "NAME", 0.0052], [102, 105, "NAME", 0.0028], [112, 116, "DATE", 0.9999], [117, 121, "DATE", 1.0], [174, 176, "DATE", 0.998], [177, 178, "DATE", 0.9986], [434, 438, "ORG", 0.2715], [527, 529, "DATE", 0.9997], [530, 532, "DATE", 0.9996], [669, 674, "DATE", 0.0048], [697, 700, "NAME", 0.0414], [865, 874, "ORG", 0.9999], [875, 885, "ORG", 0.9998], [902, 908, "NAME", 0.9999], [914, 920, "NAME", 0.9999], [1075, 1080, "NAME", 1.0]]}
+{"id": "ecream-train-1635", "spans": [[33, 36, "NAME", 0.9999]]}
+{"id": "ecream-train-891", "spans": [[3, 7, "NAME", 0.001], [48, 52, "NAME", 0.0025], [137, 147, "ORG", 1.0], [148, 156, "ORG", 1.0]]}
+{"id": "ecream-train-1904", "spans": []}
+{"id": "ecream-train-1852", "spans": [[31, 34, "CONTACT", 0.0124]]}
+{"id": "ecream-train-1394", "spans": []}
+{"id": "ecream-train-425", "spans": [[110, 116, "DATE", 0.0021]]}
+{"id": "ecream-train-1796", "spans": [[109, 113, "DATE", 0.0031], [114, 120, "DATE", 0.6614]]}
+{"id": "ecream-train-807", "spans": []}
+{"id": "ecream-train-618", "spans": []}
+{"id": "ecream-train-664", "spans": [[23, 26, "CONTACT", 0.0032], [47, 56, "NAME", 0.4423], [212, 221, "NAME", 0.0013], [448, 451, "ORG", 0.3567], [452, 457, "LOCATION", 0.457], [458, 462, "LOCATION", 0.3997], [463, 477, "LOCATION", 0.916], [483, 489, "NAME", 0.9937], [653, 655, "DATE", 1.0], [656, 657, "DATE", 1.0], [658, 660, "DATE", 1.0], [875, 881, "NAME", 0.9999], [924, 929, "ID", 0.9922], [930, 933, "ID", 0.9926], [934, 937, "ID", 0.9828]]}
+{"id": "ecream-train-1144", "spans": []}
+{"id": "ecream-train-1841", "spans": [[167, 168, "ORG", 0.6203], [169, 176, "ORG", 0.7961]]}
+{"id": "ecream-train-334", "spans": []}
+{"id": "ecream-train-528", "spans": [[192, 197, "DATE", 0.9981]]}
+{"id": "ecream-train-1241", "spans": [[185, 187, "DATE", 0.9999], [188, 190, "DATE", 0.9999], [2069, 2071, "DATE", 0.4117], [2072, 2074, "DATE", 0.0942]]}
+{"id": "ecream-train-2008", "spans": [[565, 568, "ORG", 0.9972], [574, 582, "NAME", 1.0], [679, 681, "DATE", 0.0012], [682, 683, "DATE", 0.0038], [684, 685, "DATE", 0.0031], [686, 690, "DATE", 0.001], [763, 766, "ORG", 0.9851]]}
+{"id": "ecream-train-1678", "spans": [[1377, 1382, "DATE", 0.0021]]}
+{"id": "ecream-train-102", "spans": [[69, 77, "NAME", 0.0026], [83, 95, "NAME", 0.0033], [106, 118, "NAME", 0.0075]]}
+{"id": "ecream-train-711", "spans": [[248, 256, "NAME", 0.0019], [257, 263, "NAME", 0.0013]]}
+{"id": "ecream-train-28", "spans": []}
+{"id": "ecream-train-1905", "spans": []}
+{"id": "ecream-train-1674", "spans": []}
+{"id": "ecream-train-1041", "spans": []}
+{"id": "ecream-train-188", "spans": [[316, 319, "ID", 0.0046], [321, 324, "ID", 0.0031], [460, 463, "ID", 0.0032], [465, 468, "ID", 0.0036]]}
+{"id": "ecream-train-140", "spans": []}
+{"id": "ecream-train-1019", "spans": []}
+{"id": "ecream-train-1889", "spans": []}
+{"id": "ecream-train-2015", "spans": []}
+{"id": "ecream-train-139", "spans": [[85, 86, "DATE", 0.0015], [87, 88, "DATE", 0.0016], [187, 189, "DATE", 0.9999], [190, 191, "DATE", 0.9999], [312, 315, "NAME", 0.056], [316, 325, "NAME", 0.2945], [331, 337, "NAME", 0.9987], [404, 408, "DATE", 0.0091], [904, 907, "NAME", 0.9999], [1104, 1105, "NAME", 0.1147], [1106, 1107, "NAME", 0.0895], [1108, 1114, "NAME", 0.309], [1510, 1514, "DATE", 0.0017], [1515, 1522, "DATE", 0.0017], [1984, 1985, "NAME", 0.9985], [1986, 1987, "NAME", 0.9977], [1988, 1995, "NAME", 0.9991]]}
+{"id": "ecream-train-1239", "spans": []}
+{"id": "ecream-train-1506", "spans": []}
+{"id": "ecream-train-893", "spans": []}
+{"id": "ecream-train-362", "spans": [[23, 26, "NAME", 0.9975], [111, 113, "DATE", 1.0], [114, 116, "DATE", 1.0]]}
+{"id": "ecream-train-91", "spans": []}
+{"id": "ecream-train-633", "spans": []}
+{"id": "ecream-train-1442", "spans": []}
+{"id": "ecream-train-1941", "spans": [[144, 145, "DATE", 0.0213], [146, 148, "DATE", 0.012], [264, 271, "ORG", 0.9997], [272, 280, "ORG", 0.9992], [297, 301, "NAME", 0.7358]]}
+{"id": "ecream-train-1865", "spans": [[495, 499, "DATE", 0.0027], [580, 584, "DATE", 0.0026], [624, 633, "DATE", 0.9999], [634, 638, "DATE", 0.9999], [661, 668, "DATE", 1.0], [669, 670, "DATE", 1.0], [787, 796, "NAME", 0.0013], [855, 861, "NAME", 0.0028]]}
+{"id": "ecream-train-1730", "spans": [[168, 170, "DATE", 0.3333], [171, 172, "DATE", 0.7938], [212, 220, "ORG", 1.0], [221, 229, "ORG", 1.0]]}
+{"id": "ecream-train-810", "spans": [[107, 110, "ORG", 0.9998], [772, 775, "NAME", 0.9834]]}
+{"id": "ecream-train-1314", "spans": [[21, 24, "NAME", 0.996]]}
+{"id": "ecream-train-1600", "spans": []}
+{"id": "ecream-train-1562", "spans": [[533, 539, "NAME", 0.0016]]}
+{"id": "ecream-train-154", "spans": [[137, 142, "LOCATION", 0.0014]]}
+{"id": "ecream-train-1897", "spans": [[40, 42, "NAME", 0.0163], [612, 614, "NAME", 0.0041]]}
+{"id": "ecream-train-1340", "spans": [[414, 417, "DATE", 0.0135], [418, 420, "DATE", 0.0861], [421, 428, "DATE", 0.9992], [443, 446, "DATE", 0.002], [633, 637, "ORG", 0.0251], [673, 679, "NAME", 1.0], [878, 882, "DATE", 0.0459]]}
+{"id": "ecream-train-650", "spans": []}
+{"id": "ecream-train-1156", "spans": []}
+{"id": "ecream-train-553", "spans": []}
+{"id": "ecream-train-852", "spans": []}
+{"id": "ecream-train-322", "spans": []}
+{"id": "ecream-train-954", "spans": [[176, 181, "ORG", 0.9817]]}
+{"id": "ecream-train-1130", "spans": [[684, 685, "NAME", 0.0147], [686, 695, "NAME", 0.0023], [712, 713, "NAME", 0.0458], [714, 717, "NAME", 0.9993]]}
+{"id": "ecream-train-217", "spans": []}
+{"id": "ecream-train-1630", "spans": [[127, 129, "ID", 0.0011], [426, 435, "LOCATION", 0.0022], [447, 454, "LOCATION", 0.0016], [455, 461, "LOCATION", 0.0022]]}
+{"id": "ecream-train-949", "spans": []}
+{"id": "ecream-train-667", "spans": []}
+{"id": "ecream-train-472", "spans": []}
+{"id": "ecream-train-748", "spans": [[65, 69, "NAME", 0.9998], [297, 305, "ORG", 0.0724]]}
+{"id": "ecream-train-720", "spans": []}
+{"id": "ecream-train-1158", "spans": []}
+{"id": "ecream-train-69", "spans": [[148, 154, "NAME", 0.0018]]}
+{"id": "ecream-train-1196", "spans": []}
+{"id": "ecream-train-1425", "spans": [[411, 419, "ORG", 0.0013], [420, 423, "ORG", 0.007], [424, 432, "ORG", 0.0157], [741, 746, "NAME", 1.0]]}
+{"id": "ecream-train-164", "spans": [[32, 40, "DATE", 0.0016], [142, 144, "DATE", 1.0], [145, 146, "DATE", 1.0], [147, 151, "DATE", 0.9999]]}
+{"id": "ecream-train-1746", "spans": [[292, 294, "DATE", 1.0], [295, 297, "DATE", 1.0], [298, 302, "DATE", 1.0], [304, 309, "DATE", 0.0025], [310, 317, "DATE", 0.0018]]}
+{"id": "ecream-train-1787", "spans": []}
+{"id": "ecream-train-443", "spans": []}
+{"id": "ecream-train-1628", "spans": []}
+{"id": "ecream-train-1680", "spans": [[43, 50, "DATE", 0.9995], [51, 55, "DATE", 0.9986], [207, 212, "DATE", 0.0147], [1328, 1332, "DATE", 0.0025], [1333, 1340, "DATE", 0.0219], [1341, 1348, "DATE", 0.0257], [1349, 1350, "DATE", 0.1633], [1351, 1354, "DATE", 0.1006], [1355, 1357, "DATE", 0.0463]]}
+{"id": "ecream-train-2029", "spans": []}
+{"id": "ecream-train-1601", "spans": []}
+{"id": "ecream-train-1927", "spans": []}
+{"id": "ecream-train-875", "spans": [[80, 86, "NAME", 0.0032], [92, 95, "NAME", 0.0027], [96, 99, "NAME", 0.0056]]}
+{"id": "ecream-train-159", "spans": []}
+{"id": "ecream-train-185", "spans": [[421, 425, "NAME", 0.0054]]}
+{"id": "ecream-train-777", "spans": [[93, 104, "NAME", 0.0021], [130, 134, "NAME", 0.9992]]}
+{"id": "ecream-train-300", "spans": []}
+{"id": "ecream-train-53", "spans": []}
+{"id": "ecream-train-200", "spans": [[114, 119, "DATE", 0.0324], [120, 122, "DATE", 1.0], [123, 127, "DATE", 0.9999], [138, 140, "DATE", 1.0], [141, 145, "DATE", 1.0]]}
+{"id": "ecream-train-545", "spans": []}
+{"id": "ecream-train-263", "spans": [[27, 30, "NAME", 0.0013]]}
+{"id": "ecream-train-933", "spans": [[109, 115, "NAME", 0.0475], [216, 222, "DATE", 0.3503], [245, 247, "ORG", 0.9999]]}
+{"id": "ecream-train-1673", "spans": [[101, 102, "DATE", 0.0032], [103, 104, "DATE", 0.0027], [228, 231, "CONTACT", 0.0042], [232, 240, "NAME", 0.0018], [248, 253, "CONTACT", 0.9999], [254, 260, "CONTACT", 0.9999], [262, 267, "NAME", 0.0257], [268, 270, "ID", 0.0349], [614, 615, "DATE", 0.9948], [616, 618, "DATE", 0.9868], [673, 674, "DATE", 0.0034], [675, 676, "DATE", 0.0032], [677, 679, "DATE", 0.0011], [1633, 1635, "ORG", 0.0037], [1676, 1684, "NAME", 0.0017], [1688, 1691, "NAME", 0.0015]]}
+{"id": "ecream-train-821", "spans": [[203, 205, "DATE", 1.0], [206, 207, "DATE", 1.0], [419, 425, "DATE", 0.0023], [570, 577, "LOCATION", 0.0065], [880, 885, "ID", 0.9993], [886, 892, "ID", 0.9994]]}
+{"id": "ecream-train-2033", "spans": []}
+{"id": "ecream-train-939", "spans": []}
+{"id": "ecream-train-826", "spans": []}
+{"id": "ecream-train-363", "spans": [[97, 103, "NAME", 0.0039]]}
+{"id": "ecream-train-684", "spans": []}
+{"id": "ecream-train-1154", "spans": [[117, 120, "NAME", 0.0012], [124, 127, "NAME", 0.0015], [500, 504, "DATE", 0.0047], [508, 512, "DATE", 0.0108], [972, 973, "DATE", 0.9936], [974, 976, "DATE", 0.9801], [1169, 1172, "NAME", 0.0014], [1578, 1587, "NAME", 0.0032], [1590, 1593, "CONTACT", 0.0232], [1595, 1598, "NAME", 0.0992], [1599, 1601, "CONTACT", 0.0031], [1602, 1605, "CONTACT", 0.0327], [1606, 1611, "CONTACT", 1.0], [1612, 1618, "CONTACT", 1.0]]}
+{"id": "ecream-train-1385", "spans": [[68, 70, "DATE", 0.5938], [71, 73, "DATE", 0.2492], [762, 766, "NAME", 1.0]]}
+{"id": "ecream-train-1792", "spans": [[14, 17, "NAME", 0.9997], [193, 196, "NAME", 0.9229]]}
+{"id": "ecream-train-1750", "spans": [[25, 28, "CONTACT", 0.0584], [29, 38, "NAME", 0.0055]]}
+{"id": "ecream-train-892", "spans": []}
+{"id": "ecream-train-592", "spans": [[53, 54, "DATE", 0.0149], [55, 57, "DATE", 0.009]]}
+{"id": "ecream-train-1107", "spans": []}
+{"id": "ecream-train-2016", "spans": []}
+{"id": "ecream-train-1141", "spans": [[48, 54, "NAME", 0.0609], [475, 477, "DATE", 1.0], [478, 482, "DATE", 0.9999], [641, 643, "DATE", 1.0], [644, 648, "DATE", 0.9999], [901, 906, "NAME", 0.0017]]}
+{"id": "ecream-train-1856", "spans": [[179, 181, "DATE", 0.0017], [182, 184, "DATE", 0.0011], [830, 838, "DATE", 0.9995], [839, 843, "DATE", 0.9996]]}
+{"id": "ecream-train-742", "spans": []}
+{"id": "ecream-train-276", "spans": []}
+{"id": "ecream-train-1410", "spans": [[76, 83, "NAME", 0.0017]]}
+{"id": "ecream-train-456", "spans": [[110, 111, "ID", 0.0012], [124, 128, "ID", 0.0035], [170, 171, "NAME", 0.0027], [172, 179, "NAME", 0.0039]]}
+{"id": "ecream-train-585", "spans": []}
+{"id": "ecream-train-404", "spans": [[181, 184, "NAME", 0.9522], [185, 187, "NAME", 0.0284], [189, 192, "NAME", 0.3709]]}
+{"id": "ecream-train-1391", "spans": [[384, 386, "ID", 0.0011], [661, 665, "DATE", 0.0039], [666, 672, "DATE", 0.0014], [673, 679, "DATE", 0.0025], [683, 685, "DATE", 0.0014], [686, 688, "DATE", 0.0021], [797, 802, "NAME", 1.0]]}
+{"id": "ecream-train-1814", "spans": []}
+{"id": "ecream-train-870", "spans": [[11, 15, "ID", 0.0013]]}
+{"id": "ecream-train-1800", "spans": []}
+{"id": "ecream-train-619", "spans": [[631, 632, "NAME", 0.0033]]}
+{"id": "ecream-train-951", "spans": [[24, 32, "NAME", 0.0015]]}
+{"id": "ecream-train-1569", "spans": []}
+{"id": "ecream-train-890", "spans": []}
+{"id": "ecream-train-446", "spans": [[41, 46, "DATE", 0.002], [71, 76, "DATE", 0.0055], [222, 231, "LOCATION", 0.0014]]}
+{"id": "ecream-train-35", "spans": []}
+{"id": "ecream-train-1978", "spans": []}
+{"id": "ecream-train-1669", "spans": [[444, 449, "DATE", 0.0108], [1517, 1519, "DATE", 0.0011], [1526, 1531, "DATE", 0.0012], [1532, 1536, "DATE", 0.0024]]}
+{"id": "ecream-train-1118", "spans": [[594, 598, "DATE", 0.0955], [718, 719, "DATE", 0.9999], [720, 724, "DATE", 0.9999], [756, 757, "DATE", 0.9999], [758, 762, "DATE", 0.9999], [1251, 1259, "NAME", 0.0094], [1314, 1317, "ID", 0.9996], [1318, 1326, "ID", 0.9999]]}
+{"id": "ecream-train-397", "spans": []}
+{"id": "ecream-train-672", "spans": []}
+{"id": "ecream-train-800", "spans": []}
+{"id": "ecream-train-1151", "spans": [[31, 34, "CONTACT", 0.0286]]}
+{"id": "ecream-train-1165", "spans": []}
+{"id": "ecream-train-1169", "spans": [[29, 32, "NAME", 0.9999]]}
+{"id": "ecream-train-71", "spans": [[24, 29, "NAME", 0.027]]}
+{"id": "ecream-train-67", "spans": []}
+{"id": "ecream-train-704", "spans": []}
+{"id": "ecream-train-1018", "spans": [[81, 88, "NAME", 1.0], [90, 93, "NAME", 0.0037]]}
+{"id": "ecream-train-36", "spans": []}
+{"id": "ecream-train-269", "spans": []}
+{"id": "ecream-train-551", "spans": []}
+{"id": "ecream-train-1257", "spans": []}
+{"id": "ecream-train-713", "spans": []}
+{"id": "ecream-train-1602", "spans": [[152, 162, "NAME", 0.0014], [684, 696, "DATE", 0.0011]]}
+{"id": "ecream-train-166", "spans": [[17, 20, "CONTACT", 0.036], [55, 60, "NAME", 0.9998]]}
+{"id": "ecream-train-1909", "spans": [[589, 597, "NAME", 0.0019]]}
+{"id": "ecream-train-723", "spans": [[64, 65, "DATE", 0.0024]]}
+{"id": "ecream-train-108", "spans": []}
+{"id": "ecream-train-607", "spans": []}
+{"id": "ecream-train-1768", "spans": [[120, 127, "NAME", 0.6275], [129, 132, "NAME", 0.9995]]}
+{"id": "ecream-train-812", "spans": [[15, 19, "NAME", 0.9711]]}
+{"id": "ecream-train-246", "spans": []}
+{"id": "ecream-train-1161", "spans": [[113, 115, "DATE", 0.1409], [116, 117, "DATE", 0.3046], [118, 122, "DATE", 0.7453]]}
+{"id": "ecream-train-1762", "spans": [[14, 18, "NAME", 0.7487]]}
+{"id": "ecream-train-1416", "spans": [[42, 49, "DATE", 0.981], [50, 52, "DATE", 0.0691], [1031, 1038, "NAME", 0.9999]]}
+{"id": "ecream-train-1553", "spans": []}
+{"id": "ecream-train-1981", "spans": []}
+{"id": "ecream-train-274", "spans": [[0, 10, "NAME", 0.0018], [19, 20, "DATE", 0.0181], [24, 26, "DATE", 0.0124], [28, 30, "DATE", 0.0045]]}
+{"id": "ecream-train-1276", "spans": [[0, 10, "NAME", 0.683]]}
+{"id": "ecream-train-2037", "spans": [[16, 22, "NAME", 1.0]]}
+{"id": "ecream-train-1288", "spans": []}
+{"id": "ecream-train-1719", "spans": []}
+{"id": "ecream-train-236", "spans": []}
+{"id": "ecream-train-2013", "spans": [[148, 153, "NAME", 0.001], [908, 912, "NAME", 0.0018]]}
+{"id": "ecream-train-755", "spans": []}
+{"id": "ecream-train-160", "spans": []}
+{"id": "ecream-train-1773", "spans": [[19, 24, "DATE", 0.4907]]}
+{"id": "ecream-train-1014", "spans": [[64, 69, "DATE", 0.0015]]}
+{"id": "ecream-train-934", "spans": [[22, 28, "NAME", 0.2631]]}
+{"id": "ecream-train-1243", "spans": [[74, 84, "NAME", 0.0033], [87, 96, "NAME", 0.0016], [224, 232, "DATE", 0.0109]]}
+{"id": "ecream-train-649", "spans": [[0, 11, "NAME", 0.991], [299, 304, "CONTACT", 0.9993], [305, 311, "CONTACT", 0.9995], [313, 318, "CONTACT", 0.9993], [319, 325, "CONTACT", 0.9996]]}
+{"id": "ecream-train-1567", "spans": []}
+{"id": "ecream-train-467", "spans": [[14, 19, "NAME", 0.0045]]}
+{"id": "ecream-train-1836", "spans": [[121, 128, "DATE", 0.5221]]}
+{"id": "ecream-train-452", "spans": []}
+{"id": "ecream-train-1588", "spans": [[657, 669, "NAME", 0.0092]]}
+{"id": "ecream-train-552", "spans": []}
+{"id": "ecream-train-1771", "spans": []}
+{"id": "ecream-train-1530", "spans": [[49, 53, "NAME", 0.0043]]}
+{"id": "ecream-train-659", "spans": []}
+{"id": "ecream-train-256", "spans": [[0, 9, "NAME", 0.0013], [28, 30, "DATE", 0.0017], [66, 68, "DATE", 0.0014], [103, 105, "DATE", 0.0016]]}
+{"id": "ecream-train-1417", "spans": [[195, 204, "NAME", 0.0174]]}
+{"id": "ecream-train-1759", "spans": [[48, 55, "DATE", 0.0081]]}
+{"id": "ecream-train-1364", "spans": [[63, 64, "DATE", 0.1314], [65, 67, "DATE", 0.0417]]}
+{"id": "ecream-train-1289", "spans": []}
+{"id": "ecream-train-953", "spans": []}
+{"id": "ecream-train-1731", "spans": [[23, 26, "LOCATION", 0.0209], [55, 58, "NAME", 0.0124], [143, 148, "DATE", 0.0018]]}
+{"id": "ecream-train-1810", "spans": [[46, 47, "DATE", 1.0], [48, 49, "DATE", 0.9999], [271, 272, "DATE", 0.9999], [273, 274, "DATE", 0.9999]]}
+{"id": "ecream-train-1403", "spans": [[103, 107, "DATE", 0.9585], [165, 166, "DATE", 0.9999], [167, 171, "DATE", 0.9998], [520, 521, "DATE", 0.9999], [522, 526, "DATE", 0.9999], [530, 531, "DATE", 0.9999], [532, 536, "DATE", 1.0], [555, 559, "NAME", 0.0018], [639, 640, "DATE", 0.9999], [641, 645, "DATE", 0.9998], [796, 798, "DATE", 0.9998], [799, 803, "DATE", 0.9998], [1047, 1049, "DATE", 0.9999], [1050, 1051, "DATE", 1.0], [1052, 1056, "DATE", 0.9999], [1133, 1138, "DATE", 0.0021], [1730, 1732, "DATE", 0.0013], [1733, 1735, "DATE", 0.9919], [1736, 1738, "DATE", 0.9836], [2344, 2345, "DATE", 0.002], [2346, 2347, "DATE", 0.0023]]}
+{"id": "ecream-train-680", "spans": [[54, 55, "DATE", 1.0], [56, 57, "DATE", 1.0], [58, 60, "DATE", 1.0]]}
+{"id": "ecream-train-1615", "spans": []}
+{"id": "ecream-train-736", "spans": [[52, 53, "DATE", 0.9997], [54, 56, "DATE", 0.999], [217, 218, "DATE", 0.99], [219, 221, "DATE", 0.6631], [464, 465, "DATE", 0.9999], [466, 468, "DATE", 0.9999]]}
+{"id": "ecream-train-98", "spans": []}
+{"id": "ecream-train-1846", "spans": [[169, 175, "DATE", 0.0502], [176, 178, "DATE", 0.7212], [179, 181, "DATE", 0.7588]]}
+{"id": "ecream-train-786", "spans": []}
+{"id": "ecream-train-38", "spans": []}
+{"id": "ecream-train-596", "spans": [[93, 104, "NAME", 0.004], [130, 134, "NAME", 0.9994]]}
+{"id": "ecream-train-967", "spans": []}
+{"id": "ecream-train-1948", "spans": [[12, 14, "NAME", 0.9995]]}
+{"id": "ecream-train-1003", "spans": []}
+{"id": "ecream-train-106", "spans": [[513, 516, "DATE", 0.0323], [519, 523, "DATE", 0.162], [545, 549, "DATE", 0.08], [588, 592, "DATE", 0.653], [625, 629, "DATE", 0.0923], [630, 638, "DATE", 0.0014]]}
+{"id": "ecream-train-919", "spans": [[24, 27, "CONTACT", 0.0022]]}
+{"id": "ecream-train-1926", "spans": []}
+{"id": "ecream-train-643", "spans": []}
+{"id": "ecream-train-879", "spans": []}
+{"id": "ecream-train-146", "spans": []}
+{"id": "ecream-train-1573", "spans": [[926, 931, "NAME", 0.9987], [933, 936, "NAME", 0.0016], [937, 941, "NAME", 0.0016]]}
+{"id": "ecream-train-610", "spans": []}
+{"id": "ecream-train-222", "spans": []}
+{"id": "ecream-train-197", "spans": []}
+{"id": "ecream-train-395", "spans": [[121, 125, "NAME", 0.0031]]}
+{"id": "ecream-train-1758", "spans": [[229, 231, "LOCATION", 0.012], [232, 235, "CONTACT", 0.0054], [236, 237, "NAME", 0.1009]]}
+{"id": "ecream-train-781", "spans": []}
+{"id": "ecream-train-960", "spans": [[178, 188, "NAME", 0.0029]]}
+{"id": "ecream-train-11", "spans": []}
+{"id": "ecream-train-1575", "spans": [[1349, 1350, "DATE", 0.001]]}
+{"id": "ecream-train-201", "spans": []}
+{"id": "ecream-train-1384", "spans": []}
+{"id": "ecream-train-337", "spans": []}
+{"id": "ecream-train-1446", "spans": []}
+{"id": "ecream-train-773", "spans": [[48, 52, "NAME", 0.0012], [77, 81, "NAME", 0.0016]]}
+{"id": "ecream-train-1827", "spans": []}
+{"id": "ecream-train-249", "spans": [[121, 125, "NAME", 0.0018]]}
+{"id": "ecream-train-1420", "spans": [[358, 363, "NAME", 1.0], [438, 440, "DATE", 0.9999], [441, 443, "DATE", 0.9999], [456, 463, "ORG", 0.0018], [464, 470, "ORG", 0.0752], [471, 472, "DATE", 0.9881], [473, 474, "DATE", 0.9962], [475, 476, "DATE", 0.9927]]}
+{"id": "ecream-train-310", "spans": [[32, 33, "LOCATION", 0.0011], [52, 55, "NAME", 0.0035]]}
+{"id": "ecream-train-670", "spans": []}
+{"id": "ecream-train-1323", "spans": [[438, 443, "NAME", 0.9999], [512, 519, "NAME", 0.0058], [525, 533, "NAME", 1.0], [658, 666, "DATE", 0.9566], [930, 939, "NAME", 0.0012], [997, 1002, "CONTACT", 0.9991], [1003, 1006, "CONTACT", 0.9989], [1007, 1010, "CONTACT", 0.9993]]}
+{"id": "ecream-train-124", "spans": [[155, 159, "NAME", 0.0067]]}
+{"id": "ecream-train-603", "spans": []}
+{"id": "ecream-train-1619", "spans": []}
+{"id": "ecream-train-1042", "spans": []}
+{"id": "ecream-train-900", "spans": [[31, 37, "NAME", 0.1218], [38, 42, "NAME", 0.0027]]}
+{"id": "ecream-train-626", "spans": []}
+{"id": "ecream-train-1933", "spans": [[29, 32, "CONTACT", 0.0273], [33, 42, "CONTACT", 0.0013]]}
+{"id": "ecream-train-730", "spans": []}
+{"id": "ecream-train-1915", "spans": [[511, 516, "DATE", 0.0017]]}
+{"id": "ecream-train-749", "spans": []}
+{"id": "ecream-train-901", "spans": [[75, 76, "DATE", 1.0], [77, 78, "DATE", 1.0], [182, 188, "NAME", 1.0]]}
+{"id": "ecream-train-1837", "spans": []}
+{"id": "ecream-train-2040", "spans": []}
+{"id": "ecream-train-125", "spans": [[12, 20, "DATE", 1.0], [21, 25, "DATE", 1.0], [1556, 1562, "NAME", 0.9998], [1567, 1572, "NAME", 1.0]]}
+{"id": "ecream-train-407", "spans": []}
+{"id": "ecream-train-1581", "spans": []}
+{"id": "ecream-train-1199", "spans": [[64, 75, "NAME", 0.0025], [76, 82, "NAME", 0.0692], [83, 89, "NAME", 0.9748]]}
+{"id": "ecream-train-1458", "spans": []}
+{"id": "ecream-train-144", "spans": []}
+{"id": "ecream-train-434", "spans": [[71, 80, "NAME", 0.9974], [81, 85, "NAME", 1.0]]}
+{"id": "ecream-train-2055", "spans": []}
+{"id": "ecream-train-2052", "spans": []}
+{"id": "ecream-train-1696", "spans": [[24, 29, "DATE", 0.0252], [55, 57, "DATE", 1.0], [58, 60, "DATE", 1.0], [61, 65, "DATE", 1.0], [386, 394, "NAME", 0.0013], [1561, 1568, "ORG", 0.8678], [1569, 1573, "ORG", 0.7708], [1574, 1584, "ORG", 0.0019], [1585, 1591, "ORG", 0.0037], [1593, 1596, "LOCATION", 0.6975], [1597, 1602, "LOCATION", 0.6463], [1603, 1607, "LOCATION", 0.8818]]}
+{"id": "ecream-train-293", "spans": [[14, 17, "NAME", 0.9998]]}
+{"id": "ecream-train-1253", "spans": []}
+{"id": "ecream-train-1704", "spans": []}
+{"id": "ecream-train-145", "spans": []}
+{"id": "ecream-dev-989", "spans": []}
+{"id": "ecream-dev-1044", "spans": []}
+{"id": "ecream-dev-486", "spans": []}
+{"id": "ecream-dev-1229", "spans": [[660, 666, "ID", 0.7104]]}
+{"id": "ecream-dev-1232", "spans": []}
+{"id": "ecream-dev-1718", "spans": []}
+{"id": "ecream-dev-1784", "spans": []}
+{"id": "ecream-dev-946", "spans": [[363, 365, "DATE", 0.001], [366, 368, "DATE", 0.0031], [369, 371, "DATE", 0.0026]]}
+{"id": "ecream-dev-1786", "spans": []}
+{"id": "ecream-dev-432", "spans": []}
+{"id": "ecream-dev-473", "spans": [[175, 182, "NAME", 0.0013]]}
+{"id": "ecream-dev-1120", "spans": []}
+{"id": "ecream-dev-1002", "spans": []}
+{"id": "ecream-dev-2057", "spans": [[55, 59, "NAME", 0.0142]]}
+{"id": "ecream-dev-899", "spans": [[95, 97, "NAME", 0.97], [98, 108, "NAME", 0.9767]]}
+{"id": "ecream-dev-1167", "spans": []}
+{"id": "ecream-dev-837", "spans": [[55, 56, "DATE", 0.0024], [57, 59, "CONTACT", 0.0014]]}
+{"id": "ecream-dev-1163", "spans": [[74, 80, "NAME", 0.001]]}
+{"id": "ecream-dev-212", "spans": []}
+{"id": "ecream-dev-905", "spans": [[105, 107, "DATE", 1.0], [108, 109, "DATE", 1.0], [110, 114, "DATE", 1.0], [174, 183, "DATE", 1.0], [184, 188, "DATE", 1.0], [1050, 1051, "DATE", 0.9999], [1052, 1053, "DATE", 0.9999], [1054, 1057, "DATE", 0.0071], [1058, 1059, "DATE", 1.0], [1060, 1061, "DATE", 0.9999], [1089, 1094, "DATE", 0.0028], [1113, 1120, "NAME", 1.0]]}
+{"id": "ecream-dev-963", "spans": [[242, 247, "NAME", 0.0014]]}
+{"id": "ecream-dev-1311", "spans": [[167, 170, "LOCATION", 0.0014], [364, 367, "NAME", 0.9461], [575, 578, "ID", 0.0272], [600, 609, "NAME", 0.023], [998, 1001, "ID", 0.018], [1048, 1053, "LOCATION", 0.0535], [1910, 1914, "DATE", 0.0043], [1915, 1919, "ID", 0.0051], [1943, 1947, "NAME", 0.9992], [1948, 1953, "NAME", 0.992], [1954, 1959, "ID", 0.9997], [1960, 1966, "ID", 0.9997]]}
+{"id": "ecream-dev-428", "spans": [[41, 48, "NAME", 0.0021], [68, 74, "DATE", 0.0121], [92, 96, "NAME", 0.5625], [97, 100, "NAME", 0.0086]]}
+{"id": "ecream-dev-994", "spans": []}
+{"id": "ecream-dev-43", "spans": []}
+{"id": "ecream-dev-945", "spans": []}
+{"id": "ecream-dev-1411", "spans": [[829, 830, "ID", 0.001]]}
+{"id": "ecream-dev-436", "spans": [[38, 41, "ORG", 0.9161], [42, 50, "LOCATION", 0.9014], [51, 57, "LOCATION", 0.281], [105, 110, "NAME", 0.0016]]}
+{"id": "ecream-dev-574", "spans": []}
+{"id": "ecream-dev-1576", "spans": [[515, 516, "NAME", 0.0012], [517, 529, "NAME", 0.0012]]}
+{"id": "ecream-dev-352", "spans": []}
+{"id": "ecream-dev-2019", "spans": []}
+{"id": "ecream-dev-1693", "spans": []}
+{"id": "ecream-dev-1079", "spans": []}
+{"id": "ecream-dev-1788", "spans": []}
+{"id": "ecream-dev-1922", "spans": [[45, 50, "NAME", 0.0015]]}
+{"id": "ecream-dev-908", "spans": []}
+{"id": "ecream-dev-1208", "spans": []}
+{"id": "ecream-dev-1928", "spans": [[63, 65, "DATE", 1.0], [66, 67, "DATE", 1.0]]}
+{"id": "ecream-dev-1753", "spans": []}
+{"id": "ecream-dev-903", "spans": []}
+{"id": "ecream-dev-537", "spans": [[86, 93, "NAME", 0.0046]]}
+{"id": "ecream-dev-2004", "spans": []}
+{"id": "ecream-dev-1469", "spans": []}
+{"id": "ecream-dev-1049", "spans": [[21, 24, "CONTACT", 0.0429], [25, 34, "NAME", 0.0019]]}
+{"id": "ecream-dev-871", "spans": [[956, 963, "NAME", 0.9999], [967, 969, "ORG", 0.9996], [970, 977, "ORG", 0.9999], [978, 987, "ORG", 0.9999], [988, 996, "ORG", 0.9998], [997, 1005, "ORG", 0.9987], [1006, 1017, "ORG", 0.9985], [1018, 1021, "ORG", 0.9653], [1022, 1032, "ORG", 0.5683], [1033, 1038, "ORG", 0.7314], [1044, 1048, "NAME", 0.9945], [1051, 1054, "NAME", 0.0028], [1055, 1060, "CONTACT", 0.9999], [1061, 1067, "CONTACT", 0.9999]]}
+{"id": "ecream-dev-1613", "spans": [[104, 108, "CONTACT", 0.0022]]}
+{"id": "ecream-dev-1863", "spans": [[14, 17, "NAME", 0.9994], [397, 398, "DATE", 0.9998], [399, 401, "DATE", 0.9987], [496, 500, "NAME", 0.0011], [514, 517, "AGE", 0.01], [859, 861, "DATE", 0.002], [862, 868, "DATE", 0.0029], [878, 883, "DATE", 0.0042], [884, 888, "DATE", 0.1959], [1041, 1046, "ID", 0.9903], [1047, 1049, "ID", 0.991], [1050, 1051, "CONTACT", 0.9811], [1052, 1055, "ID", 0.9885]]}
+{"id": "ecream-dev-1566", "spans": []}
+{"id": "ecream-dev-510", "spans": []}
+{"id": "ecream-dev-1616", "spans": [[677, 683, "NAME", 1.0], [783, 787, "DATE", 0.001], [793, 800, "NAME", 0.002]]}
+{"id": "ecream-dev-1623", "spans": []}
+{"id": "ecream-dev-1907", "spans": [[64, 69, "ID", 1.0], [70, 76, "ID", 1.0], [227, 232, "DATE", 0.0082]]}
+{"id": "ecream-dev-1361", "spans": [[554, 556, "ORG", 0.9969], [560, 562, "DATE", 1.0], [563, 567, "DATE", 0.9999], [655, 656, "DATE", 0.9999], [657, 661, "DATE", 0.9999], [1006, 1010, "DATE", 0.0024], [1028, 1030, "DATE", 0.9997], [1031, 1035, "DATE", 0.9995], [1177, 1179, "DATE", 0.9762], [1180, 1181, "DATE", 0.9893]]}
+{"id": "ecream-dev-1433", "spans": [[133, 135, "NAME", 0.8841], [136, 142, "NAME", 0.9999]]}
+{"id": "ecream-dev-2001", "spans": []}
+{"id": "ecream-dev-525", "spans": []}
+{"id": "ecream-dev-1280", "spans": []}
+{"id": "ecream-dev-304", "spans": [[29, 35, "NAME", 0.0022], [75, 79, "CONTACT", 0.0047], [114, 115, "CONTACT", 0.0016], [116, 122, "NAME", 0.0039]]}
+{"id": "ecream-dev-589", "spans": [[14, 17, "ORG", 0.0076], [18, 27, "NAME", 0.0014]]}
+{"id": "ecream-dev-1128", "spans": []}
+{"id": "ecream-dev-430", "spans": [[211, 216, "DATE", 0.0091], [844, 849, "DATE", 0.0075], [1191, 1196, "NAME", 0.001]]}
+{"id": "ecream-dev-1936", "spans": []}
+{"id": "ecream-dev-1126", "spans": [[96, 104, "DATE", 0.0026], [151, 159, "DATE", 0.0032]]}
+{"id": "ecream-dev-579", "spans": [[203, 205, "DATE", 1.0], [206, 208, "DATE", 1.0]]}
+{"id": "ecream-dev-710", "spans": [[14, 17, "NAME", 0.9997]]}
+{"id": "ecream-dev-1638", "spans": [[341, 343, "ID", 0.002], [344, 347, "ID", 0.0139], [348, 350, "ID", 0.0069]]}
+{"id": "ecream-dev-1192", "spans": [[1069, 1074, "ID", 0.9989], [1075, 1078, "ID", 0.9991], [1079, 1082, "ID", 0.9991]]}
+{"id": "ecream-dev-904", "spans": []}
+{"id": "ecream-dev-41", "spans": [[103, 106, "NAME", 0.0197], [112, 120, "LOCATION", 0.6989], [121, 126, "LOCATION", 0.7602], [397, 402, "DATE", 0.0019], [548, 550, "DATE", 0.0015], [679, 684, "LOCATION", 0.001], [685, 689, "LOCATION", 0.0012], [690, 696, "LOCATION", 0.0053], [697, 702, "LOCATION", 0.0149], [897, 899, "DATE", 0.9987], [900, 904, "DATE", 0.9994], [918, 921, "ORG", 0.1413], [922, 925, "ORG", 0.0932], [927, 930, "ID", 0.0012], [958, 959, "DATE", 1.0], [960, 961, "DATE", 1.0], [962, 966, "DATE", 1.0], [982, 984, "DATE", 1.0], [985, 986, "DATE", 1.0], [987, 991, "DATE", 1.0], [1037, 1040, "ID", 0.9771], [1042, 1046, "ID", 0.981], [1047, 1051, "ID", 0.9757], [1064, 1069, "NAME", 1.0], [1070, 1078, "NAME", 0.4166], [1080, 1085, "NAME", 0.0658], [1087, 1090, "CONTACT", 0.9983], [1092, 1100, "CONTACT", 0.9984]]}
+{"id": "ecream-dev-1714", "spans": []}
+{"id": "ecream-dev-1399", "spans": []}
+{"id": "ecream-dev-998", "spans": [[260, 262, "DATE", 0.9994], [263, 265, "DATE", 0.9987], [735, 739, "DATE", 0.0014]]}
+{"id": "ecream-dev-1319", "spans": [[429, 433, "DATE", 0.018], [486, 490, "DATE", 0.7945], [491, 494, "DATE", 0.0091], [495, 500, "DATE", 0.9964], [501, 505, "DATE", 0.9764]]}
+{"id": "ecream-dev-427", "spans": []}
+{"id": "ecream-dev-1521", "spans": []}
+{"id": "ecream-dev-503", "spans": [[91, 94, "ORG", 0.0022], [95, 105, "ORG", 0.9995], [106, 114, "ORG", 0.9994]]}
+{"id": "ecream-dev-1406", "spans": [[1020, 1023, "LOCATION", 0.0075], [1024, 1029, "LOCATION", 0.0063]]}
+{"id": "ecream-dev-1681", "spans": [[431, 436, "DATE", 0.0165], [438, 440, "DATE", 1.0], [441, 443, "DATE", 1.0], [444, 448, "DATE", 1.0], [2013, 2016, "LOCATION", 0.0185], [2017, 2022, "LOCATION", 0.0124]]}
+{"id": "ecream-dev-173", "spans": []}
+{"id": "ecream-dev-1919", "spans": [[14, 17, "NAME", 0.9998]]}
+{"id": "ecream-dev-1093", "spans": [[70, 73, "NAME", 0.9974]]}
+{"id": "ecream-dev-282", "spans": [[548, 549, "NAME", 0.0876], [550, 554, "NAME", 0.0534]]}
+{"id": "ecream-dev-162", "spans": [[593, 599, "LOCATION", 0.0048], [614, 617, "LOCATION", 0.1039], [618, 620, "LOCATION", 0.1979], [621, 628, "LOCATION", 0.1724]]}
+{"id": "ecream-dev-1751", "spans": [[95, 96, "DATE", 0.0701], [97, 101, "DATE", 0.0299], [102, 111, "DATE", 0.0055]]}
+{"id": "ecream-dev-1228", "spans": []}
+{"id": "ecream-dev-389", "spans": []}
+{"id": "ecream-dev-1203", "spans": []}
+{"id": "ecream-dev-1124", "spans": []}
+{"id": "ecream-dev-268", "spans": []}
+{"id": "ecream-dev-1812", "spans": []}
+{"id": "ecream-dev-571", "spans": [[34, 42, "NAME", 0.0014]]}
+{"id": "ecream-dev-1883", "spans": [[21, 24, "NAME", 0.0444], [25, 34, "NAME", 0.014], [124, 132, "ORG", 0.0011], [146, 154, "ORG", 0.0023], [155, 161, "ORG", 0.0054]]}
+{"id": "ecream-dev-122", "spans": []}
+{"id": "ecream-dev-1468", "spans": [[134, 136, "NAME", 0.006], [137, 139, "NAME", 0.007], [140, 144, "NAME", 0.0042], [145, 148, "NAME", 0.0036], [154, 157, "NAME", 0.0019]]}
+{"id": "ecream-dev-1820", "spans": []}
+{"id": "ecream-dev-62", "spans": [[32, 40, "DATE", 0.8995], [41, 42, "DATE", 0.9987], [43, 44, "DATE", 0.999]]}
+{"id": "ecream-dev-118", "spans": [[69, 80, "NAME", 0.0112], [131, 141, "NAME", 0.0018]]}
+{"id": "ecream-dev-1885", "spans": []}
+{"id": "ecream-dev-1692", "spans": [[37, 42, "NAME", 0.7217], [464, 474, "ORG", 0.999], [475, 483, "ORG", 0.9937], [1913, 1921, "NAME", 0.0026], [1922, 1923, "NAME", 0.0035], [1924, 1930, "NAME", 0.0111]]}
+{"id": "ecream-dev-915", "spans": [[38, 46, "NAME", 0.013], [47, 53, "NAME", 0.0094]]}
+{"id": "ecream-dev-1503", "spans": []}
+{"id": "ecream-dev-340", "spans": [[322, 323, "NAME", 0.0014], [324, 335, "NAME", 0.0012], [336, 340, "DATE", 0.0019]]}
+{"id": "ecream-dev-474", "spans": []}
+{"id": "ecream-dev-240", "spans": [[200, 209, "NAME", 0.0031]]}
+{"id": "ecream-dev-141", "spans": [[478, 483, "NAME", 1.0], [484, 490, "NAME", 1.0], [856, 864, "NAME", 0.9959], [1131, 1136, "NAME", 1.0]]}
+{"id": "ecream-dev-94", "spans": []}
+{"id": "ecream-dev-393", "spans": []}
+{"id": "ecream-dev-1587", "spans": []}
+{"id": "ecream-dev-2028", "spans": [[17, 20, "NAME", 0.9982]]}
+{"id": "ecream-dev-1708", "spans": []}
+{"id": "ecream-dev-1517", "spans": []}
+{"id": "ecream-dev-1946", "spans": [[111, 119, "NAME", 0.0012], [235, 240, "NAME", 0.0108], [241, 243, "NAME", 0.0064]]}
+{"id": "ecream-dev-756", "spans": [[100, 106, "NAME", 0.0043]]}
+{"id": "ecream-dev-1639", "spans": [[134, 139, "LOCATION", 0.0217], [140, 147, "LOCATION", 0.0391], [204, 209, "DATE", 0.0016], [210, 214, "DATE", 0.0047], [765, 772, "NAME", 0.0012]]}
+{"id": "ecream-dev-1315", "spans": [[869, 870, "ID", 0.0012], [895, 899, "DATE", 0.0014], [946, 951, "ID", 0.9992], [952, 958, "ID", 0.9993]]}
+{"id": "ecream-dev-1653", "spans": []}
+{"id": "ecream-dev-1011", "spans": []}
+{"id": "ecream-dev-40", "spans": []}
+{"id": "ecream-dev-1766", "spans": []}
+{"id": "ecream-dev-475", "spans": []}
+{"id": "ecream-dev-1489", "spans": []}
+{"id": "ecream-dev-313", "spans": []}
+{"id": "ecream-dev-175", "spans": []}
+{"id": "ecream-dev-966", "spans": [[136, 144, "NAME", 0.2683]]}
+{"id": "ecream-dev-1923", "spans": []}
+{"id": "ecream-dev-1053", "spans": [[29, 32, "CONTACT", 0.002]]}
+{"id": "ecream-dev-1054", "spans": []}
+{"id": "ecream-dev-1516", "spans": []}
+{"id": "ecream-dev-278", "spans": []}
+{"id": "ecream-dev-836", "spans": []}
+{"id": "ecream-dev-1259", "spans": []}
+{"id": "ecream-dev-1726", "spans": [[14, 17, "NAME", 0.9994]]}
+{"id": "ecream-dev-527", "spans": [[60, 63, "NAME", 0.0012]]}
+{"id": "ecream-dev-1339", "spans": [[231, 233, "DATE", 1.0], [234, 235, "DATE", 1.0], [665, 668, "NAME", 0.0012], [758, 767, "NAME", 0.3257], [848, 857, "NAME", 0.0129]]}
+{"id": "ecream-dev-1609", "spans": []}
+{"id": "ecream-dev-1063", "spans": []}
+{"id": "ecream-dev-1218", "spans": [[143, 148, "DATE", 0.0016]]}
+{"id": "ecream-dev-653", "spans": [[0, 6, "NAME", 0.0571], [7, 8, "ID", 0.0026], [9, 11, "ID", 0.0019], [23, 27, "ID", 0.0103], [108, 110, "DATE", 0.0019], [111, 113, "DATE", 0.0025]]}
+{"id": "ecream-dev-73", "spans": [[102, 105, "NAME", 0.0015]]}
+{"id": "ecream-dev-1582", "spans": [[302, 312, "NAME", 0.0011]]}
+{"id": "ecream-dev-1958", "spans": []}
+{"id": "ecream-dev-1921", "spans": [[83, 89, "NAME", 1.0], [430, 436, "ID", 0.2132], [863, 872, "NAME", 0.0034], [873, 877, "NAME", 0.0143]]}
+{"id": "ecream-dev-622", "spans": []}
+{"id": "ecream-dev-1541", "spans": []}
+{"id": "ecream-dev-1224", "spans": []}
+{"id": "ecream-dev-1868", "spans": [[0, 2, "AGE", 0.0016], [181, 185, "DATE", 0.7908], [240, 242, "DATE", 0.9999], [243, 247, "DATE", 0.9999], [948, 956, "DATE", 0.9999], [957, 961, "DATE", 0.9999]]}
+{"id": "ecream-dev-632", "spans": []}
+{"id": "ecream-dev-1201", "spans": []}
+{"id": "ecream-dev-1702", "spans": [[1732, 1733, "NAME", 0.9997], [1734, 1741, "NAME", 0.9999]]}
+{"id": "ecream-dev-280", "spans": [[58, 59, "DATE", 0.0059], [60, 62, "DATE", 0.0029], [63, 65, "DATE", 0.0068], [66, 68, "DATE", 0.0043], [69, 71, "DATE", 0.0046], [72, 74, "DATE", 0.0027]]}
+{"id": "ecream-dev-640", "spans": []}
+{"id": "ecream-dev-1649", "spans": [[58, 65, "LOCATION", 0.0092], [66, 68, "LOCATION", 0.0298], [70, 72, "LOCATION", 0.0872]]}
+{"id": "ecream-dev-856", "spans": []}
+{"id": "ecream-dev-1479", "spans": [[31, 35, "NAME", 0.0156], [78, 84, "NAME", 0.0047], [126, 132, "NAME", 0.0012]]}
+{"id": "ecream-dev-1418", "spans": [[945, 950, "NAME", 1.0]]}
+{"id": "ecream-dev-387", "spans": [[85, 97, "NAME", 0.0037]]}
+{"id": "ecream-dev-663", "spans": []}
+{"id": "ecream-dev-1593", "spans": []}
+{"id": "ecream-dev-1794", "spans": [[152, 154, "DATE", 0.0393], [155, 157, "DATE", 0.0146], [158, 162, "DATE", 0.0014]]}
+{"id": "ecream-dev-1892", "spans": []}
+{"id": "ecream-dev-789", "spans": [[8, 11, "NAME", 1.0]]}
+{"id": "ecream-dev-303", "spans": [[0, 7, "NAME", 0.0052]]}
+{"id": "ecream-dev-1172", "spans": [[135, 143, "DATE", 0.0402], [144, 151, "DATE", 0.0151]]}
+{"id": "ecream-dev-1667", "spans": [[1605, 1606, "DATE", 0.0012], [1649, 1652, "LOCATION", 0.769], [1653, 1658, "LOCATION", 0.8843], [1660, 1664, "LOCATION", 0.9184]]}
+{"id": "ecream-dev-1413", "spans": [[43, 50, "DATE", 0.0011]]}
+{"id": "ecream-dev-216", "spans": []}
+{"id": "ecream-dev-1133", "spans": []}
+{"id": "ecream-dev-458", "spans": [[375, 379, "DATE", 0.0064], [380, 387, "DATE", 0.0041], [533, 539, "NAME", 1.0]]}
+{"id": "ecream-dev-33", "spans": []}
+{"id": "ecream-dev-768", "spans": []}
+{"id": "ecream-dev-1000", "spans": [[130, 139, "NAME", 0.0052]]}
+{"id": "ecream-dev-1129", "spans": [[23, 30, "NAME", 0.0062]]}
+{"id": "ecream-dev-1672", "spans": [[317, 321, "DATE", 0.003], [1305, 1308, "ORG", 1.0], [1309, 1312, "ORG", 0.9831], [1313, 1320, "ORG", 1.0], [1321, 1329, "ORG", 1.0]]}
+{"id": "ecream-dev-422", "spans": []}
+{"id": "ecream-dev-1094", "spans": []}
+{"id": "ecream-dev-1084", "spans": []}
+{"id": "ecream-dev-685", "spans": [[86, 93, "NAME", 0.0086], [94, 102, "NAME", 0.01], [103, 104, "NAME", 0.059], [105, 108, "NAME", 0.1523]]}
+{"id": "ecream-dev-1594", "spans": []}
+{"id": "ecream-dev-907", "spans": [[689, 699, "NAME", 0.001]]}
+{"id": "ecream-dev-1332", "spans": [[322, 324, "DATE", 0.9999], [325, 326, "DATE", 1.0], [331, 333, "DATE", 0.9997], [334, 335, "DATE", 1.0], [510, 519, "ORG", 1.0], [520, 528, "ORG", 1.0], [592, 593, "DATE", 0.2478], [594, 596, "DATE", 0.0356], [916, 924, "NAME", 0.0042], [973, 978, "ID", 0.9996], [979, 985, "ID", 0.9997], [1043, 1046, "NAME", 0.009], [1047, 1050, "NAME", 0.9185]]}
+{"id": "ecream-dev-2032", "spans": [[83, 88, "NAME", 0.7872]]}
+{"id": "ecream-dev-1671", "spans": [[348, 352, "NAME", 0.7998]]}
+{"id": "ecream-dev-305", "spans": []}
+{"id": "ecream-dev-2041", "spans": []}
+{"id": "ecream-dev-1556", "spans": []}
+{"id": "ecream-dev-961", "spans": []}
+{"id": "ecream-dev-1707", "spans": [[98, 101, "DATE", 0.9998], [102, 106, "DATE", 0.9998], [107, 109, "DATE", 0.9993], [254, 256, "DATE", 0.8569], [257, 258, "DATE", 0.831], [628, 631, "NAME", 0.0025], [1704, 1710, "CONTACT", 0.9999], [1711, 1716, "CONTACT", 0.9999], [1717, 1733, "CONTACT", 0.9999], [1734, 1736, "CONTACT", 0.9997]]}
+{"id": "ecream-dev-1695", "spans": [[74, 81, "DATE", 1.0], [82, 86, "DATE", 1.0], [504, 513, "ORG", 0.9999], [514, 522, "ORG", 0.9997], [1727, 1732, "NAME", 0.001]]}
+{"id": "ecream-dev-1896", "spans": []}
+{"id": "ecream-dev-45", "spans": []}
+{"id": "ecream-dev-1145", "spans": []}
+{"id": "ecream-dev-1117", "spans": []}
+{"id": "ecream-dev-410", "spans": []}
+{"id": "ecream-dev-1650", "spans": [[410, 415, "NAME", 0.0086]]}
+{"id": "ecream-dev-624", "spans": [[77, 82, "DATE", 0.9999], [83, 87, "DATE", 0.9999], [118, 121, "ORG", 0.9585], [122, 128, "ORG", 0.4108], [129, 135, "ORG", 0.3408], [136, 142, "ORG", 0.1947], [233, 239, "NAME", 1.0], [463, 466, "DATE", 0.1367], [467, 471, "DATE", 0.1467], [472, 473, "DATE", 0.1142], [474, 477, "DATE", 0.0199], [1432, 1434, "DATE", 0.9997], [1435, 1437, "DATE", 0.9995], [1702, 1707, "DATE", 0.0051], [1938, 1943, "NAME", 1.0]]}
+{"id": "ecream-dev-1168", "spans": []}
+{"id": "ecream-dev-167", "spans": []}
