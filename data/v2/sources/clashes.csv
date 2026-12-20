@@ -1,0 +1,407 @@
+surname,kind,split,phrases,census_count,articles,control
+Adam,anatomy,test,Adam's apple,13574,8,Yancey
+Adamkiewicz,anatomy,test,artery of Adamkiewicz,253,93,Aiwohi
+Alcock,anatomy,test,Alcock canal,1366,3,Brafford
+Baker,anatomy,test,Baker area,419586,0,Morales
+Barr,anatomy,test,Barr body,44130,5,Mckee
+Betz,anatomy,test,Betz cells,10120,12,Desantis
+Bowman,anatomy,test,Bowman capsule; Bowman's capsule,105007,76,Davidson
+Broca,anatomy,test,Broca area; Broca's area,103,50,Abayan
+Bruch,anatomy,test,Bruch membrane; Bruch's membrane,1975,154,Caver
+Brunner,anatomy,test,Brunner gland; Brunner's glands,15593,81,Lombardo
+Buck,anatomy,test,Buck fascia; Buck's fascia,42639,50,Gillespie
+Cooper,anatomy,test,Cooper ligament; Cooper's ligament,280791,45,Ramos
+Douglas,anatomy,test,pouch of Douglas,101458,693,Pearson
+Drummond,anatomy,test,marginal artery of Drummond,17922,18,Flaherty
+Galen,anatomy,test,vein of Galen,630,157,Barkdull
+Glisson,anatomy,test,Glisson capsule; Glisson's capsule,4370,61,Encinas
+Guyon,anatomy,test,Guyon canal; Guyon's canal,532,77,Aslan
+Henle,anatomy,test,loop of Henle,512,129,Abascal
+Henry,anatomy,test,knot of Henry,170964,12,Webb
+Hering,anatomy,test,canals of Hering,3344,12,Agrawal
+Hoffa,anatomy,test,Hoffa fat pad; Hoffa's fat pad,807,44,Abdella
+Humphrey,anatomy,test,ligament of Humphrey,49056,3,Cantu
+Hunter,anatomy,test,Hunter canal,162440,3,Mendez
+Kager,anatomy,test,Kager's triangle,213,4,Abuel
+Kent,anatomy,test,bundle of Kent,44325,10,Conway
+Koch,anatomy,test,Koch triangle; triangle of Koch,49395,33,Mcdowell
+Lister,anatomy,test,Lister tubercle; Lister's tubercle,8350,29,Lovejoy
+Little,anatomy,test,Little area; Little's area,105936,8,Padilla
+Marshall,anatomy,test,ligament of Marshall; vein of Marshall,183922,80,Castro
+Monro,anatomy,test,foramen of Monro,358,187,Aaker
+Morison,anatomy,test,Morison pouch; Morison's pouch,1029,46,Altland
+Oddi,anatomy,test,sphincter of Oddi,295,271,Abeja
+Petit,anatomy,test,Petit triangle,6090,14,Barnum
+Peyer,anatomy,test,Peyer patches; Peyer's patches,344,46,Alexiou
+Poirier,anatomy,test,space of Poirier,9453,6,Mcclung
+Scarpa,anatomy,test,Scarpa fascia; Scarpa's fascia,1685,29,Charlesworth
+Skene,anatomy,test,Skene gland; Skene's gland,436,23,Athanas
+Vater,anatomy,test,ampulla of Vater,602,943,Acebo
+Wharton,anatomy,test,Wharton jelly; Wharton's duct,11656,51,Faulk
+Willis,anatomy,test,circle of Willis,130152,531,Contreras
+Babcock,device,test,Babcock forceps,22016,19,Lujan
+Baker,device,test,Baker tube,419586,0,Morales
+Blake,device,train,Blake drain,73797,132,Walton
+Blakemore,device,test,Sengstaken-Blakemore tube,3271,47,Nuttall
+Boston,device,test,Boston brace,15814,7,Goodson
+Carpentier,device,validation,Carpentier-Edwards valve,2345,3,Emond
+Cook,device,test,Cook catheter,302589,14,Peterson
+Deaver,device,train,Deaver retractor,4729,3,Gard
+Fogarty,device,validation,Fogarty catheter,8245,195,Mcculloch
+Foley,device,test,Foley catheter,51865,1635,Dickerson
+Goldman,device,train,Goldman applanation,23940,36,Metcalf
+Greenfield,device,train,Greenfield filter,11922,14,Mize
+Groshong,device,train,Groshong catheter,717,4,Biesecker
+Harrington,device,train,Harrington rod; Harrington rods,66959,26,Patton
+Hickman,device,train,Hickman catheter; Hickman line,41163,60,Quintero
+Hopkins,device,train,Hopkins rod telescope,96810,5,Molina
+Jackson,device,train,Jackson-Pratt drain,708099,203,Robinson
+Jamshidi,device,train,Jamshidi needle,297,35,Addicott
+Jude,device,test,St. Jude Medical valve,2662,8,Brousseau
+Kelly,device,test,Kelly clamp; Kelly forceps,267394,42,Watson
+Kirschner,device,train,Kirschner wire; Kirschner wires,4517,920,Batchelder
+Levin,device,train,Levin tube,19144,13,Landers
+Macintosh,device,train,Macintosh laryngoscope; Macintosh blade,2359,98,Biel
+Magill,device,test,Magill forceps,5692,60,Dilley
+Mayo,device,train,Mayo scissors; Mayo stand,35228,24,Hendrix
+Miller,device,test,Miller blade,1161437,23,Lopez
+Montgomery,device,test,Montgomery T-tube,115953,20,Williamson
+Moore,device,train,Austin Moore prosthesis,724374,5,Ramirez
+Penrose,device,train,Penrose drain,2806,279,Eckard
+Shiley,device,train,Shiley tracheostomy tube,652,14,Azzara
+Starr,device,train,Starr-Edwards valve,30363,3,Saucedo
+Steinmann,device,train,Steinmann pin,1313,57,Defilippis
+Thomas,device,train,Thomas splint,756142,4,Sanchez
+Tuohy,device,validation,Tuohy needle,1755,231,Bebout
+Addison,disease,test,Addison disease,18169,106,Mcrae
+Adie,disease,validation,Adie syndrome,301,12,Aganon
+Asherman,disease,train,Asherman syndrome,115,21,Abbaszadeh
+Baker,disease,test,Baker cyst,419586,18,Morales
+Barrett,disease,test,Barrett esophagus,100104,37,Navarro
+Barth,disease,train,Barth syndrome,14579,38,Kahn
+Bell,disease,train,Bell palsy,220599,33,Coleman
+Bennett,disease,train,Bennett fracture,247599,11,Ruiz
+Berger,disease,train,Berger disease,43851,2,Mcintyre
+Best,disease,train,Best disease,37923,26,Delarosa
+Bowen,disease,train,Bowen disease,78822,28,Robbins
+Brown,disease,train,Brown syndrome,1437026,17,Rodriguez
+Buerger,disease,train,Buerger disease,1310,13,Basa
+Burkitt,disease,train,Burkitt lymphoma,501,492,Abramczyk
+Caplan,disease,train,Caplan syndrome,4011,5,Pellegrini
+Carney,disease,test,Carney complex,32897,239,Barrios
+Castleman,disease,validation,Castleman disease,3025,499,Butters
+Chagas,disease,train,Chagas disease,275,203,Abdeljaber
+Christmas,disease,test,Christmas disease,5599,8,Sikora
+Coats,disease,train,Coats disease,15943,82,Yoon
+Colles,disease,validation,Colles fracture,113,18,Abdurakhmanov
+Conn,disease,train,Conn syndrome,15089,17,Briones
+Cowden,disease,train,Cowden syndrome,4111,204,Chancey
+Crohn,disease,test,Crohn disease,251,347,Abinader
+Cushing,disease,train,Cushing syndrome,6480,674,Rosenfeld
+Down,disease,validation,Down syndrome,1112,868,Barbaro
+Dressler,disease,train,Dressler syndrome,4470,30,Oseguera
+Duane,disease,test,Duane syndrome,1698,37,Applebaum
+Ebstein,disease,validation,Ebstein anomaly,122,149,Aardsma
+Edwards,disease,test,Edwards syndrome,332423,59,Gutierrez
+Eisenmenger,disease,train,Eisenmenger syndrome,627,147,Alexie
+Ewing,disease,test,Ewing sarcoma,33314,827,Mcgowan
+Fabry,disease,test,Fabry disease,1217,285,Boettger
+Felty,disease,train,Felty syndrome,3100,39,Bartee
+Fournier,disease,test,Fournier gangrene,14449,101,Coles
+Freiberg,disease,train,Freiberg disease,1719,6,Arif
+Galeazzi,disease,train,Galeazzi fracture,354,26,Adona
+Gardner,disease,train,Gardner syndrome,142894,219,Payne
+Gaucher,disease,test,Gaucher disease,455,187,Altergott
+Gilbert,disease,train,Gilbert syndrome,114940,73,Sims
+Gitelman,disease,train,Gitelman syndrome,278,155,Abdelhalim
+Goodpasture,disease,train,Goodpasture syndrome,839,85,Annas
+Gorlin,disease,train,Gorlin syndrome,142,123,Abdullayev
+Graves,disease,test,Graves disease,84179,1382,Pham
+Hailey,disease,test,Hailey-Hailey disease,8327,87,Scarbrough
+Hansen,disease,validation,Hansen disease,137977,13,Vazquez
+Hashimoto,disease,validation,Hashimoto disease,2694,173,Bushong
+Hill,disease,test,Hill-Sachs lesion,434827,93,Diaz
+Hodgkin,disease,train,Hodgkin lymphoma,593,3705,Asiedu
+Horner,disease,validation,Horner syndrome,23881,307,Arevalo
+Horton,disease,train,Horton disease,85195,5,Lyons
+Hunter,disease,test,Hunter syndrome,162440,48,Mendez
+Huntington,disease,test,Huntington disease,7306,65,Ogrady
+Jones,disease,train,Jones fracture,1425470,12,Hernandez
+Kawasaki,disease,train,Kawasaki disease,1235,976,Coty
+Kearns,disease,test,Kearns-Sayre syndrome,15136,76,Mohammed
+Kennedy,disease,train,Kennedy disease,176865,12,Woods
+Kikuchi,disease,validation,Kikuchi disease,960,62,Amarillas
+Klinefelter,disease,test,Klinefelter syndrome,1273,312,Arcand
+Kohler,disease,train,Kohler disease,16686,3,Purvis
+Leigh,disease,train,Leigh syndrome,10213,180,Hollins
+Lowe,disease,test,Lowe syndrome,92260,33,Frazier
+Ludwig,disease,test,Ludwig angina,22380,16,Purcell
+Lynch,disease,train,Lynch syndrome,117708,651,Obrien
+Mallory,disease,test,Mallory-Weiss tear,17578,67,Cavanaugh
+Meckel,disease,train,Meckel diverticulum,460,183,Adi
+Merkel,disease,test,Merkel cell carcinoma,6991,391,Delafuente
+Moebius,disease,test,Moebius syndrome,436,56,Achatz
+Morton,disease,train,Morton neuroma,59213,3,Cochran
+Nelson,disease,validation,Nelson syndrome,424958,13,Reyes
+Noonan,disease,train,Noonan syndrome,13286,351,Pressley
+Norrie,disease,train,Norrie disease,412,20,Abdelkader
+Osgood,disease,train,Osgood-Schlatter disease,6186,46,Chairez
+Paget,disease,test,Paget disease,874,215,Badolato
+Parkinson,disease,train,Parkinson disease,9767,294,Albers
+Pendred,disease,train,Pendred syndrome,116,25,Aasand
+Pick,disease,train,Pick disease,3442,134,Matherne
+Pierre,disease,test,Pierre Robin sequence,33913,92,Downs
+Plummer,disease,train,Plummer-Vinson syndrome,25596,27,Paz
+Pompe,disease,train,Pompe disease,148,102,Abbington
+Pott,disease,train,Pott disease,719,21,Achille
+Ramsay,disease,train,Ramsay Hunt syndrome,8120,126,Manriquez
+Raynaud,disease,test,Raynaud disease,132,32,Abramoff
+Reiter,disease,train,Reiter syndrome,10802,10,Haddad
+Rett,disease,train,Rett syndrome,121,123,Aalfs
+Riedel,disease,validation,Riedel thyroiditis,6578,24,Correll
+Rolando,disease,validation,Rolando fracture,913,4,Adragna
+Sever,disease,train,Sever disease,2055,3,Balcazar
+Sheehan,disease,train,Sheehan syndrome,26902,48,Rutledge
+Sjogren,disease,train,Sjogren syndrome,1011,743,Bazzell
+Smith,disease,validation,Smith fracture,2442977,4,Johnson
+Spitz,disease,train,Spitz nevus,3500,60,Halvorsen
+Sprengel,disease,test,Sprengel deformity,194,38,Aarestad
+Stargardt,disease,test,Stargardt disease,169,65,Adediran
+Stevens,disease,train,Stevens-Johnson syndrome,185674,881,Aguilar
+Still,disease,train,Still disease,12354,106,Ferraro
+Sweet,disease,test,Sweet syndrome,30051,231,Ratliff
+Tietze,disease,train,Tietze syndrome,406,13,Abrajan
+Turner,disease,train,Turner syndrome,348627,1069,Rogers
+Uhl,disease,train,Uhl anomaly,5244,3,Hix
+Usher,disease,train,Usher syndrome,7477,73,Palomo
+Weber,disease,train,Weber syndrome,109433,332,Welch
+Wernicke,disease,train,Wernicke encephalopathy,298,228,Aills
+Whipple,disease,train,Whipple disease,13850,68,Thibodeaux
+Williams,disease,train,Williams syndrome,1625252,101,Garcia
+Wilms,disease,train,Wilms tumor,820,853,Arai
+Wilson,disease,validation,Wilson disease,801882,355,Gonzalez
+Wolf,disease,train,Wolf-Hirschhorn syndrome,70031,49,Guerra
+Wolff,disease,test,Wolff-Parkinson-White syndrome,21815,223,Thorpe
+Zenker,disease,test,Zenker diverticulum,682,23,Amigon
+Dakin,drug,train,Dakin's solution,1758,7,Castruita
+Hartmann,drug,test,Hartmann's solution,11000,25,Palumbo
+Janssen,drug,train,Janssen vaccine,11423,20,Lauer
+Ringer,drug,test,Ringer's lactate; lactated Ringer's solution,5283,312,Brehm
+Abbe,procedure,train,Abbe flap,1368,21,Evanson
+Akin,procedure,train,Akin osteotomy,8626,7,Tijerina
+Anderson,procedure,test,Anderson-Hynes pyeloplasty,784404,18,Perez
+Blalock,procedure,train,Blalock-Taussig shunt,11493,113,Steffen
+Cox,procedure,train,Cox maze procedure,261231,19,Brooks
+Denver,procedure,test,Denver shunt,609,14,Alhassan
+Dor,procedure,validation,Dor fundoplication,766,40,Aragona
+Epley,procedure,train,Epley maneuver,3667,24,Broadwater
+Fontan,procedure,validation,Fontan procedure,659,156,Bovell
+Frey,procedure,train,Frey procedure,32904,6,Newell
+Glenn,procedure,test,Glenn shunt; bidirectional Glenn,51043,150,Hensley
+Graham,procedure,train,Graham patch,201159,77,Wallace
+Hartmann,procedure,test,Hartmann procedure; Hartmann's procedure,11000,273,Palumbo
+Heimlich,procedure,test,Heimlich maneuver,772,21,Ballinas
+Heller,procedure,train,Heller myotomy,25373,83,Ziegler
+Kasai,procedure,train,Kasai procedure,349,48,Allio
+Kocher,procedure,train,Kocher maneuver,6308,122,Rohr
+Ladd,procedure,test,Ladd procedure,16112,79,Willoughby
+Lewis,procedure,test,Ivor Lewis esophagectomy,531781,78,Campbell
+Lichtenstein,procedure,train,Lichtenstein repair,2456,47,Calton
+Limberg,procedure,train,Limberg flap,927,12,Bunyard
+McDonald,procedure,train,McDonald cerclage,180497,11,Fernandez
+Mohs,procedure,test,Mohs surgery; Mohs micrographic surgery,1072,775,Burnworth
+Mustard,procedure,train,Mustard procedure,1427,19,Bhuiyan
+Nissen,procedure,train,Nissen fundoplication,4964,256,Steelman
+Norwood,procedure,train,Norwood procedure,22461,38,Tellez
+Nuss,procedure,train,Nuss procedure,3765,56,Kircher
+Pringle,procedure,test,Pringle maneuver,13115,141,Padron
+Ravitch,procedure,validation,Ravitch procedure,141,21,Abbotts
+Ross,procedure,train,Ross procedure,229368,62,Jimenez
+Senning,procedure,validation,Senning procedure,100,17,Aarseth
+Warden,procedure,test,Warden procedure,11135,12,Ayres
+Weil,procedure,train,Weil osteotomy,6455,8,Kissinger
+Whipple,procedure,train,Whipple procedure,13850,363,Thibodeaux
+Battle,sign,train,Battle's sign,26432,3,Gustafson
+Beau,sign,train,Beau lines; Beau's lines,297,20,Abayev
+Bell,sign,train,Bell phenomenon; Bell's phenomenon,220599,44,Coleman
+Blumberg,sign,test,Blumberg sign; Blumberg's sign,3185,60,Carbaugh
+Bouchard,sign,train,Bouchard nodes; Bouchard's nodes,13154,8,Barfield
+Brudzinski,sign,train,Brudzinski sign; Brudzinski's sign,180,97,Abdow
+Carnett,sign,validation,Carnett sign; Carnett's sign,348,27,Ankenbauer
+Cullen,sign,train,Cullen sign; Cullen's sign,20000,26,Melvin
+Dance,sign,train,Dance sign,2869,11,Balzer
+Finkelstein,sign,train,Finkelstein test; Finkelstein's test,4591,9,Futch
+Frank,sign,train,Frank's sign,67304,9,Strickland
+Froment,sign,test,Froment sign; Froment's sign,205,9,Abdulghani
+Giordano,sign,train,Giordano sign; Giordano's sign,16569,19,Balderas
+Gottron,sign,train,Gottron papules; Gottron's papules,186,204,Abady
+Gowers,sign,validation,Gowers sign; Gowers' sign,314,168,Abke
+Hampton,sign,test,Hampton hump; Hampton's hump,69472,9,Townsend
+Hawkins,sign,test,Hawkins test; Hawkins sign,139751,33,Kelley
+Hoffmann,sign,train,Hoffmann sign; Hoffmann's sign,16966,76,Lunsford
+Homans,sign,test,Homans sign,240,31,Abdullatif
+Hoover,sign,test,Hoover sign; Hoover's sign,57497,11,Arias
+Horner,sign,validation,Horner syndrome; Horner's syndrome,23881,553,Arevalo
+Hutchinson,sign,test,Hutchinson sign; Hutchinson's sign,48781,38,Wiley
+Janeway,sign,train,Janeway lesions,822,231,Ashdown
+Jobe,sign,train,Jobe test,8536,18,Fries
+Kayser,sign,train,Kayser-Fleischer rings,3454,133,Meisner
+Kehr,sign,train,Kehr sign; Kehr's sign,1542,34,Cornman
+Kerley,sign,train,Kerley B lines,5342,41,Rego
+Koplik,sign,test,Koplik spots,133,20,Aab
+Kussmaul,sign,train,Kussmaul breathing; Kussmaul sign,241,100,Akmal
+Lachman,sign,train,Lachman test,1535,100,Burtch
+Lisch,sign,test,Lisch nodules,169,297,Adent
+McMurray,sign,test,McMurray test; McMurray's test,9824,71,Zook
+Murphy,sign,train,Murphy sign; Murphy's sign,308417,436,Ortiz
+Neer,sign,train,Neer sign; Neer test,2398,15,Belin
+Ortolani,sign,validation,Ortolani test,349,4,Aliotta
+Osler,sign,train,Osler nodes; Osler's nodes,985,184,Beecroft
+Patrick,sign,validation,Patrick test; Patrick's test,60845,30,Pineda
+Phalen,sign,train,Phalen test; Phalen's test,1724,34,Hazlewood
+Rigler,sign,train,Rigler sign; Rigler's sign,810,13,Agresta
+Romberg,sign,train,Romberg sign; Romberg's sign,833,332,Awwad
+Roth,sign,train,Roth spots,58278,154,Nicholson
+Russell,sign,train,Russell's sign,221558,3,Sullivan
+Speed,sign,test,Speed test,7255,25,Mcdaniels
+Spurling,sign,train,Spurling test; Spurling's test,2792,50,Foerster
+Stemmer,sign,validation,Stemmer sign,515,16,Agron
+Thompson,sign,train,Thompson test; Thompson's test,664644,46,Torres
+Virchow,sign,test,Virchow node; Virchow's node,172,26,Abrom
+Wickham,sign,test,Wickham striae,7335,63,Reiss
+Allen,test,test,Allen test; modified Allen test,482607,60,Phillips
+Alvarado,test,train,Alvarado score,133501,79,Andrews
+Amsler,test,train,Amsler grid,1105,51,Barcena
+Apgar,test,test,Apgar score; Apgar scores,2272,4593,Dimauro
+Ballard,test,train,Ballard score,61625,18,Stokes
+Barthel,test,train,Barthel index,3620,286,Baptista
+Beck,test,test,Beck Depression Inventory,93786,245,Caldwell
+Bishop,test,train,Bishop score,116618,52,Jensen
+Braden,test,train,Braden scale; Braden score,13603,18,Devries
+Breslow,test,test,Breslow thickness; Breslow depth,656,298,Anfinson
+Bruce,test,test,Bruce protocol,53419,109,Atkinson
+Burch,test,train,Burch-Wartofsky score,36269,61,Maddox
+Child,test,test,Child-Pugh score,5237,357,Baier
+Clark,test,train,Clark level,562679,140,Rivera
+Cobb,test,test,Cobb angle,65125,239,Gibbs
+Coombs,test,train,Coombs test; direct Coombs test,9780,1961,Lucio
+Cormack,test,train,Cormack-Lehane grade,1167,102,Angstadt
+Doppler,test,train,Doppler ultrasound; venous Doppler,252,5121,Agbo
+Duke,test,train,Duke criteria; modified Duke criteria,35053,738,Odom
+Dukes,test,train,Dukes stage,22187,14,Sheridan
+Fisher,test,train,Fisher grade; modified Fisher scale,214703,82,Gonzales
+Forrest,test,train,Forrest classification,22954,12,Colbert
+Garden,test,train,Garden classification,1917,7,Blakney
+Gartland,test,test,Gartland classification,1828,3,Hohl
+Glasgow,test,train,Glasgow Coma Scale,9078,5734,Breedlove
+Gleason,test,train,Gleason score,25416,579,Padgett
+Goldmann,test,test,Goldmann tonometry,452,17,Ahad
+Gram,test,validation,Gram stain,1988,3302,Crisler
+Gustilo,test,test,Gustilo classification,246,6,Aebischer
+Hamilton,test,test,Hamilton Depression Rating Scale; Hamilton scale,201746,155,Reynolds
+Holter,test,train,Holter monitor; 24-hour Holter monitoring,2570,560,Harland
+Humphrey,test,test,Humphrey visual field,49056,312,Cantu
+Hunt,test,train,Hunt and Hess grade,158421,41,Munoz
+Ishihara,test,test,Ishihara test,839,50,Badua
+Jones,test,train,Jones criteria,1425470,47,Hernandez
+Katz,test,validation,Katz index,31780,18,Kuhn
+Light,test,train,Light criteria; Light's criteria,16769,115,Nunn
+McDonald,test,train,McDonald criteria,180497,127,Fernandez
+Ranson,test,validation,Ranson criteria; Ranson score,3138,29,Lefkowitz
+Rinne,test,train,Rinne test,583,35,Ahmetovic
+Schilling,test,train,Schilling test,16546,10,Henning
+Schirmer,test,train,Schirmer test,3428,152,Bedoya
+Simpson,test,train,Simpson grade,163181,80,Crawford
+Snellen,test,train,Snellen chart,395,204,Addonizio
+Sokal,test,train,Sokal score,224,37,Abban
+Tanner,test,validation,Tanner stage,48813,563,Kaur
+Wagner,test,test,Wagner grade,155795,22,Holmes
+Weber,test,train,Weber test,109433,40,Welch
+Wells,test,train,Wells score,176230,129,Vargas
+Wood,test,test,Wood lamp; Wood's lamp,250715,84,Mendoza
+Wright,test,train,Wright stain,458980,68,Evans
+Back,word,train,back pain; low back pain,8762,,Arsenault
+Baker,word,test,work as a baker,419586,,Morales
+Ball,word,train,an ulcer under the ball of the foot,66059,,Ibarra
+Banks,word,test,blood banks contacted,105833,,Schultz
+Bean,word,test,a red kidney bean meal,37571,,Dodson
+Berry,word,train,a berry aneurysm,132812,,Delgado
+Best,word,train,best corrected visual acuity,37923,,Delarosa
+Black,word,train,black stools; a black eschar,154738,,Robertson
+Block,word,validation,a nerve block; bundle branch block,21717,,Ohara
+Blood,word,test,blood in the urine,5770,,Schuman
+Bone,word,train,bone pain; bone scan,10692,,Beaulieu
+Brown,word,train,brown sputum; brown discharge,1437026,,Rodriguez
+Burn,word,test,a burn to the forearm,1281,,Dehner
+Burns,word,train,burns to both hands,165925,,Guzman
+Bush,word,train,a bush walk last weekend,84018,,Thornton
+Butcher,word,train,work as a butcher,22978,,Hinkle
+Cane,word,train,a cane for balance,2605,,Bullen
+Carpenter,word,test,work as a carpenter,129898,,Richards
+Case,word,train,the case manager,39319,,Sampson
+Cook,word,test,help to cook meals,302589,,Peterson
+Cramp,word,train,calf cramp at night,370,,Abdala
+Cross,word,test,a cross match sample,77557,,Pacheco
+Cutter,word,train,a box cutter injury,4563,,Casale
+Dancer,word,test,ankle pain as a dancer,2682,,Rorie
+Day,word,test,day 3 after surgery; day case surgery,105091,,Mejia
+Drain,word,validation,a chest drain; a wound drain,3859,,Tunstall
+Driver,word,train,work as a driver,15442,,Tinsley
+Early,word,train,early satiety; early morning stiffness,14014,,Moua
+Farmer,word,test,work as a farmer,69617,,Gallagher
+Fever,word,test,fever overnight,207,,Abergel
+Field,word,train,a visual field defect,24543,,Schafer
+Fish,word,train,a fish bone,24924,,Childress
+Foot,word,test,foot drop; left foot pain,449,,Almestica
+Frost,word,train,frost bite of two toes,42015,,Livingston
+Gardner,word,train,work as a gardner,142894,,Payne
+Gold,word,test,gold standard testing,18698,,Lacey
+Good,word,train,good urine output; good air entry,35446,,Novak
+Gray,word,validation,gray matter changes,246116,,Alvarez
+Green,word,train,green sputum; green discharge,430182,,Cruz
+Hand,word,train,hand weakness; right hand swelling,22006,,Winkler
+Head,word,validation,head injury; head circumference on the 50th centile,27292,,Mckenna
+Heart,word,train,heart block; heart sounds normal,1313,,Gamarra
+Hood,word,train,an oxygen hood,55174,,Jefferson
+Lamb,word,test,lamb for dinner,59913,,Shaffer
+Long,word,train,long QT interval; a long history of falls,229374,,Myers
+Low,word,train,low mood; low sodium,12032,,Stoll
+Major,word,train,major depression,20977,,Zarate
+Mason,word,train,work as a mason,160213,,Snyder
+Miller,word,test,work as a miller,1161437,,Lopez
+Mole,word,test,a changing mole on the back,1393,,Bennette
+Nail,word,train,nail clubbing,7133,,Barros
+Nurse,word,validation,the nurse call bell,2786,,Bussard
+Pace,word,train,a slow pace of walking,39879,,Boyle
+Page,word,test,a page to the surgical team,82992,,Mccarthy
+Pain,word,train,pain on movement,627,,Angelino
+Palm,word,train,a laceration to the palm,7041,,Mckelvey
+Park,word,test,a fall in the park,106696,,Fields
+Pepper,word,train,a salt and pepper appearance,11374,,Tolentino
+Power,word,train,power 5/5 in all limbs,14890,,Farrar
+Price,word,train,the price of inhalers,235251,,Castillo
+Rice,word,train,rice water stools,149500,,Garza
+Rich,word,test,a protein rich diet,49481,,Brennan
+Root,word,test,nerve root compression; a root canal,20284,,Westbrook
+Rose,word,train,rose spots on the trunk,153397,,Salazar
+Savage,word,train,a savage dog bite,49914,,Oneill
+Self,word,train,self care; self harm,23595,,Phipps
+Sharp,word,train,sharp chest pain,78990,,Ochoa
+Shin,word,train,shin pain on running,21735,,Mcdonough
+Short,word,train,short stature; short runs of ectopy,57477,,Flowers
+Singer,word,test,voice strain as a singer,25828,,Aragon
+Small,word,train,a small effusion; small bowel dilatation,40212,,Bentley
+Speed,word,test,gait speed,7255,,Mcdaniels
+Stone,word,train,a kidney stone; a ureteric stone,153329,,Mills
+Strong,word,test,strong peripheral pulses,45432,,Salgado
+Sweet,word,test,sweet smelling breath,30051,,Ratliff
+Swift,word,validation,a swift recovery,24249,,Gamez
+Temple,word,train,tenderness over the left temple,22549,,Connell
+Tongue,word,test,a swollen tongue,567,,Ailes
+Walker,word,validation,a walker for longer distances,523129,,Roberts
+Ward,word,train,the ward pharmacist; a ward transfer,260464,,Chavez
+Waters,word,train,waters broken at home,67929,,Logan
+White,word,train,white cells in the urine; white plaques,660491,,Adams
+Winter,word,train,winter vomiting illness,31310,,Baez
+Wolf,word,train,a wolf spider bite,70031,,Guerra
+Young,word,test,a young child at home,484447,,Gomez

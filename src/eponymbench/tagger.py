@@ -1,4 +1,7 @@
-"""A language model or encoder with a token head that labels each word OTHER, NAME or CLINICAL."""
+"""A language model or encoder with a token head that labels each word.
+
+Version 1 models know OTHER, NAME and CLINICAL. Version 2 specs list their own labels.
+"""
 
 import torch
 from transformers import AutoModelForTokenClassification, AutoTokenizer, BitsAndBytesConfig
@@ -8,6 +11,7 @@ from .systems import Span
 from .systems._token_classifier import best_device, word_spans
 
 LABELS = ["OTHER", "NAME", "CLINICAL"]
+KEEP = {"OTHER", "CLINICAL"}  # every other label means: remove this text
 CHECKPOINTS = ROOT / "checkpoints"
 
 
@@ -30,7 +34,7 @@ def load_base(spec):
     model = AutoModelForTokenClassification.from_pretrained(
         spec["name"],
         revision=spec["revision"],
-        num_labels=len(LABELS),
+        num_labels=len(spec.get("labels", LABELS)),
         ignore_mismatched_sizes=True,  # the encoder ships with a head for its own labels
         device_map={"": device},
         **options,
@@ -50,13 +54,16 @@ def encode(tokenizer, text, repeat_input):
 
 def make_predict(tokenizer, model, spec):
     model.eval()
+    labels = spec.get("labels", LABELS)
+    remove = [i for i, label in enumerate(labels) if label not in KEEP]
+    names = {0: "O"} | {n: labels[i] for n, i in enumerate(remove, 1)}
 
     @torch.inference_mode()
     def predict(text) -> list[Span]:
         ids, start, offsets = encode(tokenizer, text, spec["repeat_input"])
         logits = model(input_ids=torch.tensor([ids], device=model.device)).logits[0, start:]
-        name = logits.float().softmax(-1)[:, LABELS.index("NAME")].tolist()
-        return word_spans(text, offsets, [(1 - p, p) for p in name], {0: "O", 1: "NAME"})
+        found = logits.float().softmax(-1)[:, remove].tolist()
+        return word_spans(text, offsets, [(1 - sum(p), *p) for p in found], names)
 
     return predict
 

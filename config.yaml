@@ -40,4 +40,24 @@ models:
     learning_rate: 5.0e-4
     epochs: 4
 
+  # Version 2: every identifier, six kinds of clash. Trained and judged as data/v2/PROTOCOL.md says.
+  qwen_lora_v2:
+    name: Qwen/Qwen3-4B
+    revision: 1cfa9a7208912126459214e8b04321603b3df60c
+    four_bit: true
+    repeat_input: true
+    lora_targets: [q_proj, k_proj, v_proj, o_proj]
+    learning_rate: 1.0e-4
+    epochs: 1
+    labels: &v2_labels [OTHER, CLINICAL, NAME, DATE, CONTACT, ID, LOCATION, ORG, AGE]
+  encoder_lora_v2:
+    name: StanfordAIMI/stanford-deidentifier-base
+    revision: 661b9c1c717d3165512d440abc3700c386aefab6
+    four_bit: false
+    repeat_input: false
+    lora_targets: [query, key, value, dense]
+    learning_rate: 5.0e-4
+    epochs: 3
+    labels: *v2_labels
+
 training: {lora_rank: 16, lora_alpha: 32, lora_dropout: 0.05, batch_size: 4, checkpoint_every: 50}

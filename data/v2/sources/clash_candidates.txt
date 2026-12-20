@@ -1,0 +1,513 @@
+# Candidate clashes: surname: phrase[; phrase]. scripts/build_v2_sources.py keeps a candidate only if
+# the Census lists the surname and (except for everyday words) open case reports use the phrase.
+# Diseases from version 1 are added by the script, with the split they already had.
+[disease]
+Brugada: Brugada syndrome
+Marfan: Marfan syndrome
+Fabry: Fabry disease
+Gaucher: Gaucher disease
+Pompe: Pompe disease
+Turner: Turner syndrome
+Noonan: Noonan syndrome
+Barrett: Barrett esophagus; Barrett's esophagus
+Behcet: Behcet disease
+Reiter: Reiter syndrome
+Felty: Felty syndrome
+Still: adult-onset Still disease
+Kaposi: Kaposi sarcoma
+Ewing: Ewing sarcoma
+Burkitt: Burkitt lymphoma
+Wilms: Wilms tumor
+Paget: Paget disease
+Perthes: Perthes disease
+Osgood: Osgood-Schlatter disease
+Sever: Sever disease
+Freiberg: Freiberg disease
+Morton: Morton neuroma
+Charcot: Charcot foot; Charcot arthropathy
+Baker: Baker cyst
+Colles: Colles fracture
+Smith: Smith fracture
+Jones: Jones fracture
+Bennett: Bennett fracture
+Rolando: Rolando fracture
+Galeazzi: Galeazzi fracture
+Pott: Pott disease
+Ludwig: Ludwig angina
+Lemierre: Lemierre syndrome
+Vincent: Vincent angina
+Mallory: Mallory-Weiss tear
+Boerhaave: Boerhaave syndrome
+Wolf: Wolf-Hirschhorn syndrome
+Edwards: Edwards syndrome
+Down: Down syndrome
+Angelman: Angelman syndrome
+Rett: Rett syndrome
+Tourette: Tourette syndrome
+Pick: Pick disease
+Bright: Bright disease
+Berger: Berger disease
+Alport: Alport syndrome
+Fournier: Fournier gangrene
+Peyronie: Peyronie disease
+Cowden: Cowden syndrome
+Lynch: Lynch syndrome
+Gardner: Gardner syndrome
+Gorlin: Gorlin syndrome
+Bowen: Bowen disease
+Sweet: Sweet syndrome
+Stevens: Stevens-Johnson syndrome
+Hansen: Hansen disease
+Hailey: Hailey-Hailey disease
+Carney: Carney complex
+Conn: Conn syndrome
+Nelson: Nelson syndrome
+Plummer: Plummer-Vinson syndrome
+Riedel: Riedel thyroiditis
+Pendred: Pendred syndrome
+Ramsay: Ramsay Hunt syndrome
+Weber: Weber syndrome
+Horton: Horton disease
+Buerger: Buerger disease
+Ebstein: Ebstein anomaly
+Uhl: Uhl anomaly
+Ormond: Ormond disease
+Crouzon: Crouzon syndrome
+Pierre: Pierre Robin sequence
+Goldenhar: Goldenhar syndrome
+Sheehan: Sheehan syndrome
+Asherman: Asherman syndrome
+Kallmann: Kallmann syndrome
+Caplan: Caplan syndrome
+Mendelson: Mendelson syndrome
+Dressler: Dressler syndrome
+Kearns: Kearns-Sayre syndrome
+Moebius: Moebius syndrome
+Brown: Brown syndrome
+Duane: Duane syndrome
+Coats: Coats disease
+Best: Best disease
+Norrie: Norrie disease
+Susac: Susac syndrome
+Wolff: Wolff-Parkinson-White syndrome
+Leigh: Leigh syndrome
+Lowe: Lowe syndrome
+Barth: Barth syndrome
+Sanders: Sanders fracture
+Hill: Hill-Sachs lesion
+Bankart: Bankart lesion
+Kohler: Kohler disease
+Sprengel: Sprengel deformity
+Madelung: Madelung deformity
+Warthin: Warthin tumor
+Spitz: Spitz nevus
+Merkel: Merkel cell carcinoma
+[sign]
+Murphy: Murphy sign; Murphy's sign
+Kernig: Kernig sign; Kernig's sign
+Brudzinski: Brudzinski sign; Brudzinski's sign
+Rovsing: Rovsing sign; Rovsing's sign
+Homans: Homans sign; Homan's sign
+Hoffmann: Hoffmann sign; Hoffmann's sign
+Romberg: Romberg sign; Romberg's sign
+Tinel: Tinel sign; Tinel's sign
+Cullen: Cullen sign; Cullen's sign
+Chvostek: Chvostek sign; Chvostek's sign
+Trousseau: Trousseau sign; Trousseau's sign
+Battle: Battle sign; Battle's sign
+Levine: Levine sign; Levine's sign
+Russell: Russell sign; Russell's sign
+Janeway: Janeway lesions
+Osler: Osler nodes; Osler's nodes
+Roth: Roth spots
+Koplik: Koplik spots
+Nikolsky: Nikolsky sign; Nikolsky's sign
+Darier: Darier sign; Darier's sign
+Heberden: Heberden nodes; Heberden's nodes
+Bouchard: Bouchard nodes; Bouchard's nodes
+Beau: Beau lines; Beau's lines
+Terry: Terry nails; Terry's nails
+Kussmaul: Kussmaul breathing; Kussmaul sign
+Corrigan: Corrigan pulse; Corrigan sign
+Virchow: Virchow node; Virchow's node
+Courvoisier: Courvoisier sign; Courvoisier's sign
+Kehr: Kehr sign; Kehr's sign
+Carnett: Carnett sign; Carnett's sign
+Hoover: Hoover sign; Hoover's sign
+Horner: Horner syndrome; Horner's syndrome
+Lhermitte: Lhermitte sign; Lhermitte's sign
+Spurling: Spurling test; Spurling's test
+Hawkins: Hawkins test; Hawkins sign
+Neer: Neer sign; Neer test
+Lachman: Lachman test
+McMurray: McMurray test; McMurray's test
+Thompson: Thompson test; Thompson's test
+Finkelstein: Finkelstein test; Finkelstein's test
+Ortolani: Ortolani sign; Ortolani test
+Barlow: Barlow test; Barlow maneuver
+Trendelenburg: Trendelenburg sign; Trendelenburg gait
+Patrick: Patrick test; Patrick's test
+Froment: Froment sign; Froment's sign
+Gowers: Gowers sign; Gowers' sign
+Hutchinson: Hutchinson sign; Hutchinson's sign
+Lisch: Lisch nodules
+Kayser: Kayser-Fleischer rings
+Chadwick: Chadwick sign
+Stemmer: Stemmer sign; Stemmer's sign
+Frank: Frank sign; Frank's sign
+Griesinger: Griesinger sign
+Hampton: Hampton hump; Hampton's hump
+Westermark: Westermark sign
+Kerley: Kerley B lines
+Codman: Codman triangle
+Bell: Bell phenomenon; Bell's phenomenon
+Blumberg: Blumberg sign; Blumberg's sign
+Giordano: Giordano sign; Giordano's sign
+Mingazzini: Mingazzini test; Mingazzini maneuver
+Dance: Dance sign; Dance's sign
+Wickham: Wickham striae
+Gottron: Gottron papules; Gottron's papules
+Dalrymple: Dalrymple sign
+Wimberger: Wimberger sign
+Rigler: Rigler sign; Rigler's sign
+Phalen: Phalen test; Phalen's test
+Speed: Speed test; Speed's test
+Yergason: Yergason test
+Jobe: Jobe test
+Allis: Allis sign
+Gaenslen: Gaenslen test
+Ober: Ober test
+[test]
+Allen: Allen test; modified Allen test
+Weber: Weber test
+Rinne: Rinne test
+Schirmer: Schirmer test
+Coombs: Coombs test; direct Coombs test
+Mantoux: Mantoux test
+Schilling: Schilling test
+Bruce: Bruce protocol
+Apgar: Apgar score; Apgar scores
+Wells: Wells score
+Glasgow: Glasgow Coma Scale
+Braden: Braden scale; Braden score
+Norton: Norton scale
+Barthel: Barthel index
+Karnofsky: Karnofsky performance status; Karnofsky score
+Katz: Katz index
+Lawton: Lawton scale
+Beck: Beck Depression Inventory
+Hamilton: Hamilton Depression Rating Scale; Hamilton scale
+Child: Child-Pugh score
+Ranson: Ranson criteria; Ranson score
+Duke: Duke criteria; modified Duke criteria
+Jones: Jones criteria
+Light: Light criteria; Light's criteria
+McDonald: McDonald criteria
+Alvarado: Alvarado score
+Centor: Centor score
+Gleason: Gleason score
+Breslow: Breslow thickness; Breslow depth
+Clark: Clark level
+Dukes: Dukes stage
+Garden: Garden classification
+Schatzker: Schatzker classification
+Gartland: Gartland classification
+Gustilo: Gustilo classification
+Forrest: Forrest classification
+Bosniak: Bosniak classification
+Fisher: Fisher grade; modified Fisher scale
+Hunt: Hunt and Hess grade
+Simpson: Simpson grade
+Spetzler: Spetzler-Martin grade
+Sokal: Sokal score
+Gram: Gram stain
+Wright: Wright stain
+Giemsa: Giemsa stain
+Holter: Holter monitor; 24-hour Holter monitoring
+Doppler: Doppler ultrasound; venous Doppler
+Snellen: Snellen chart
+Ishihara: Ishihara test
+Amsler: Amsler grid
+Goldmann: Goldmann tonometry
+Humphrey: Humphrey visual field
+Wood: Wood lamp; Wood's lamp
+Tanner: Tanner stage
+Ballard: Ballard score
+Bishop: Bishop score
+Cobb: Cobb angle
+Mallampati: Mallampati class; Mallampati score
+Cormack: Cormack-Lehane grade
+Wagner: Wagner grade
+Burch: Burch-Wartofsky score
+[procedure]
+Nissen: Nissen fundoplication
+Whipple: Whipple procedure
+Hartmann: Hartmann procedure; Hartmann's procedure
+Bentall: Bentall procedure
+Ross: Ross procedure
+Fontan: Fontan procedure
+Norwood: Norwood procedure
+Glenn: Glenn shunt; bidirectional Glenn
+Mustard: Mustard procedure
+Senning: Senning procedure
+Heller: Heller myotomy
+Lichtenstein: Lichtenstein repair
+Bassini: Bassini repair
+Kasai: Kasai procedure
+Ladd: Ladd procedure
+Frey: Frey procedure
+McDonald: McDonald cerclage
+Epley: Epley maneuver
+Heimlich: Heimlich maneuver
+Keller: Keller arthroplasty
+Akin: Akin osteotomy
+Lapidus: Lapidus procedure
+Latarjet: Latarjet procedure
+Weil: Weil osteotomy
+Mohs: Mohs surgery; Mohs micrographic surgery
+Kocher: Kocher maneuver
+Pringle: Pringle maneuver
+Cox: Cox maze procedure
+Warden: Warden procedure
+Nuss: Nuss procedure
+Ravitch: Ravitch procedure
+Graham: Graham patch
+Denver: Denver shunt
+Blalock: Blalock-Taussig shunt
+Davis: Davis-Boeck ureterotomy
+Boari: Boari flap
+Abbe: Abbe flap
+Limberg: Limberg flap
+Martius: Martius flap
+Masquelet: Masquelet technique
+Seldinger: Seldinger technique
+Hall: Hall technique
+Anderson: Anderson-Hynes pyeloplasty
+Thompson: Thompson hemiarthroplasty
+Krukenberg: Krukenberg procedure
+Scott: Scott wiring
+Dor: Dor fundoplication
+Toupet: Toupet fundoplication
+Lewis: Ivor Lewis esophagectomy
+Yang: Yang-Monti channel
+[device]
+Foley: Foley catheter
+Hickman: Hickman catheter; Hickman line
+Yankauer: Yankauer suction
+Penrose: Penrose drain
+Blake: Blake drain
+Jackson: Jackson-Pratt drain
+Kelly: Kelly clamp; Kelly forceps
+Babcock: Babcock forceps
+Mayo: Mayo scissors; Mayo stand
+Balfour: Balfour retractor
+Deaver: Deaver retractor
+Richardson: Richardson retractor
+Veress: Veress needle
+Tuohy: Tuohy needle
+Jamshidi: Jamshidi needle
+Miller: Miller blade
+Macintosh: Macintosh laryngoscope; Macintosh blade
+Magill: Magill forceps
+Guedel: Guedel airway
+Fogarty: Fogarty catheter
+Tenckhoff: Tenckhoff catheter
+Groshong: Groshong catheter
+Ommaya: Ommaya reservoir
+Kirschner: Kirschner wire; Kirschner wires
+Steinmann: Steinmann pin
+Harrington: Harrington rod; Harrington rods
+Thomas: Thomas splint
+Boston: Boston brace
+Greenfield: Greenfield filter
+Carpentier: Carpentier-Edwards valve
+Starr: Starr-Edwards valve
+Jude: St. Jude Medical valve
+Thompson: Thompson prosthesis
+Moore: Austin Moore prosthesis
+Dobhoff: Dobhoff tube
+Levin: Levin tube
+Blakemore: Sengstaken-Blakemore tube
+Minnesota: Minnesota tube
+Montgomery: Montgomery T-tube
+Shiley: Shiley tracheostomy tube
+Hopkins: Hopkins rod telescope
+Amplatz: Amplatz guidewire; Amplatz sheath
+Bentson: Bentson guidewire
+Palmaz: Palmaz stent
+Kelman: Kelman needle
+Barron: Barron ligator
+Goldman: Goldman applanation
+Cook: Cook catheter
+Malecot: Malecot catheter
+Baker: Baker tube
+Denis: Denis Browne splint
+[drug]
+Ringer: Ringer's lactate; lactated Ringer's solution
+Burow: Burow's solution
+Lugol: Lugol's iodine; Lugol solution
+Dakin: Dakin's solution
+Castellani: Castellani paint
+Unna: Unna boot
+Hartmann: Hartmann's solution
+Jarisch: Jarisch-Herxheimer reaction
+Tyrode: Tyrode's solution
+Carnoy: Carnoy's solution
+Monsel: Monsel's solution
+Pfizer: Pfizer vaccine; Pfizer-BioNTech vaccine
+Janssen: Janssen vaccine
+Moh: Mohs paste
+Bonney: Bonney's blue
+Brompton: Brompton cocktail
+[anatomy]
+Willis: circle of Willis
+Cooper: Cooper ligament; Cooper's ligament
+Hunter: Hunter canal
+Douglas: pouch of Douglas
+Morison: Morison pouch; Morison's pouch
+Wharton: Wharton jelly; Wharton's duct
+Meckel: Meckel cave; Meckel's cave
+Bowman: Bowman capsule; Bowman's capsule
+Barr: Barr body
+Brunner: Brunner gland; Brunner's glands
+Cowper: Cowper gland
+Skene: Skene gland; Skene's gland
+Bartholin: Bartholin gland
+Meyer: Meyer loop; Meyer's loop
+Koch: Koch triangle; triangle of Koch
+Buck: Buck fascia; Buck's fascia
+Camper: Camper fascia; Camper's fascia
+Scarpa: Scarpa fascia; Scarpa's fascia
+Little: Little area; Little's area
+Lister: Lister tubercle; Lister's tubercle
+Houston: valves of Houston
+Monro: foramen of Monro
+Clarke: Clarke column
+Betz: Betz cells
+Schwann: Schwann cells
+Langerhans: islets of Langerhans
+Peyer: Peyer patches; Peyer's patches
+Petit: Petit triangle
+Hering: canals of Hering
+Glisson: Glisson capsule; Glisson's capsule
+Gerota: Gerota fascia; Gerota's fascia
+Oddi: sphincter of Oddi
+Vater: ampulla of Vater
+Calot: Calot triangle; Calot's triangle
+Treitz: ligament of Treitz
+Henle: loop of Henle
+Tenon: Tenon capsule; Tenon's capsule
+Bruch: Bruch membrane; Bruch's membrane
+Descemet: Descemet membrane; Descemet's membrane
+Broca: Broca area; Broca's area
+Wernicke: Wernicke area; Wernicke's area
+Brodmann: Brodmann area
+Adam: Adam's apple
+Hoffa: Hoffa fat pad; Hoffa's fat pad
+Kager: Kager fat pad; Kager's triangle
+Guyon: Guyon canal; Guyon's canal
+Alcock: Alcock canal; Alcock's canal
+Purkinje: Purkinje fibers; Purkinje cells
+Mueller: Mueller muscle
+Jackson: membrane of Jackson
+Hunt: ganglion of Hunt
+Sylvius: aqueduct of Sylvius
+Baker: Baker area
+Marshall: ligament of Marshall; vein of Marshall
+Galen: vein of Galen
+Henry: knot of Henry
+Parsons: Parsons knob
+Duverney: gland of Duverney
+Kent: bundle of Kent
+Adamkiewicz: artery of Adamkiewicz
+Drummond: marginal artery of Drummond
+Humphrey: ligament of Humphrey
+Poirier: space of Poirier
+Frohse: arcade of Frohse
+Osborne: Osborne ligament
+[word]
+Brown: brown sputum; brown discharge
+White: white cells in the urine; white plaques
+Black: black stools; a black eschar
+Green: green sputum; green discharge
+Gray: gray matter changes
+Young: a young child at home
+Long: long QT interval; a long history of falls
+Short: short stature; short runs of ectopy
+Small: a small effusion; small bowel dilatation
+Sharp: sharp chest pain
+Strong: strong peripheral pulses
+Rose: rose spots on the trunk
+Walker: a walker for longer distances
+Cane: a cane for balance
+Hand: hand weakness; right hand swelling
+Foot: foot drop; left foot pain
+Head: head injury; head circumference on the 50th centile
+Back: back pain; low back pain
+Bone: bone pain; bone scan
+Temple: tenderness over the left temple
+Palm: a laceration to the palm
+Heart: heart block; heart sounds normal
+Cross: a cross match sample
+Ball: an ulcer under the ball of the foot
+Block: a nerve block; bundle branch block
+Major: major depression
+Rice: rice water stools
+Pepper: a salt and pepper appearance
+Stone: a kidney stone; a ureteric stone
+Gold: gold standard testing
+Frost: frost bite of two toes
+Winter: winter vomiting illness
+Day: day 3 after surgery; day case surgery
+Best: best corrected visual acuity
+Good: good urine output; good air entry
+Power: power 5/5 in all limbs
+Field: a visual field defect
+Ward: the ward pharmacist; a ward transfer
+Page: a page to the surgical team
+Nurse: the nurse call bell
+Early: early satiety; early morning stiffness
+Low: low mood; low sodium
+Self: self care; self harm
+Case: the case manager
+Mole: a changing mole on the back
+Bush: a bush walk last weekend
+Rich: a protein rich diet
+Cook: help to cook meals
+Fish: a fish bone
+Bean: a red kidney bean meal
+Berry: a berry aneurysm
+Price: the price of inhalers
+Park: a fall in the park
+Drain: a chest drain; a wound drain
+Cutter: a box cutter injury
+Butcher: work as a butcher
+Farmer: work as a farmer
+Carpenter: work as a carpenter
+Driver: work as a driver
+Mason: work as a mason
+Baker: work as a baker
+Miller: work as a miller
+Gardner: work as a gardner
+Singer: voice strain as a singer
+Dancer: ankle pain as a dancer
+Sweet: sweet smelling breath
+Savage: a savage dog bite
+Wolf: a wolf spider bite
+Pain: pain on movement
+Fever: fever overnight
+Swift: a swift recovery
+Root: nerve root compression; a root canal
+Shin: shin pain on running
+Nail: nail clubbing
+Blood: blood in the urine
+Waters: waters broken at home
+Banks: blood banks contacted
+Lamb: lamb for dinner
+Hood: an oxygen hood
+Pace: a slow pace of walking
+Speed: gait speed
+Burn: a burn to the forearm
+Burns: burns to both hands
+Cramp: calf cramp at night
+Tongue: a swollen tongue

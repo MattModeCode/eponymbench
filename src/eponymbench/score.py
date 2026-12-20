@@ -14,12 +14,16 @@ LEAK, OVER = "leak", "over"
 
 
 def redaction_score(mention, spans):
-    """Score at which a gold mention counts as redacted. Each span is (start, end, label, score)."""
+    """Score at which a gold mention counts as redacted. Each span is (start, end, label, score).
+
+    Only letters and digits count: leaving the space inside a removed address reveals nothing.
+    """
     covered = [
         max((s[3] for s in spans if s[0] <= i < s[1]), default=0.0)
-        for i in range(mention["start"], mention["end"])
+        for i, character in enumerate(mention["text"], mention["start"])
+        if character.isalnum()
     ]
-    return min(covered) if mention["label"] == "NAME" else max(covered)
+    return max(covered) if mention["label"] == "CLINICAL" else min(covered)
 
 
 def collect(notes, predictions):

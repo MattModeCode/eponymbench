@@ -2,6 +2,7 @@
 
 python -m eponymbench.train qwen_lora
 python -m eponymbench.train qwen_lora --seed 1    # an extra run, to measure variation
+python -m eponymbench.train qwen_lora_v2 --seed 1
 """
 
 import argparse
@@ -17,17 +18,20 @@ from . import load_config, score
 from .cli import BENCHMARK, REPLICATES, load_notes, predict_note
 from .generate import read_jsonl, write_jsonl
 from .tagger import CHECKPOINTS, LABELS, encode, load_base, make_predict
+from .v2 import data as v2
 
 
-def example(tokenizer, note, repeat_input):
-    ids, start, offsets = encode(tokenizer, note["text"], repeat_input)
+def example(tokenizer, note, spec):
+    known = spec.get("labels", LABELS)
+    ids, start, offsets = encode(tokenizer, note["text"], spec["repeat_input"])
     labels = [-100] * start
     for begin, end in offsets:
         if begin == end:  # special tokens
             labels.append(-100)
             continue
         hit = [s["label"] for s in note["spans"] if s["start"] < end and s["end"] > begin]
-        labels.append(LABELS.index(hit[0] if hit else "OTHER"))
+        label = hit[0] if hit else "OTHER"
+        labels.append(-100 if label == "IGNORE" else known.index(label))
     return ids, labels
 
 
@@ -38,6 +42,21 @@ def collate(batch, pad_id, device):
     lengths = torch.tensor([len(i) for i, _ in batch], device=device)
     mask = (torch.arange(width, device=device)[None] < lengths[:, None]).long()
     return dict(input_ids=ids, attention_mask=mask, labels=labels)
+
+
+def batches(lengths, size, seed, bucket):
+    """One epoch of batches, fixed in advance, so a resumed run sees the same ones."""
+    rng, index = random.Random(seed), list(range(len(lengths)))
+    rng.shuffle(index)
+    count = len(index) // size
+    if bucket:  # group notes of similar length, which wastes far less time on padding
+        step = size * 50
+        for i in range(0, len(index), step):
+            index[i : i + step] = sorted(index[i : i + step], key=lambda j: lengths[j])
+    order = [index[i * size : (i + 1) * size] for i in range(count)]
+    if bucket:
+        rng.shuffle(order)
+    return order
 
 
 def validate(tokenizer, model, spec, notes):
@@ -65,6 +84,7 @@ def main():
     parser.add_argument("key", help="model key in config.yaml")
     parser.add_argument("--max-steps", type=int, help="stop early, for a smoke test")
     parser.add_argument("--seed", type=int, help="extra run: save its held-out predictions too")
+    parser.add_argument("--trial", action="store_true", help="version 2: validation notes only")
     args = parser.parse_args()
     config = load_config()
     spec, settings = config["models"][args.key], config["training"]
@@ -101,17 +121,16 @@ def main():
         step = state["step"]
         print(f"Resuming at step {step}")
 
-    notes = read_jsonl(BENCHMARK / "train.jsonl")
+    second = "labels" in spec  # version 2
+    notes = v2.training_notes() if second else read_jsonl(BENCHMARK / "train.jsonl")
     validation = read_jsonl(BENCHMARK / "validation.jsonl")
-    examples = [example(tokenizer, n, spec["repeat_input"]) for n in notes]
+    examples = [example(tokenizer, n, spec) for n in notes]
     size = settings["batch_size"]
     per_epoch = len(examples) // size
     total = min(per_epoch * spec["epochs"], args.max_steps or 10**9)
     order = []
-    for epoch in range(spec["epochs"]):  # fixed in advance, so a resume sees the same batches
-        index = list(range(len(examples)))
-        random.Random(f"{seed}:{epoch}").shuffle(index)
-        order += [index[i * size : (i + 1) * size] for i in range(per_epoch)]
+    for epoch in range(spec["epochs"]):
+        order += batches([len(ids) for ids, _ in examples], size, f"{seed}:{epoch}", second)
 
     model.train()
     started, log = time.time(), open(CHECKPOINTS / f"{name}.log", "a")
@@ -127,10 +146,10 @@ def main():
         optimizer.zero_grad()
         step += 1
         record = None
-        if step % per_epoch == 0 or step == total:
+        if not second and (step % per_epoch == 0 or step == total):
             record = dict(step=step, loss=loss.item(), validation=validate(
                 tokenizer, model, spec, validation))  # fmt: skip
-        elif step % 10 == 0:
+        elif step % 10 == 0 or step == total:
             record = dict(step=step, loss=loss.item(), minutes=(time.time() - started) / 60)
         if record:
             print(record, flush=True)
@@ -142,7 +161,10 @@ def main():
     shutil.rmtree(folder / "final", ignore_errors=True)
     model.save_pretrained(folder / "final")
     print(f"Saved {folder / 'final'}")
-    if args.seed is not None:
+    if second:
+        sets = ["validation"] if args.trial else v2.SETS
+        v2.save_predictions(name, make_predict(tokenizer, model, spec), sets)
+    elif args.seed is not None:
         predict = make_predict(tokenizer, model, spec)
         held_out = [n for n in load_notes() if n["split"] in ("test", "natural")]
         write_jsonl(REPLICATES / f"{name}.jsonl", [predict_note(n, predict) for n in held_out])

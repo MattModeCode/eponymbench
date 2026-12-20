@@ -76,7 +76,7 @@ def test_ambiguous_twins_differ_only_after_the_shared_lead():
 
 
 def test_partial_overlap_counts_against_the_system_both_ways():
-    mention = dict(start=4, end=10)
+    mention = dict(start=4, end=10, text="Graves")
     half, title_too = [(4, 7, "X", 0.9)], [(0, 10, "X", 0.9)]
     assert score.redaction_score(mention | {"label": "NAME"}, half) == 0  # leaks
     assert score.redaction_score(mention | {"label": "CLINICAL"}, half) == 0.9  # over-scrubbed
