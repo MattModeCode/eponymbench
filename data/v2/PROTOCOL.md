@@ -61,3 +61,11 @@ epochs. Then ten runs of each with seeds 1 to 10. All ten are reported.
   the test is not blind.
 - The generated notes and the test notes have the same author.
 - Everyday test words such as "back" and "long" do occur, unlabelled, in training text.
+
+## Notes
+
+**2026-12-19, after the two trial runs and before the ten.** On validation notes both trials left 0.5%
+of names in and removed no medical term, so the training settings stay as committed: three epochs for
+the small encoder and one for Qwen3-4B. The first small-encoder trial crashed on notes longer than the
+512 tokens it can read. Long notes are now cut at a sentence end, for this model and for the public
+encoders. No test result of a version 2 model had been looked at. The public tools had already been run.
