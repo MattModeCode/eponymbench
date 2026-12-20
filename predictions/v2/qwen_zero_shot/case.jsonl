@@ -1,0 +1,564 @@
+{"id": "case-PMC10024541-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC10140541-0", "spans": [[4, 10, "NAME", 1.0], [11, 16, "NAME", 1.0]]}
+{"id": "case-PMC10149425-0", "spans": [[13, 20, "NAME", 1.0]]}
+{"id": "case-PMC10154735-0", "spans": [[4, 13, "NAME", 1.0], [593, 602, "NAME", 1.0]]}
+{"id": "case-PMC10183249-0", "spans": []}
+{"id": "case-PMC10199422-0", "spans": [[48, 54, "NAME", 1.0]]}
+{"id": "case-PMC10205987-0", "spans": [[4, 11, "NAME", 1.0], [889, 896, "NAME", 1.0]]}
+{"id": "case-PMC10247318-0", "spans": [[11, 16, "NAME", 1.0]]}
+{"id": "case-PMC10258656-0", "spans": [[769, 776, "NAME", 1.0]]}
+{"id": "case-PMC10276951-0", "spans": [[42, 47, "NAME", 1.0]]}
+{"id": "case-PMC10354683-0", "spans": [[11, 17, "NAME", 1.0]]}
+{"id": "case-PMC10361842-0", "spans": []}
+{"id": "case-PMC10405024-0", "spans": []}
+{"id": "case-PMC10469719-0", "spans": []}
+{"id": "case-PMC10500351-0", "spans": []}
+{"id": "case-PMC10517882-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC10540710-0", "spans": [[13, 19, "NAME", 1.0]]}
+{"id": "case-PMC10568303-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC10624456-0", "spans": []}
+{"id": "case-PMC10640781-0", "spans": []}
+{"id": "case-PMC10673517-0", "spans": [[490, 497, "NAME", 1.0]]}
+{"id": "case-PMC10688261-0", "spans": [[3, 10, "NAME", 1.0]]}
+{"id": "case-PMC10784759-0", "spans": [[4, 8, "NAME", 1.0]]}
+{"id": "case-PMC10799339-0", "spans": []}
+{"id": "case-PMC10860332-0", "spans": [[652, 658, "NAME", 1.0]]}
+{"id": "case-PMC10893999-0", "spans": [[21, 29, "NAME", 1.0]]}
+{"id": "case-PMC10934107-0", "spans": []}
+{"id": "case-PMC10960588-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC10989740-0", "spans": [[11, 16, "NAME", 1.0]]}
+{"id": "case-PMC10994209-0", "spans": []}
+{"id": "case-PMC11025203-0", "spans": [[46, 51, "NAME", 1.0], [349, 354, "NAME", 1.0]]}
+{"id": "case-PMC11037443-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC11076001-0", "spans": []}
+{"id": "case-PMC11108794-0", "spans": []}
+{"id": "case-PMC11114089-0", "spans": []}
+{"id": "case-PMC11140778-0", "spans": [[46, 53, "NAME", 1.0], [75, 82, "NAME", 1.0]]}
+{"id": "case-PMC11164613-0", "spans": []}
+{"id": "case-PMC11170036-0", "spans": []}
+{"id": "case-PMC11194021-0", "spans": [[3, 9, "NAME", 1.0]]}
+{"id": "case-PMC11262883-0", "spans": []}
+{"id": "case-PMC11285729-0", "spans": []}
+{"id": "case-PMC11304406-0", "spans": []}
+{"id": "case-PMC11326052-0", "spans": [[4, 11, "NAME", 1.0], [468, 475, "NAME", 1.0], [615, 622, "NAME", 1.0]]}
+{"id": "case-PMC11346505-0", "spans": [[40, 44, "NAME", 1.0], [530, 534, "NAME", 1.0]]}
+{"id": "case-PMC11380564-0", "spans": [[10, 16, "NAME", 1.0], [17, 25, "NAME", 1.0]]}
+{"id": "case-PMC11402135-0", "spans": [[13, 20, "NAME", 1.0]]}
+{"id": "case-PMC11411342-0", "spans": [[4, 10, "NAME", 1.0], [642, 648, "NAME", 1.0], [922, 929, "NAME", 1.0]]}
+{"id": "case-PMC11420005-0", "spans": []}
+{"id": "case-PMC11491143-0", "spans": []}
+{"id": "case-PMC11576081-0", "spans": [[46, 54, "NAME", 1.0]]}
+{"id": "case-PMC11576493-0", "spans": [[20, 27, "NAME", 1.0]]}
+{"id": "case-PMC11582225-0", "spans": []}
+{"id": "case-PMC11588450-0", "spans": [[533, 537, "NAME", 1.0]]}
+{"id": "case-PMC11605484-0", "spans": [[17, 21, "NAME", 1.0]]}
+{"id": "case-PMC11606865-0", "spans": [[34, 42, "NAME", 1.0], [179, 187, "NAME", 1.0], [725, 734, "NAME", 1.0]]}
+{"id": "case-PMC11618026-0", "spans": []}
+{"id": "case-PMC11623997-0", "spans": [[10, 17, "NAME", 1.0], [182, 189, "NAME", 1.0], [288, 295, "NAME", 1.0]]}
+{"id": "case-PMC11625097-0", "spans": [[13, 21, "NAME", 1.0], [22, 27, "NAME", 1.0]]}
+{"id": "case-PMC11631200-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC11650128-0", "spans": [[4, 12, "NAME", 1.0], [825, 833, "NAME", 1.0]]}
+{"id": "case-PMC11680492-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC11685107-0", "spans": [[13, 17, "NAME", 1.0], [252, 256, "NAME", 1.0]]}
+{"id": "case-PMC11708641-0", "spans": []}
+{"id": "case-PMC11726394-0", "spans": [[13, 20, "NAME", 1.0], [44, 51, "NAME", 1.0]]}
+{"id": "case-PMC11727699-0", "spans": []}
+{"id": "case-PMC11750205-0", "spans": [[80, 88, "NAME", 1.0], [661, 669, "NAME", 1.0], [917, 925, "NAME", 1.0]]}
+{"id": "case-PMC11769705-0", "spans": []}
+{"id": "case-PMC11773147-0", "spans": [[3, 11, "NAME", 1.0]]}
+{"id": "case-PMC11785353-0", "spans": [[887, 892, "NAME", 1.0], [893, 899, "NAME", 1.0], [900, 907, "NAME", 1.0], [908, 911, "NAME", 1.0]]}
+{"id": "case-PMC11817950-0", "spans": []}
+{"id": "case-PMC11822554-0", "spans": [[37, 44, "NAME", 1.0]]}
+{"id": "case-PMC11887040-0", "spans": [[37, 47, "NAME", 1.0]]}
+{"id": "case-PMC11893199-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC11900110-0", "spans": []}
+{"id": "case-PMC11906829-0", "spans": []}
+{"id": "case-PMC11912236-0", "spans": []}
+{"id": "case-PMC11924971-0", "spans": [[8, 14, "NAME", 1.0]]}
+{"id": "case-PMC11947501-0", "spans": []}
+{"id": "case-PMC11948998-0", "spans": []}
+{"id": "case-PMC11954682-0", "spans": []}
+{"id": "case-PMC11960553-0", "spans": [[10, 17, "NAME", 1.0], [335, 342, "NAME", 1.0]]}
+{"id": "case-PMC12006045-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC12007485-0", "spans": [[4, 11, "NAME", 1.0], [735, 742, "NAME", 1.0]]}
+{"id": "case-PMC12009167-0", "spans": [[20, 30, "NAME", 1.0]]}
+{"id": "case-PMC12009604-0", "spans": []}
+{"id": "case-PMC12058432-0", "spans": []}
+{"id": "case-PMC12061435-0", "spans": [[27, 34, "NAME", 1.0]]}
+{"id": "case-PMC12071643-0", "spans": []}
+{"id": "case-PMC12077925-0", "spans": [[13, 23, "NAME", 1.0], [24, 28, "NAME", 1.0]]}
+{"id": "case-PMC12089744-0", "spans": []}
+{"id": "case-PMC12109713-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC12116835-0", "spans": []}
+{"id": "case-PMC12146683-0", "spans": [[27, 33, "NAME", 1.0], [34, 39, "NAME", 1.0]]}
+{"id": "case-PMC12156899-0", "spans": [[46, 55, "NAME", 1.0]]}
+{"id": "case-PMC12169696-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC12176315-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC12178758-0", "spans": [[11, 16, "NAME", 1.0]]}
+{"id": "case-PMC12182224-0", "spans": []}
+{"id": "case-PMC12183470-0", "spans": [[3, 10, "NAME", 1.0]]}
+{"id": "case-PMC12196986-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC12246593-0", "spans": [[20, 25, "NAME", 1.0], [42, 47, "NAME", 1.0], [201, 206, "NAME", 1.0]]}
+{"id": "case-PMC12258506-0", "spans": []}
+{"id": "case-PMC12262555-0", "spans": [[16, 22, "NAME", 1.0]]}
+{"id": "case-PMC12280978-0", "spans": [[11, 16, "NAME", 1.0]]}
+{"id": "case-PMC12283090-0", "spans": [[34, 41, "NAME", 1.0]]}
+{"id": "case-PMC12329467-0", "spans": []}
+{"id": "case-PMC12331391-0", "spans": []}
+{"id": "case-PMC12332964-0", "spans": [[137, 143, "NAME", 1.0]]}
+{"id": "case-PMC12353688-0", "spans": [[10, 17, "NAME", 1.0]]}
+{"id": "case-PMC12360918-0", "spans": [[13, 20, "NAME", 1.0], [21, 27, "NAME", 1.0]]}
+{"id": "case-PMC12388853-0", "spans": [[62, 68, "NAME", 1.0], [69, 74, "NAME", 1.0]]}
+{"id": "case-PMC12401512-0", "spans": [[4, 9, "NAME", 1.0], [50, 55, "NAME", 1.0]]}
+{"id": "case-PMC12414440-0", "spans": [[40, 48, "NAME", 1.0]]}
+{"id": "case-PMC12416997-0", "spans": []}
+{"id": "case-PMC12444108-0", "spans": [[46, 53, "NAME", 1.0]]}
+{"id": "case-PMC12447915-0", "spans": [[9, 14, "NAME", 1.0], [46, 54, "NAME", 1.0]]}
+{"id": "case-PMC12463440-0", "spans": []}
+{"id": "case-PMC12479169-0", "spans": [[10, 18, "NAME", 1.0], [19, 23, "NAME", 1.0]]}
+{"id": "case-PMC12495941-0", "spans": [[19, 26, "NAME", 1.0]]}
+{"id": "case-PMC12496505-0", "spans": [[48, 54, "NAME", 1.0], [215, 221, "NAME", 1.0]]}
+{"id": "case-PMC12507021-0", "spans": []}
+{"id": "case-PMC12509424-0", "spans": []}
+{"id": "case-PMC12509931-0", "spans": []}
+{"id": "case-PMC12516098-0", "spans": [[8, 13, "NAME", 1.0]]}
+{"id": "case-PMC12520253-0", "spans": [[508, 512, "NAME", 1.0]]}
+{"id": "case-PMC12524242-0", "spans": [[13, 18, "NAME", 1.0], [197, 202, "NAME", 1.0], [266, 271, "NAME", 1.0]]}
+{"id": "case-PMC12540098-0", "spans": []}
+{"id": "case-PMC12550533-0", "spans": [[11, 17, "NAME", 1.0]]}
+{"id": "case-PMC12574248-0", "spans": [[16, 20, "NAME", 1.0]]}
+{"id": "case-PMC12587093-0", "spans": [[46, 51, "NAME", 1.0]]}
+{"id": "case-PMC12593152-0", "spans": [[3, 9, "NAME", 1.0], [816, 822, "NAME", 1.0]]}
+{"id": "case-PMC12593657-0", "spans": [[16, 24, "NAME", 1.0], [347, 355, "NAME", 1.0]]}
+{"id": "case-PMC12594220-0", "spans": [[11, 17, "NAME", 1.0]]}
+{"id": "case-PMC12595256-0", "spans": [[9, 15, "NAME", 1.0], [190, 196, "NAME", 1.0]]}
+{"id": "case-PMC12606680-0", "spans": [[40, 44, "NAME", 1.0]]}
+{"id": "case-PMC12612961-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC12615141-0", "spans": [[18, 26, "NAME", 1.0]]}
+{"id": "case-PMC12629141-0", "spans": []}
+{"id": "case-PMC12641326-0", "spans": [[46, 50, "NAME", 1.0], [377, 381, "NAME", 1.0]]}
+{"id": "case-PMC12646723-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC12648549-0", "spans": [[10, 17, "NAME", 1.0], [18, 23, "NAME", 1.0]]}
+{"id": "case-PMC12651324-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC12653159-0", "spans": [[11, 19, "NAME", 1.0]]}
+{"id": "case-PMC12660018-0", "spans": []}
+{"id": "case-PMC12661128-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC12666916-0", "spans": []}
+{"id": "case-PMC12674092-0", "spans": []}
+{"id": "case-PMC12674189-0", "spans": [[10, 15, "NAME", 1.0]]}
+{"id": "case-PMC12675964-0", "spans": [[15, 26, "NAME", 1.0], [808, 819, "NAME", 1.0]]}
+{"id": "case-PMC12675992-0", "spans": []}
+{"id": "case-PMC12705384-0", "spans": [[13, 23, "NAME", 1.0], [121, 131, "NAME", 1.0]]}
+{"id": "case-PMC12713633-0", "spans": [[48, 56, "NAME", 1.0]]}
+{"id": "case-PMC12728243-0", "spans": []}
+{"id": "case-PMC12744394-0", "spans": [[78, 83, "NAME", 1.0]]}
+{"id": "case-PMC12745298-0", "spans": []}
+{"id": "case-PMC12749547-0", "spans": []}
+{"id": "case-PMC12786112-0", "spans": [[40, 47, "NAME", 1.0]]}
+{"id": "case-PMC12788695-0", "spans": []}
+{"id": "case-PMC12798717-0", "spans": [[11, 16, "NAME", 1.0]]}
+{"id": "case-PMC12807581-0", "spans": []}
+{"id": "case-PMC12810073-0", "spans": []}
+{"id": "case-PMC12810208-0", "spans": [[48, 56, "NAME", 1.0]]}
+{"id": "case-PMC12811927-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC12817145-0", "spans": []}
+{"id": "case-PMC12821681-0", "spans": [[400, 408, "NAME", 1.0], [765, 772, "NAME", 1.0]]}
+{"id": "case-PMC12825689-0", "spans": [[13, 19, "NAME", 1.0], [446, 455, "NAME", 1.0]]}
+{"id": "case-PMC12831650-0", "spans": [[46, 56, "NAME", 1.0]]}
+{"id": "case-PMC12846850-0", "spans": [[334, 338, "NAME", 1.0]]}
+{"id": "case-PMC12852494-0", "spans": []}
+{"id": "case-PMC12871941-0", "spans": []}
+{"id": "case-PMC12874182-0", "spans": []}
+{"id": "case-PMC12880855-0", "spans": []}
+{"id": "case-PMC12891906-0", "spans": [[46, 52, "NAME", 1.0]]}
+{"id": "case-PMC12916001-0", "spans": []}
+{"id": "case-PMC12920266-0", "spans": [[48, 52, "NAME", 1.0]]}
+{"id": "case-PMC12922459-0", "spans": [[4, 13, "NAME", 1.0]]}
+{"id": "case-PMC12926673-0", "spans": []}
+{"id": "case-PMC12929068-0", "spans": []}
+{"id": "case-PMC12929200-0", "spans": [[10, 14, "NAME", 1.0], [428, 432, "NAME", 1.0]]}
+{"id": "case-PMC12942878-0", "spans": [[8, 14, "NAME", 1.0], [248, 254, "NAME", 1.0]]}
+{"id": "case-PMC12947599-0", "spans": [[42, 46, "NAME", 1.0]]}
+{"id": "case-PMC12950361-0", "spans": []}
+{"id": "case-PMC12950523-0", "spans": []}
+{"id": "case-PMC12958783-0", "spans": [[18, 24, "NAME", 1.0]]}
+{"id": "case-PMC12960532-0", "spans": [[423, 430, "NAME", 1.0], [677, 683, "NAME", 1.0], [684, 691, "NAME", 1.0]]}
+{"id": "case-PMC12964233-0", "spans": [[17, 22, "NAME", 1.0], [27, 32, "NAME", 1.0], [184, 189, "NAME", 1.0], [291, 296, "NAME", 1.0], [386, 391, "NAME", 1.0], [475, 480, "NAME", 1.0], [644, 649, "NAME", 1.0], [742, 747, "NAME", 1.0]]}
+{"id": "case-PMC12966791-0", "spans": []}
+{"id": "case-PMC12973375-0", "spans": []}
+{"id": "case-PMC12983455-0", "spans": [[30, 34, "NAME", 1.0], [35, 42, "NAME", 1.0]]}
+{"id": "case-PMC12984033-0", "spans": []}
+{"id": "case-PMC12986061-0", "spans": [[4, 13, "NAME", 1.0]]}
+{"id": "case-PMC12989157-0", "spans": []}
+{"id": "case-PMC12989330-0", "spans": [[4, 12, "NAME", 1.0], [245, 253, "NAME", 1.0]]}
+{"id": "case-PMC13001125-0", "spans": []}
+{"id": "case-PMC13005282-0", "spans": [[419, 427, "NAME", 1.0]]}
+{"id": "case-PMC13008507-0", "spans": [[9, 17, "NAME", 1.0], [31, 36, "NAME", 1.0]]}
+{"id": "case-PMC13008976-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC13015865-0", "spans": [[8, 15, "NAME", 1.0], [571, 578, "NAME", 1.0]]}
+{"id": "case-PMC13021451-0", "spans": []}
+{"id": "case-PMC13049788-0", "spans": [[4, 9, "NAME", 1.0], [10, 16, "NAME", 1.0]]}
+{"id": "case-PMC13058970-0", "spans": [[18, 26, "NAME", 1.0]]}
+{"id": "case-PMC13067016-0", "spans": [[13, 23, "NAME", 1.0]]}
+{"id": "case-PMC13092300-0", "spans": []}
+{"id": "case-PMC13100452-0", "spans": [[4, 11, "NAME", 1.0], [682, 689, "NAME", 1.0], [700, 706, "NAME", 1.0], [721, 730, "NAME", 1.0]]}
+{"id": "case-PMC13105895-0", "spans": []}
+{"id": "case-PMC13106371-0", "spans": []}
+{"id": "case-PMC13106666-0", "spans": []}
+{"id": "case-PMC13110233-0", "spans": []}
+{"id": "case-PMC13134983-0", "spans": []}
+{"id": "case-PMC13135420-0", "spans": []}
+{"id": "case-PMC13135448-0", "spans": [[4, 13, "NAME", 1.0]]}
+{"id": "case-PMC13135701-0", "spans": [[46, 51, "NAME", 1.0], [233, 238, "NAME", 1.0]]}
+{"id": "case-PMC13137892-0", "spans": []}
+{"id": "case-PMC13142142-0", "spans": [[46, 53, "NAME", 1.0]]}
+{"id": "case-PMC13142144-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13147303-0", "spans": []}
+{"id": "case-PMC13154074-0", "spans": []}
+{"id": "case-PMC13155746-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC13157120-0", "spans": []}
+{"id": "case-PMC13157323-0", "spans": []}
+{"id": "case-PMC13171345-0", "spans": [[302, 310, "NAME", 1.0], [811, 817, "NAME", 1.0]]}
+{"id": "case-PMC13180863-0", "spans": []}
+{"id": "case-PMC13181299-0", "spans": []}
+{"id": "case-PMC13188652-0", "spans": []}
+{"id": "case-PMC13193273-0", "spans": [[9, 14, "NAME", 1.0]]}
+{"id": "case-PMC13193884-0", "spans": [[48, 54, "NAME", 1.0]]}
+{"id": "case-PMC13197015-0", "spans": [[10, 18, "NAME", 1.0]]}
+{"id": "case-PMC13198855-0", "spans": [[1009, 1015, "NAME", 1.0]]}
+{"id": "case-PMC13198910-0", "spans": [[13, 20, "NAME", 1.0], [44, 51, "NAME", 1.0]]}
+{"id": "case-PMC13214823-0", "spans": [[3, 6, "NAME", 1.0]]}
+{"id": "case-PMC13214918-0", "spans": []}
+{"id": "case-PMC13216839-0", "spans": [[10, 18, "NAME", 1.0]]}
+{"id": "case-PMC13220665-0", "spans": [[326, 334, "NAME", 1.0]]}
+{"id": "case-PMC13221964-0", "spans": [[4, 10, "NAME", 1.0], [770, 776, "NAME", 1.0]]}
+{"id": "case-PMC13222096-0", "spans": [[4, 12, "NAME", 1.0], [147, 155, "NAME", 1.0]]}
+{"id": "case-PMC13223346-0", "spans": []}
+{"id": "case-PMC13231480-0", "spans": [[9, 18, "NAME", 1.0]]}
+{"id": "case-PMC13231810-0", "spans": [[3, 15, "NAME", 1.0]]}
+{"id": "case-PMC13237427-0", "spans": []}
+{"id": "case-PMC13241178-0", "spans": []}
+{"id": "case-PMC13242173-0", "spans": [[46, 51, "NAME", 1.0]]}
+{"id": "case-PMC13242652-0", "spans": []}
+{"id": "case-PMC13245298-0", "spans": []}
+{"id": "case-PMC13248710-0", "spans": []}
+{"id": "case-PMC13264217-0", "spans": [[18, 23, "NAME", 1.0]]}
+{"id": "case-PMC13264674-0", "spans": [[11, 17, "NAME", 1.0]]}
+{"id": "case-PMC13274792-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC13278829-0", "spans": [[16, 25, "NAME", 1.0]]}
+{"id": "case-PMC13282885-0", "spans": [[35, 44, "NAME", 1.0], [69, 78, "NAME", 1.0]]}
+{"id": "case-PMC13283045-0", "spans": [[16, 24, "NAME", 1.0]]}
+{"id": "case-PMC13283346-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13283780-0", "spans": []}
+{"id": "case-PMC13293647-0", "spans": []}
+{"id": "case-PMC13293901-0", "spans": [[11, 19, "NAME", 1.0]]}
+{"id": "case-PMC13307920-0", "spans": [[10, 17, "NAME", 1.0], [124, 131, "NAME", 1.0]]}
+{"id": "case-PMC13308578-0", "spans": [[11, 19, "NAME", 1.0]]}
+{"id": "case-PMC13316699-0", "spans": []}
+{"id": "case-PMC13317805-0", "spans": [[7, 12, "NAME", 1.0], [310, 315, "NAME", 1.0]]}
+{"id": "case-PMC13319939-0", "spans": []}
+{"id": "case-PMC13322796-0", "spans": [[48, 57, "NAME", 1.0], [384, 393, "NAME", 1.0]]}
+{"id": "case-PMC13323657-0", "spans": []}
+{"id": "case-PMC13325182-0", "spans": []}
+{"id": "case-PMC13331757-0", "spans": []}
+{"id": "case-PMC13333627-0", "spans": [[13, 19, "NAME", 1.0]]}
+{"id": "case-PMC13333767-0", "spans": []}
+{"id": "case-PMC13340645-0", "spans": []}
+{"id": "case-PMC13346098-0", "spans": []}
+{"id": "case-PMC13355521-0", "spans": []}
+{"id": "case-PMC13356905-0", "spans": [[11, 21, "NAME", 1.0]]}
+{"id": "case-PMC13357135-0", "spans": []}
+{"id": "case-PMC13358743-0", "spans": []}
+{"id": "case-PMC13360052-0", "spans": [[10, 18, "NAME", 1.0], [19, 27, "NAME", 1.0]]}
+{"id": "case-PMC13366264-0", "spans": [[320, 325, "NAME", 1.0]]}
+{"id": "case-PMC13367219-0", "spans": [[4, 13, "NAME", 1.0]]}
+{"id": "case-PMC13372737-0", "spans": []}
+{"id": "case-PMC13373716-0", "spans": [[13, 19, "NAME", 1.0], [20, 28, "NAME", 1.0]]}
+{"id": "case-PMC13374809-0", "spans": []}
+{"id": "case-PMC13378869-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC13379680-0", "spans": [[30, 38, "NAME", 1.0], [39, 46, "NAME", 1.0], [433, 440, "NAME", 1.0]]}
+{"id": "case-PMC13379820-0", "spans": [[17, 28, "NAME", 1.0]]}
+{"id": "case-PMC13379869-0", "spans": [[66, 74, "NAME", 1.0], [547, 555, "NAME", 1.0]]}
+{"id": "case-PMC13379912-0", "spans": [[46, 51, "NAME", 1.0], [86, 91, "NAME", 1.0]]}
+{"id": "case-PMC13382138-0", "spans": []}
+{"id": "case-PMC13382334-0", "spans": [[12, 18, "NAME", 1.0]]}
+{"id": "case-PMC13384874-0", "spans": []}
+{"id": "case-PMC13387961-0", "spans": []}
+{"id": "case-PMC13389259-0", "spans": []}
+{"id": "case-PMC13394684-0", "spans": []}
+{"id": "case-PMC13400233-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13402550-0", "spans": []}
+{"id": "case-PMC13410484-0", "spans": [[3, 11, "NAME", 1.0]]}
+{"id": "case-PMC13411672-0", "spans": []}
+{"id": "case-PMC13412110-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC13412856-0", "spans": [[9, 16, "NAME", 1.0], [30, 36, "NAME", 1.0]]}
+{"id": "case-PMC13414741-0", "spans": [[16, 20, "NAME", 1.0]]}
+{"id": "case-PMC13418522-0", "spans": [[4, 12, "NAME", 1.0], [361, 368, "NAME", 1.0]]}
+{"id": "case-PMC13419862-0", "spans": []}
+{"id": "case-PMC13422397-0", "spans": [[21, 29, "NAME", 1.0]]}
+{"id": "case-PMC13428984-0", "spans": [[9, 16, "NAME", 1.0]]}
+{"id": "case-PMC13429436-0", "spans": [[179, 184, "NAME", 1.0]]}
+{"id": "case-PMC13429480-0", "spans": []}
+{"id": "case-PMC13429746-0", "spans": [[9, 15, "NAME", 1.0], [781, 787, "NAME", 1.0]]}
+{"id": "case-PMC13429997-0", "spans": [[35, 47, "NAME", 1.0]]}
+{"id": "case-PMC13430966-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC13448544-0", "spans": [[454, 462, "NAME", 1.0]]}
+{"id": "case-PMC13451969-0", "spans": [[4, 9, "NAME", 1.0], [208, 213, "NAME", 1.0]]}
+{"id": "case-PMC13456767-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13460341-0", "spans": []}
+{"id": "case-PMC13461095-0", "spans": [[46, 50, "NAME", 1.0]]}
+{"id": "case-PMC13468001-0", "spans": []}
+{"id": "case-PMC13469638-0", "spans": [[8, 13, "NAME", 1.0]]}
+{"id": "case-PMC13472603-0", "spans": [[11, 17, "NAME", 1.0]]}
+{"id": "case-PMC13474190-0", "spans": [[55, 61, "NAME", 1.0]]}
+{"id": "case-PMC13475036-0", "spans": []}
+{"id": "case-PMC13484732-0", "spans": []}
+{"id": "case-PMC13491629-0", "spans": [[13, 20, "NAME", 1.0]]}
+{"id": "case-PMC13492178-0", "spans": [[13, 19, "NAME", 1.0], [20, 24, "NAME", 1.0]]}
+{"id": "case-PMC13492260-0", "spans": []}
+{"id": "case-PMC13495540-0", "spans": [[16, 21, "NAME", 1.0], [266, 271, "NAME", 1.0]]}
+{"id": "case-PMC13498670-0", "spans": [[10, 15, "NAME", 1.0], [16, 24, "NAME", 1.0]]}
+{"id": "case-PMC13499494-0", "spans": []}
+{"id": "case-PMC13499947-0", "spans": []}
+{"id": "case-PMC13503375-0", "spans": []}
+{"id": "case-PMC13506154-0", "spans": [[437, 444, "NAME", 1.0]]}
+{"id": "case-PMC13508884-0", "spans": []}
+{"id": "case-PMC13510472-0", "spans": [[13, 19, "NAME", 1.0]]}
+{"id": "case-PMC13517993-0", "spans": []}
+{"id": "case-PMC13519806-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC13533029-0", "spans": [[703, 710, "NAME", 1.0]]}
+{"id": "case-PMC13541090-0", "spans": []}
+{"id": "case-PMC13543009-0", "spans": [[14, 19, "NAME", 1.0], [569, 574, "NAME", 1.0]]}
+{"id": "case-PMC13544677-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13550960-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC13563460-0", "spans": [[13, 19, "NAME", 1.0], [492, 498, "NAME", 1.0], [499, 505, "NAME", 1.0]]}
+{"id": "case-PMC13568741-0", "spans": [[18, 25, "NAME", 1.0], [280, 286, "NAME", 1.0]]}
+{"id": "case-PMC13571261-0", "spans": []}
+{"id": "case-PMC13573176-0", "spans": []}
+{"id": "case-PMC13576241-0", "spans": [[9, 15, "NAME", 1.0], [16, 22, "NAME", 1.0], [23, 24, "NAME", 1.0]]}
+{"id": "case-PMC13577860-0", "spans": []}
+{"id": "case-PMC13579644-0", "spans": []}
+{"id": "case-PMC13580694-0", "spans": [[9, 16, "NAME", 1.0], [247, 254, "NAME", 1.0]]}
+{"id": "case-PMC13584301-0", "spans": []}
+{"id": "case-PMC13587022-0", "spans": []}
+{"id": "case-PMC13588468-0", "spans": []}
+{"id": "case-PMC13588474-0", "spans": []}
+{"id": "case-PMC13589352-0", "spans": []}
+{"id": "case-PMC13590458-0", "spans": []}
+{"id": "case-PMC13591739-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13598386-0", "spans": []}
+{"id": "case-PMC13600141-0", "spans": [[33, 38, "NAME", 1.0]]}
+{"id": "case-PMC13600327-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13600763-0", "spans": [[40, 46, "NAME", 1.0]]}
+{"id": "case-PMC13604307-0", "spans": [[8, 13, "NAME", 1.0], [345, 350, "NAME", 1.0]]}
+{"id": "case-PMC13605737-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC13612149-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC13615768-0", "spans": []}
+{"id": "case-PMC13616212-0", "spans": []}
+{"id": "case-PMC13616442-0", "spans": []}
+{"id": "case-PMC13619177-0", "spans": []}
+{"id": "case-PMC13623231-0", "spans": [[48, 53, "NAME", 1.0], [627, 632, "NAME", 1.0]]}
+{"id": "case-PMC13623267-0", "spans": [[40, 50, "NAME", 1.0]]}
+{"id": "case-PMC13623569-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13627352-0", "spans": [[9, 16, "NAME", 1.0], [30, 37, "NAME", 1.0]]}
+{"id": "case-PMC13637814-0", "spans": [[42, 47, "NAME", 1.0]]}
+{"id": "case-PMC13643588-0", "spans": [[3, 9, "NAME", 1.0]]}
+{"id": "case-PMC13645890-0", "spans": [[11, 19, "NAME", 1.0]]}
+{"id": "case-PMC13646150-0", "spans": []}
+{"id": "case-PMC13649980-0", "spans": []}
+{"id": "case-PMC13653492-0", "spans": []}
+{"id": "case-PMC13656835-0", "spans": []}
+{"id": "case-PMC13657957-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13661184-0", "spans": []}
+{"id": "case-PMC13668062-0", "spans": []}
+{"id": "case-PMC13668426-0", "spans": [[10, 17, "NAME", 1.0], [18, 22, "NAME", 1.0]]}
+{"id": "case-PMC13669895-0", "spans": []}
+{"id": "case-PMC13670939-0", "spans": [[4, 8, "NAME", 1.0], [555, 559, "NAME", 1.0]]}
+{"id": "case-PMC13671380-0", "spans": [[4, 9, "NAME", 1.0], [63, 68, "NAME", 1.0], [457, 462, "NAME", 1.0]]}
+{"id": "case-PMC13671734-0", "spans": [[40, 45, "NAME", 1.0]]}
+{"id": "case-PMC13672811-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13675108-0", "spans": []}
+{"id": "case-PMC13676353-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC13676776-0", "spans": []}
+{"id": "case-PMC13677117-0", "spans": [[4, 8, "NAME", 1.0], [77, 81, "NAME", 1.0], [265, 269, "NAME", 1.0], [482, 486, "NAME", 1.0]]}
+{"id": "case-PMC13680730-0", "spans": [[46, 56, "NAME", 1.0]]}
+{"id": "case-PMC13682492-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC13682603-0", "spans": [[40, 45, "NAME", 1.0]]}
+{"id": "case-PMC13683597-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC13684896-0", "spans": []}
+{"id": "case-PMC13688289-0", "spans": []}
+{"id": "case-PMC13688329-0", "spans": [[13, 22, "NAME", 1.0], [23, 28, "NAME", 1.0]]}
+{"id": "case-PMC13688684-0", "spans": []}
+{"id": "case-PMC13689294-0", "spans": [[16, 21, "NAME", 1.0]]}
+{"id": "case-PMC13690063-0", "spans": []}
+{"id": "case-PMC13690673-0", "spans": []}
+{"id": "case-PMC13693568-0", "spans": [[13, 18, "NAME", 1.0], [19, 27, "NAME", 1.0]]}
+{"id": "case-PMC13693573-0", "spans": [[10, 14, "NAME", 1.0], [435, 439, "NAME", 1.0]]}
+{"id": "case-PMC13693819-0", "spans": [[13, 19, "NAME", 1.0]]}
+{"id": "case-PMC13695496-0", "spans": [[13, 21, "NAME", 1.0], [22, 30, "NAME", 1.0]]}
+{"id": "case-PMC13695500-0", "spans": [[456, 463, "NAME", 1.0], [1005, 1013, "NAME", 1.0]]}
+{"id": "case-PMC13695978-0", "spans": [[4, 12, "NAME", 1.0]]}
+{"id": "case-PMC13696064-0", "spans": [[40, 45, "NAME", 1.0]]}
+{"id": "case-PMC13703123-0", "spans": [[29, 33, "NAME", 1.0], [294, 302, "NAME", 1.0]]}
+{"id": "case-PMC13703165-0", "spans": []}
+{"id": "case-PMC13705135-0", "spans": []}
+{"id": "case-PMC13713667-0", "spans": [[13, 24, "NAME", 1.0], [861, 872, "NAME", 1.0]]}
+{"id": "case-PMC13716984-0", "spans": []}
+{"id": "case-PMC13718258-0", "spans": []}
+{"id": "case-PMC13720681-0", "spans": [[10, 17, "NAME", 1.0], [301, 308, "NAME", 1.0], [534, 541, "NAME", 1.0]]}
+{"id": "case-PMC13722500-0", "spans": []}
+{"id": "case-PMC13723258-0", "spans": []}
+{"id": "case-PMC13723287-0", "spans": []}
+{"id": "case-PMC13726744-0", "spans": [[15, 19, "NAME", 1.0]]}
+{"id": "case-PMC13730793-0", "spans": []}
+{"id": "case-PMC13730796-0", "spans": [[13, 18, "NAME", 1.0], [23, 28, "NAME", 1.0], [29, 36, "NAME", 1.0]]}
+{"id": "case-PMC13730924-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC13736085-0", "spans": [[13, 21, "NAME", 1.0]]}
+{"id": "case-PMC13738059-0", "spans": [[9, 17, "NAME", 1.0], [31, 36, "NAME", 1.0]]}
+{"id": "case-PMC13740697-0", "spans": [[38, 46, "NAME", 1.0]]}
+{"id": "case-PMC13744408-0", "spans": []}
+{"id": "case-PMC13746961-0", "spans": [[40, 47, "NAME", 1.0], [49, 56, "NAME", 1.0]]}
+{"id": "case-PMC13747378-0", "spans": []}
+{"id": "case-PMC13747863-0", "spans": [[42, 47, "NAME", 1.0]]}
+{"id": "case-PMC13750364-0", "spans": [[3, 11, "NAME", 1.0], [557, 565, "NAME", 1.0]]}
+{"id": "case-PMC13750469-0", "spans": []}
+{"id": "case-PMC13750831-0", "spans": [[9, 16, "NAME", 1.0]]}
+{"id": "case-PMC13751396-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC13751594-0", "spans": []}
+{"id": "case-PMC13752678-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC13752997-0", "spans": [[4, 10, "NAME", 1.0], [53, 59, "NAME", 1.0]]}
+{"id": "case-PMC13754513-0", "spans": [[242, 247, "NAME", 1.0], [375, 380, "NAME", 1.0], [580, 583, "NAME", 1.0]]}
+{"id": "case-PMC13755461-0", "spans": [[655, 662, "NAME", 1.0]]}
+{"id": "case-PMC13755702-0", "spans": [[4, 14, "NAME", 1.0], [485, 495, "NAME", 1.0]]}
+{"id": "case-PMC13764520-0", "spans": []}
+{"id": "case-PMC13764600-0", "spans": [[10, 16, "NAME", 1.0], [17, 25, "NAME", 1.0]]}
+{"id": "case-PMC13770202-0", "spans": [[21, 30, "NAME", 1.0]]}
+{"id": "case-PMC13771073-0", "spans": [[16, 23, "NAME", 1.0], [563, 570, "NAME", 1.0]]}
+{"id": "case-PMC13773630-0", "spans": []}
+{"id": "case-PMC13777655-0", "spans": [[40, 50, "NAME", 1.0]]}
+{"id": "case-PMC13778485-0", "spans": [[20, 25, "NAME", 1.0]]}
+{"id": "case-PMC13780987-0", "spans": [[560, 566, "NAME", 1.0]]}
+{"id": "case-PMC13781718-0", "spans": []}
+{"id": "case-PMC13783524-0", "spans": [[48, 53, "NAME", 1.0]]}
+{"id": "case-PMC13784514-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC13784994-0", "spans": []}
+{"id": "case-PMC13785422-0", "spans": [[40, 46, "NAME", 1.0]]}
+{"id": "case-PMC13788761-0", "spans": [[13, 18, "NAME", 1.0], [19, 24, "NAME", 1.0]]}
+{"id": "case-PMC13788943-0", "spans": [[13, 20, "NAME", 1.0]]}
+{"id": "case-PMC13788972-0", "spans": []}
+{"id": "case-PMC13793071-0", "spans": []}
+{"id": "case-PMC13794067-0", "spans": [[13, 19, "NAME", 1.0]]}
+{"id": "case-PMC13797052-0", "spans": []}
+{"id": "case-PMC13797508-0", "spans": []}
+{"id": "case-PMC13797644-0", "spans": [[13, 17, "NAME", 1.0]]}
+{"id": "case-PMC13801812-0", "spans": []}
+{"id": "case-PMC13802079-0", "spans": [[4, 9, "NAME", 1.0]]}
+{"id": "case-PMC13803288-0", "spans": []}
+{"id": "case-PMC13811322-0", "spans": [[15, 19, "NAME", 1.0]]}
+{"id": "case-PMC13811532-0", "spans": []}
+{"id": "case-PMC13811701-0", "spans": []}
+{"id": "case-PMC13812681-0", "spans": []}
+{"id": "case-PMC13812696-0", "spans": [[13, 23, "NAME", 1.0]]}
+{"id": "case-PMC13815762-0", "spans": [[48, 56, "NAME", 1.0]]}
+{"id": "case-PMC13816027-0", "spans": [[10, 15, "NAME", 1.0], [16, 21, "NAME", 1.0], [674, 682, "NAME", 1.0]]}
+{"id": "case-PMC13816164-0", "spans": [[14, 19, "NAME", 1.0]]}
+{"id": "case-PMC13816389-0", "spans": [[4, 10, "NAME", 1.0], [11, 19, "NAME", 1.0]]}
+{"id": "case-PMC13816538-0", "spans": []}
+{"id": "case-PMC13817867-0", "spans": [[16, 26, "NAME", 1.0]]}
+{"id": "case-PMC13817896-0", "spans": [[11, 20, "NAME", 1.0]]}
+{"id": "case-PMC13821578-0", "spans": [[4, 10, "NAME", 1.0], [179, 185, "NAME", 1.0], [369, 375, "NAME", 1.0]]}
+{"id": "case-PMC13821755-0", "spans": []}
+{"id": "case-PMC13830035-0", "spans": []}
+{"id": "case-PMC13831213-0", "spans": [[822, 829, "NAME", 1.0], [830, 842, "NAME", 1.0]]}
+{"id": "case-PMC13835398-0", "spans": []}
+{"id": "case-PMC13840335-0", "spans": [[95, 100, "NAME", 1.0]]}
+{"id": "case-PMC13840718-0", "spans": [[9, 15, "NAME", 1.0], [214, 220, "NAME", 1.0]]}
+{"id": "case-PMC13842642-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC13844634-0", "spans": []}
+{"id": "case-PMC13847139-0", "spans": [[46, 55, "NAME", 1.0]]}
+{"id": "case-PMC13847234-0", "spans": [[35, 41, "NAME", 1.0], [375, 382, "NAME", 1.0]]}
+{"id": "case-PMC13847253-0", "spans": [[10, 16, "NAME", 1.0]]}
+{"id": "case-PMC13847776-0", "spans": [[13, 18, "NAME", 1.0], [42, 47, "NAME", 1.0]]}
+{"id": "case-PMC13847861-0", "spans": []}
+{"id": "case-PMC13848103-0", "spans": [[28, 33, "NAME", 1.0], [764, 769, "NAME", 1.0]]}
+{"id": "case-PMC13849032-0", "spans": []}
+{"id": "case-PMC13849885-0", "spans": []}
+{"id": "case-PMC13850042-0", "spans": [[13, 18, "NAME", 1.0], [19, 23, "NAME", 1.0], [238, 247, "NAME", 1.0]]}
+{"id": "case-PMC13850730-0", "spans": []}
+{"id": "case-PMC13851202-0", "spans": [[3, 10, "NAME", 1.0]]}
+{"id": "case-PMC13854062-0", "spans": []}
+{"id": "case-PMC13856032-0", "spans": []}
+{"id": "case-PMC13856380-0", "spans": [[126, 135, "NAME", 1.0], [655, 664, "NAME", 1.0], [869, 875, "NAME", 1.0]]}
+{"id": "case-PMC13858971-0", "spans": [[4, 10, "NAME", 1.0], [731, 737, "NAME", 1.0]]}
+{"id": "case-PMC13859940-0", "spans": [[15, 21, "NAME", 1.0]]}
+{"id": "case-PMC13860213-0", "spans": []}
+{"id": "case-PMC13861018-0", "spans": [[120, 129, "NAME", 1.0]]}
+{"id": "case-PMC13862720-0", "spans": []}
+{"id": "case-PMC13864148-0", "spans": [[30, 35, "NAME", 1.0], [36, 42, "NAME", 1.0], [214, 220, "NAME", 1.0]]}
+{"id": "case-PMC13866207-0", "spans": []}
+{"id": "case-PMC13871290-0", "spans": [[10, 19, "NAME", 1.0], [28, 39, "NAME", 1.0]]}
+{"id": "case-PMC13873242-0", "spans": [[42, 50, "NAME", 1.0]]}
+{"id": "case-PMC13873590-0", "spans": [[51, 58, "NAME", 1.0]]}
+{"id": "case-PMC13875723-0", "spans": []}
+{"id": "case-PMC13875951-0", "spans": [[16, 24, "NAME", 1.0]]}
+{"id": "case-PMC13877130-0", "spans": []}
+{"id": "case-PMC13877420-0", "spans": [[4, 15, "NAME", 1.0]]}
+{"id": "case-PMC3163770-0", "spans": [[13, 20, "NAME", 1.0]]}
+{"id": "case-PMC3418019-0", "spans": []}
+{"id": "case-PMC4391887-0", "spans": [[808, 818, "NAME", 1.0]]}
+{"id": "case-PMC4461945-0", "spans": [[30, 34, "NAME", 1.0]]}
+{"id": "case-PMC4855352-0", "spans": []}
+{"id": "case-PMC4997775-0", "spans": [[11, 18, "NAME", 1.0]]}
+{"id": "case-PMC5704831-0", "spans": [[42, 50, "NAME", 1.0], [375, 383, "NAME", 1.0]]}
+{"id": "case-PMC6015693-0", "spans": []}
+{"id": "case-PMC6159111-0", "spans": [[690, 697, "NAME", 1.0]]}
+{"id": "case-PMC6216074-0", "spans": []}
+{"id": "case-PMC6310935-0", "spans": [[13, 18, "NAME", 1.0]]}
+{"id": "case-PMC6510939-0", "spans": []}
+{"id": "case-PMC6830004-0", "spans": [[9, 14, "NAME", 1.0]]}
+{"id": "case-PMC6867760-0", "spans": []}
+{"id": "case-PMC6889750-0", "spans": []}
+{"id": "case-PMC6890271-0", "spans": [[13, 19, "NAME", 1.0], [228, 234, "NAME", 1.0]]}
+{"id": "case-PMC7012542-0", "spans": []}
+{"id": "case-PMC7035533-0", "spans": []}
+{"id": "case-PMC7036116-0", "spans": [[651, 656, "NAME", 1.0], [816, 822, "NAME", 1.0]]}
+{"id": "case-PMC7104118-0", "spans": []}
+{"id": "case-PMC7201821-0", "spans": [[154, 161, "NAME", 1.0], [408, 415, "NAME", 1.0], [417, 420, "NAME", 1.0], [421, 425, "NAME", 1.0], [426, 429, "NAME", 1.0], [430, 436, "NAME", 1.0], [438, 445, "NAME", 1.0], [446, 452, "NAME", 1.0], [453, 456, "NAME", 1.0], [457, 461, "NAME", 1.0], [463, 467, "NAME", 1.0]]}
+{"id": "case-PMC7201851-0", "spans": [[15, 20, "NAME", 1.0]]}
+{"id": "case-PMC7417093-0", "spans": [[46, 53, "NAME", 1.0]]}
+{"id": "case-PMC7418900-0", "spans": [[35, 40, "NAME", 1.0]]}
+{"id": "case-PMC7535877-0", "spans": []}
+{"id": "case-PMC7760855-0", "spans": [[11, 15, "NAME", 1.0]]}
+{"id": "case-PMC7864280-0", "spans": []}
+{"id": "case-PMC7899883-0", "spans": [[4, 11, "NAME", 1.0]]}
+{"id": "case-PMC8021331-0", "spans": [[9, 15, "NAME", 1.0], [29, 35, "NAME", 1.0]]}
+{"id": "case-PMC8213290-0", "spans": []}
+{"id": "case-PMC8216845-0", "spans": []}
+{"id": "case-PMC8459803-0", "spans": [[46, 52, "NAME", 1.0]]}
+{"id": "case-PMC8558856-0", "spans": [[152, 159, "NAME", 1.0], [496, 503, "NAME", 1.0]]}
+{"id": "case-PMC8572625-0", "spans": [[375, 379, "NAME", 1.0]]}
+{"id": "case-PMC8683236-0", "spans": [[11, 19, "NAME", 1.0]]}
+{"id": "case-PMC8688610-0", "spans": []}
+{"id": "case-PMC8688966-0", "spans": [[778, 785, "NAME", 1.0]]}
+{"id": "case-PMC8752414-0", "spans": [[40, 49, "NAME", 1.0]]}
+{"id": "case-PMC8842887-0", "spans": [[4, 10, "NAME", 1.0], [663, 669, "NAME", 1.0]]}
+{"id": "case-PMC8955572-0", "spans": [[4, 12, "NAME", 1.0], [844, 850, "NAME", 1.0]]}
+{"id": "case-PMC9109350-0", "spans": []}
+{"id": "case-PMC9283680-0", "spans": []}
+{"id": "case-PMC9294320-0", "spans": []}
+{"id": "case-PMC9329888-0", "spans": [[9, 17, "NAME", 1.0]]}
+{"id": "case-PMC9336865-0", "spans": [[16, 22, "NAME", 1.0]]}
+{"id": "case-PMC9343207-0", "spans": []}
+{"id": "case-PMC9441780-0", "spans": [[11, 15, "NAME", 1.0]]}
+{"id": "case-PMC9444287-0", "spans": [[4, 10, "NAME", 1.0]]}
+{"id": "case-PMC9522389-0", "spans": [[10, 16, "NAME", 1.0]]}
+{"id": "case-PMC9600881-0", "spans": [[16, 22, "NAME", 1.0], [316, 322, "NAME", 1.0]]}
+{"id": "case-PMC9637209-0", "spans": []}
+{"id": "case-PMC9682117-0", "spans": [[40, 46, "NAME", 1.0]]}
+{"id": "case-PMC9693119-0", "spans": [[3, 9, "NAME", 1.0]]}
+{"id": "case-PMC9697739-0", "spans": [[38, 42, "NAME", 1.0]]}
+{"id": "case-PMC9745756-0", "spans": [[16, 22, "NAME", 1.0]]}
+{"id": "case-PMC9794560-0", "spans": [[506, 513, "NAME", 1.0]]}
+{"id": "case-PMC9908034-0", "spans": []}
+{"id": "case-PMC9949277-0", "spans": [[103, 110, "NAME", 1.0]]}
+{"id": "case-PMC9993576-0", "spans": []}

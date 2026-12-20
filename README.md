@@ -14,23 +14,36 @@ Version 2 covers 406 clashes of six kinds, from Graves disease and the Foley cat
 scores every other identifier, and it tests on published case reports and 712 real emergency notes. Each
 version 2 model was trained ten times, and its row is the mean.
 
-<!-- table -->
+| System | Names left, generated | Terms removed, generated | Names left, real | Terms removed, real | Pairs solved |
+|---|---:|---:|---:|---:|---:|
+| Qwen3-4B, version 2 | 0.9% | 0.7% | 1.6% | 0.5% | 97.8% |
+| Small encoder, version 2 | 9.7% | 2.0% | 0.1% | 0.4% | 97.5% |
+| Qwen3-4B, version 1 | 1.9% | 45.5% | 4.1% | 52.5% | 19.2% |
+| Small encoder, version 1 | 3.8% | 22.1% | 2.7% | 2.0% | 77.5% |
+| Qwen3-4B, prompted | 53.3% | 16.6% | 48.6% | 0.0% | 3.8% |
+| Presidio | 24.1% | 55.9% | 20.3% | 57.6% | 1.6% |
+| Stanford de-identifier | 13.0% | 29.6% | 2.7% | 0.0% | 26.3% |
+| RoBERTa i2b2 | 5.6% | 34.2% | 4.1% | 0.0% | 13.6% |
+| OpenAI Privacy Filter | 23.8% | 21.4% | 21.6% | 1.0% | 14.4% |
 
-Lower is better. The real notes are [eCREAM](https://huggingface.co/datasets/CLEF-eHealth/eCREAM-de_identification-EN)
+Lower is better, except for pairs solved: the share of matched sentences where the person goes and the term
+stays. The real notes are [eCREAM](https://huggingface.co/datasets/CLEF-eHealth/eCREAM-de_identification-EN)
 records, translated from Italian, with names already replaced by their authors. They hold only 74 names, so one
 missed name is worth more than a point. They were never trained on.
 
 ![Names left in and medical terms removed, per system](reports/v2/rates.png)
 
 **What works.** Qwen3-4B leaves 0.9% of names in the generated notes and 1.6% in the real ones. It removes at most
-1.1% of any kind of medical term, including anatomy, which it never trained on.
+1.1% of any kind of medical term, including anatomy, which it never trained on. Version 1's Qwen3-4B removes
+45.5% of the terms in the same notes.
 
 **What does not.** The [pass marks](data/v2/PROTOCOL.md) were fixed before training. Qwen3-4B meets 15 of 21 and
 the small encoder 12. Qwen3-4B misses these:
 
 - **Hospital names:** 18.6% stay in the generated notes and 34.2% in the real ones.
 - **Ages of 90 and over:** 70.2% stay. All of those are in one sentence it never trained on, "His mother died at 94."
-- **Version 1's test:** it leaves 2.4% of the names there, and version 1's model left 0.0%.
+- **Version 1's notes:** it leaves 2.4% of the names in that test and 7.6% in the free-form notes, where version 1's
+  model left 0.0% and 4.0%. It also removes 6.3% of the free-form terms, up from 3.3%.
 
 So this is not a general de-identifier. It handles names and medical terms well, and new wordings still catch it
 out. The [version 2 write-up](docs/writeup_v2.md) explains why, and the [report](reports/v2/results.md) has every run.
@@ -48,7 +61,7 @@ from eponymbench.tagger import load_tuned
 note = "Mr. Graves has Graves disease. Seen by Dr. Foley, who placed a Foley catheter."
 for span in reversed(load_tuned("qwen_lora_v2")(note)):
     if span.score >= 0.5:
-        note = f"{note[:span.start]}[{span.label}]{note[span.end:]}"
+        note = f"{note[: span.start]}[{span.label}]{note[span.end :]}"
 print(note)
 ```
 

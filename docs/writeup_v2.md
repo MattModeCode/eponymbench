@@ -27,13 +27,30 @@ when the model gives it at least a 50% chance of being an identifier. That cut-o
 
 ## Results
 
-<!-- table -->
+| System | Names left, generated | Terms removed, generated | Names left, real | Terms removed, real | Pairs solved |
+|---|---:|---:|---:|---:|---:|
+| Qwen3-4B, version 2 | 0.9% | 0.7% | 1.6% | 0.5% | 97.8% |
+| Small encoder, version 2 | 9.7% | 2.0% | 0.1% | 0.4% | 97.5% |
+| Qwen3-4B, version 1 | 1.9% | 45.5% | 4.1% | 52.5% | 19.2% |
+| Small encoder, version 1 | 3.8% | 22.1% | 2.7% | 2.0% | 77.5% |
+| Qwen3-4B, prompted | 53.3% | 16.6% | 48.6% | 0.0% | 3.8% |
+| Presidio | 24.1% | 55.9% | 20.3% | 57.6% | 1.6% |
+| Stanford de-identifier | 13.0% | 29.6% | 2.7% | 0.0% | 26.3% |
+| RoBERTa i2b2 | 5.6% | 34.2% | 4.1% | 0.0% | 13.6% |
+| OpenAI Privacy Filter | 23.8% | 21.4% | 21.6% | 1.0% | 14.4% |
+
+Lower is better, except for pairs solved. The full report adds the case reports, the two word-list filters and
+the spread over the ten runs.
 
 ![Names left in and medical terms removed, per system](../reports/v2/rates.png)
 
 **Qwen3-4B meets every name and medical-term mark.** It leaves 0.9% of names in the generated notes and 1.6%
 in the real ones. It removes between 0.3% and 1.1% of medical terms, depending on the kind. Anatomy, which it
 never trained on, is the 1.1%.
+
+**Version 1 did not carry over.** On these notes its Qwen3-4B removes 45.5% of the medical terms and solves
+19.2% of the matched pairs, after solving nearly all of them on its own test. With wider training, version 2
+removes 0.7% and solves 97.8%.
 
 **Public tools still cannot do both.** RoBERTa i2b2 leaves the fewest names in the generated notes among them,
 5.6%, and deletes 34.2% of the medical terms. Presidio deletes 55.9%.
@@ -42,7 +59,7 @@ never trained on, is the 1.1%.
 deletes no medical term. With 74 names, the gap to Qwen3-4B is about one name.
 
 **The small encoder is uneven.** It leaves almost no names in the real notes, 0.1%, but 9.7% in the generated
-ones.
+ones. That is worse than version 1's 3.8%, although it now removes 2.0% of the medical terms and not 22.1%.
 
 ## What failed
 

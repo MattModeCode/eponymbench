@@ -73,7 +73,9 @@ Medical terms: 1,269, 648 and 99.
 | Stanford + lexicon filter | 13.0% | 7.3% | 2.7% | 28.8% | 2.2% | 0.0% |
 | RoBERTa i2b2 | 5.6% | 10.6% | 4.1% | 34.2% | 4.9% | 0.0% |
 | OpenAI Privacy Filter | 23.8% | 56.1% | 21.6% | 21.4% | 2.2% | 1.0% |
+| Qwen3-4B, prompted | 53.3% | 52.4% | 48.6% | 16.6% | 9.0% | 0.0% |
 | Small encoder, version 1 | 3.8% | 5.9% | 2.7% | 22.1% | 5.9% | 2.0% |
+| Qwen3-4B, version 1 | 1.9% | 1.8% | 4.1% | 45.5% | 26.9% | 52.5% |
 
 ![Rates per system](rates.png)
 
@@ -91,7 +93,9 @@ Anatomy was never trained on.
 | Stanford + lexicon filter | 19.4% | 41.0% | 38.9% | 6.2% | 28.9% | 40.2% |
 | RoBERTa i2b2 | 28.1% | 39.3% | 41.9% | 1.9% | 44.9% | 44.4% |
 | OpenAI Privacy Filter | 21.5% | 24.8% | 25.3% | 2.5% | 21.8% | 31.6% |
+| Qwen3-4B, prompted | 15.6% | 23.1% | 19.2% | 2.5% | 19.6% | 18.8% |
 | Small encoder, version 1 | 11.1% | 33.3% | 25.8% | 9.9% | 23.6% | 40.2% |
+| Qwen3-4B, version 1 | 34.4% | 52.1% | 53.9% | 10.5% | 57.8% | 65.0% |
 
 ## Identifiers left in, generated notes
 
@@ -139,7 +143,9 @@ removed is the share of ordinary words lost.
 | Stanford + lexicon filter | 15.4% | 16.2% | 27.8% | 21.3% | 26.3% | 0.3% |
 | RoBERTa i2b2 | 12.3% | 8.7% | 36.3% | 24.9% | 13.6% | 0.2% |
 | OpenAI Privacy Filter | 34.4% | 30.7% | 22.0% | 17.4% | 14.4% | 0.4% |
+| Qwen3-4B, prompted | 48.5% | 42.0% | 17.5% | 13.3% | 3.8% | 0.2% |
 | Small encoder, version 1 | 4.3% | 0.8% | 22.0% | 18.9% | 77.5% | 0.4% |
+| Qwen3-4B, version 1 | 2.1% | 0.4% | 44.8% | 39.0% | 19.2% | 1.3% |
 
 ## Wordings missing from training
 
