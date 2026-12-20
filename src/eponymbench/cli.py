@@ -7,6 +7,7 @@ from .generate import build_notes, read_jsonl, write_jsonl
 
 BENCHMARK = ROOT / "data" / "benchmark"
 PREDICTIONS = ROOT / "predictions"
+REPLICATES = PREDICTIONS / "replicates"  # extra training runs, test and free-form notes only
 SPLITS = ("train", "validation", "test", "natural")
 
 
@@ -25,6 +26,11 @@ def load_notes():
     return [note for split in SPLITS for note in read_jsonl(BENCHMARK / f"{split}.jsonl")]
 
 
+def predict_note(note, predict):
+    spans = [[int(s.start), int(s.end), s.label, s.score] for s in predict(note["text"])]
+    return dict(id=note["id"], spans=spans)
+
+
 def run(args):
     from .systems import load
 
@@ -35,8 +41,7 @@ def run(args):
     todo = [n for n in notes if n["id"] not in finished]
     predict = load(args.system) if todo else None
     for i, note in enumerate(todo, 1):
-        spans = [[int(s.start), int(s.end), s.label, s.score] for s in predict(note["text"])]
-        done.append(dict(id=note["id"], spans=spans))
+        done.append(predict_note(note, predict))
         if i % 200 == 0 or i == len(todo):  # a reclaimed session resumes from here
             write_jsonl(path, done)
             print(f"{args.system}: {i}/{len(todo)}", flush=True)

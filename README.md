@@ -17,15 +17,17 @@ EponymBench measures both mistakes on the same words:
 | RoBERTa i2b2 | 8.3% | 28.2% | 8.0% | 20.0% | 24.4% |
 | OpenAI Privacy Filter | 16.7% | 38.9% | 52.0% | 20.0% | 8.9% |
 | Qwen3-4B, prompted | 44.4% | 13.5% | 52.0% | 3.3% | 4.4% |
-| Small encoder, fine-tuned | 0.4% | 2.4% | 8.0% | 30.0% | 100.0% |
-| Qwen3-4B, QLoRA | 0.0% | 14.3% | 0.0% | 6.7% | 98.9% |
+| Small encoder, fine-tuned (mean of 5 runs) | 0.1% | 4.4% | 4.8% | 28.0% | 100.0% |
+| Qwen3-4B, QLoRA (mean of 5 runs) | 0.0% | 5.6% | 4.0% | 3.3% | 98.2% |
 
 Lower is better, except in the last column. The generated notes use 18 eponyms that no fine-tuned system saw
 in training. An ambiguous pair is solved when the person is hidden and the condition kept, although the two
-notes differ only in the next sentence. [reports/results.md](reports/results.md) has the 95% intervals and
-the full tables.
+notes differ only in the next sentence. [reports/results.md](reports/results.md) has the 95% intervals, every
+training run and the full tables.
 
 ![Leak and over-scrub by system](reports/rates.png)
+
+Solid markers for the fine-tuned models are the run whose weights are published.
 
 ## What it shows
 
@@ -33,11 +35,12 @@ the full tables.
   leaks 25.8% of the names.
 - A word list from MeSH cuts Presidio's over-scrubbing to 49.6% without new leaks. It does nothing when the
   clue is in the next sentence.
-- Fine-tuning helps a lot. Qwen3-4B leaks 44.4% of names with only a prompt and 0.0% after training.
-- The generated notes flatter fine-tuned models. The small encoder over-scrubs 2.4% there and 30.0% on
-  free-form notes.
-- For Qwen3-4B, new sentences were harder than new eponyms: 0.0% over-scrub on familiar sentence frames
-  and 25.0% on unseen ones.
+- Fine-tuning helps a lot. Qwen3-4B leaks 44.4% of names in generated notes with only a prompt and 0.0%
+  after training.
+- Generated notes cannot separate the two fine-tuned models. Free-form notes can: the small encoder deletes
+  28.0% of the diagnoses there and Qwen3-4B 3.3%.
+- New sentences were harder than new eponyms. On familiar sentence frames no training run over-scrubs more
+  than 0.9%. On unseen frames, runs range from 0.0% to 25.0%.
 
 The two-page [write-up](docs/writeup.md) ([PDF](docs/writeup.pdf)) has the method, limits and a recommended threshold policy.
 [reports/failures.md](reports/failures.md) has ten failures per system, grouped by cause.
@@ -62,6 +65,7 @@ uv run eponymbench run --system stanford --limit 50    # smoke run
 uv run eponymbench run --system stanford --fresh       # every note, ignoring saved predictions
 uv run eponymbench score                               # write reports/
 uv run python -m eponymbench.train qwen_lora           # fine-tune; resumes from its last checkpoint
+uv run python -m eponymbench.train qwen_lora --seed 1  # an extra run, to measure variation
 uv run pytest
 ```
 
