@@ -1,9 +1,9 @@
 ---
-license: mit
+license: [mit, cc-by-4.0]
 language: [en]
 task_categories: [token-classification]
 tags: [medical, clinical, de-identification, privacy, synthetic]
-size_categories: [1K<n<10K]
+size_categories: [10K<n<100K]
 pretty_name: EponymBench
 configs:
   - config_name: generated
@@ -27,7 +27,8 @@ configs:
 Graves is a disease and a surname. A de-identification tool has to delete Mr. Graves and keep Graves
 disease. This dataset tests both halves of that job on the same 60 words.
 
-Every note is invented. No patient data was used at any point.
+Every version 1 note is invented, and so is every note you can load from this page. Version 2 was also tested on 712
+real emergency notes. Only a masked answer key for those is here, with every letter and digit replaced by `x`.
 
 Code, scorer and results: https://github.com/MattModeCode/eponymbench
 
@@ -40,7 +41,8 @@ version_2 = load_dataset("MattModeCode/eponymbench", "v2", split="test")
 ```
 
 The `v2` configuration is a separate, larger set: 406 clashes of six kinds, with every identifier labelled. It has
-its own [datasheet](https://github.com/MattModeCode/eponymbench/blob/main/data/v2/README.md). The rest of this page
+its own [datasheet](https://github.com/MattModeCode/eponymbench/blob/main/data/v2/README.md), which lists its outside
+sources and their CC BY licences. The rest of this page
 is about version 1.
 
 ## Purpose
