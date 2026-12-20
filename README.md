@@ -1,1 +1,120 @@
 # EponymBench
+
+Graves is a disease. Mr. Graves is a patient. A clinical de-identification tool has to delete one and
+keep the other, and most tools get this wrong.
+
+EponymBench measures both mistakes on the same words:
+
+- **Leak:** the patient's surname stays in the note.
+- **Over-scrub:** the diagnosis is deleted as if it were a name.
+
+| System | Leak, generated | Over-scrub, generated | Leak, free-form | Over-scrub, free-form | Ambiguous pairs solved |
+|---|---:|---:|---:|---:|---:|
+| Presidio | 7.1% | 80.2% | 24.0% | 66.7% | 2.2% |
+| Presidio + lexicon filter | 7.1% | 49.6% | 24.0% | 66.7% | 2.2% |
+| Stanford de-identifier | 25.8% | 13.1% | 28.0% | 13.3% | 11.1% |
+| Stanford + lexicon filter | 25.8% | 10.7% | 28.0% | 13.3% | 11.1% |
+| RoBERTa i2b2 | 8.3% | 28.2% | 8.0% | 20.0% | 24.4% |
+| OpenAI Privacy Filter | 16.7% | 38.9% | 52.0% | 20.0% | 8.9% |
+| Qwen3-4B, prompted | 44.4% | 13.5% | 52.0% | 3.3% | 4.4% |
+| Small encoder, fine-tuned | 0.4% | 2.4% | 8.0% | 30.0% | 100.0% |
+| Qwen3-4B, QLoRA | 0.0% | 14.3% | 0.0% | 6.7% | 98.9% |
+
+Lower is better, except in the last column. The generated notes use 18 eponyms that no fine-tuned system saw
+in training. An ambiguous pair is solved when the person is hidden and the condition kept, although the two
+notes differ only in the next sentence. [reports/results.md](reports/results.md) has the 95% intervals and
+the full tables.
+
+![Leak and over-scrub by system](reports/rates.png)
+
+## What it shows
+
+- No public tool is safe on this problem. Presidio erases 80.2% of the diagnoses, and the Stanford model
+  leaks 25.8% of the names.
+- A word list from MeSH cuts Presidio's over-scrubbing to 49.6% without new leaks. It does nothing when the
+  clue is in the next sentence.
+- Fine-tuning helps a lot. Qwen3-4B leaks 44.4% of names with only a prompt and 0.0% after training.
+- The generated notes flatter fine-tuned models. The small encoder over-scrubs 2.4% there and 30.0% on
+  free-form notes.
+- For Qwen3-4B, new sentences were harder than new eponyms: 0.0% over-scrub on familiar sentence frames
+  and 25.0% on unseen ones.
+
+The two-page [write-up](docs/writeup.md) ([PDF](docs/writeup.pdf)) has the method, limits and a recommended threshold policy.
+[reports/failures.md](reports/failures.md) has ten failures per system, grouped by cause.
+
+## Get the table
+
+You need [uv](https://docs.astral.sh/uv/). This scores the published predictions, with no GPU:
+
+```bash
+git clone https://github.com/MattModeCode/eponymbench && cd eponymbench && uv run eponymbench score
+```
+
+To rebuild the dataset and every prediction, run `./reproduce.sh`. It downloads the models, and a GPU or an
+Apple silicon Mac is strongly advised. To do it on a free Colab T4, open
+[the notebook](https://colab.research.google.com/github/MattModeCode/eponymbench/blob/main/notebooks/eponymbench_colab.ipynb).
+
+## Commands
+
+```bash
+uv run eponymbench generate                            # write data/benchmark; same seed, same bytes
+uv run eponymbench run --system stanford --limit 50    # smoke run
+uv run eponymbench run --system stanford --fresh       # every note, ignoring saved predictions
+uv run eponymbench score                               # write reports/
+uv run python -m eponymbench.train qwen_lora           # fine-tune; resumes from its last checkpoint
+uv run pytest
+```
+
+`run` saves as it goes and resumes where it stopped. `score` leaves out any system that has not covered
+every note. Settings are in [config.yaml](config.yaml).
+
+## Add a system
+
+Add one file, `src/eponymbench/systems/my_tool.py`:
+
+```python
+from . import Span
+
+
+def load():
+    def predict(text):
+        return [Span(start=4, end=10, label="NAME", score=0.98)]
+
+    return predict
+```
+
+Then run `uv run eponymbench run --system my_tool` and `uv run eponymbench score`. Return every span your
+tool would remove, whatever it calls it. `score` is its confidence, or 1.0 if it has none.
+
+## Data and weights
+
+- Dataset and datasheet: [MattModeCode/eponymbench](https://huggingface.co/datasets/MattModeCode/eponymbench),
+  the same files as [data/benchmark](data/benchmark).
+- LoRA adapters: [MattModeCode/eponymbench-adapters](https://huggingface.co/MattModeCode/eponymbench-adapters).
+
+```bash
+uv run hf download MattModeCode/eponymbench-adapters --include '*/final/*' --local-dir checkpoints
+```
+
+## How it is built
+
+| Path | What it does |
+|---|---|
+| `data/sources/` | eponyms checked against MeSH and the US Census, matched control surnames, free-form notes |
+| `src/eponymbench/templates.py`, `generate.py` | sentence frames and the seeded generator |
+| `src/eponymbench/systems/` | one adapter per system |
+| `src/eponymbench/lexicon.py` | the filter that hands back eponyms that read as conditions |
+| `src/eponymbench/score.py`, `report.py` | matching, intervals, tables, charts, failure examples |
+| `src/eponymbench/train.py`, `tagger.py` | LoRA fine-tuning and inference |
+| `docs/label_audit.md` | the 100-note label check |
+
+## Limits
+
+All notes are invented, short and in English. No clinician reviewed them, and the free-form notes were
+written by a language model. A good score here does not make a tool safe for real records. The
+[write-up](docs/writeup.md#limits) and the [datasheet](data/benchmark/README.md) say more.
+
+## Licence
+
+MIT for the code and data. Condition names were checked against MeSH, courtesy of the US National Library
+of Medicine, which does not endorse this project. Each model keeps its own licence.

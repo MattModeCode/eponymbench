@@ -104,7 +104,7 @@ def main():
     per_epoch = len(examples) // size
     total = min(per_epoch * spec["epochs"], args.max_steps or 10**9)
     order = []
-    for epoch in range(spec["epochs"]):  # the whole schedule is fixed, so a resume is exact
+    for epoch in range(spec["epochs"]):  # fixed in advance, so a resume sees the same batches
         index = list(range(len(examples)))
         random.Random(f"{config['seed']}:{epoch}").shuffle(index)
         order += [index[i * size : (i + 1) * size] for i in range(per_epoch)]

@@ -88,10 +88,10 @@ def test_threshold_choice_respects_the_leak_limit():
         return dict(kind=kind, score=value)
 
     rows = [row("leak", 0.9), row("leak", 0.6), row("over", 0.7), row("over", 0.2)]
-    assert score.choose_threshold(rows, max_leak=0.0) == 0.6
-    assert score.choose_threshold(rows, max_leak=0.5) == 0.9
-    tied = [row("leak", 0.9), row("leak", 0.6), row("over", 0.0)]
-    assert score.choose_threshold(tied, max_leak=0.5) == 0.6
+    assert score.choose_threshold(rows, max_leak=0.0) == pytest.approx(0.2)  # just above 0.2
+    assert score.rate(rows[2:], score.choose_threshold(rows, max_leak=0.0)) == 0.5
+    assert score.choose_threshold(rows, max_leak=0.5) == pytest.approx(0.7)
+    assert score.rate(rows[2:], score.choose_threshold(rows, max_leak=0.5)) == 0.0
     assert score.choose_threshold([row("leak", 0.0), row("over", 0.2)], max_leak=0.0) is None
 
 
@@ -136,7 +136,7 @@ def test_a_new_system_is_one_file(tmp_path, monkeypatch):
 def test_every_result_quoted_in_prose_is_in_the_report():
     report = (ROOT / "reports" / "results.md").read_text()
     for name in ("README.md", "docs/writeup.md"):
-        for number in re.findall(r"\d+\.\d%", (ROOT / name).read_text()):
+        for number in re.findall(r"\d+\.\d(?=%| points)", (ROOT / name).read_text()):
             assert number in report, f"{name} quotes {number}, which the report does not contain"
 
 

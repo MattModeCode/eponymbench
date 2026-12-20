@@ -70,8 +70,9 @@ def load_tuned(key):
     adapter = CHECKPOINTS / key / "final"
     if not adapter.exists():
         raise SystemExit(
-            f"No weights in {adapter}. Run `python -m eponymbench.train {key}`, or download them "
-            "from the project's release page."
+            f"No weights in {adapter}. Train them:\nuv run python -m eponymbench.train {key}\n"
+            "or download them:\nuv run hf download MattModeCode/eponymbench-adapters "
+            f"--include '{key}/final/*' --local-dir checkpoints"
         )
     tokenizer, model = load_base(spec)
     return make_predict(tokenizer, PeftModel.from_pretrained(model, adapter), spec)

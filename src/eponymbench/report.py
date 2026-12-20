@@ -143,6 +143,20 @@ class Report:
         ]
         return self.per_system(header, cells)
 
+    def by_held_out_frame(self):
+        def cell(s, frame):
+            rows = [r for r in self.rows[s] if r["frame"] == frame and r["split"] == "test"]
+            return " / ".join(
+                pct(score.rate(pick(rows), self.at)) if pick(rows) else "-"
+                for pick in (leaks, overs)
+            )
+
+        frames = sorted(
+            {r["frame"] for r in self.rows[self.systems[0]] if r["held_out_frame"]} - {None}
+        )
+        header = ["Frame", *map(self.name, self.systems)]
+        return table(header, [[f, *(cell(s, f) for s in self.systems)] for f in frames])
+
     def by_surname(self, field, values, pick):
         def cells(s):
             rows = [r for r in self.rows[s] if r["split"] != "natural"]
@@ -366,6 +380,10 @@ is hidden **and** the condition is kept.
 ({mentions["natural"][0]} name mentions, {mentions["natural"][1]} condition mentions).
 
 {report.natural()}
+The set is small. Zero failures in {mentions["natural"][0]} name mentions still allows a true rate
+of up to {pct(1 - 0.025 ** (1 / mentions["natural"][0]))} (exact 95% bound, if mentions were
+independent).
+
 ## Moving the threshold
 
 ![Leak against over-scrub](curves.png)
@@ -376,8 +394,8 @@ it has one operating point and no real curve.
 ### Threshold policy
 
 Pick the threshold on validation notes: the least over-scrubbing with a leak rate of at most
-{pct(report.max_leak)}. Then apply it unchanged. "None" means no threshold down to 0.001 met the
-limit.
+{pct(report.max_leak)}, and the lowest such threshold when several tie. Then apply it unchanged.
+"None" means no threshold down to 0.001 met the limit.
 
 {report.policy()}
 ## By context (held-out eponyms)
@@ -386,6 +404,11 @@ limit.
 ## Familiar and held-out sentence frames (held-out eponyms)
 
 {report.by_frame()}
+### Each held-out frame
+
+Leak / over-scrub. The text of each frame is in `src/eponymbench/templates.py`.
+
+{report.by_held_out_frame()}
 ## By kind of surname
 
 Fine-tuned systems are scored on held-out eponyms only, the others on all 60.

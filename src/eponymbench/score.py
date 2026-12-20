@@ -6,6 +6,8 @@ One matching rule, and it counts partial overlaps against the system both ways:
 So each mention reduces to one number, the highest threshold at which it is still redacted.
 """
 
+import math
+
 import numpy as np
 
 LEAK, OVER = "leak", "over"
@@ -34,6 +36,7 @@ def collect(notes, predictions):
                     note=note["id"],
                     split=note["split"],
                     context=note["context"],
+                    frame=note["template"],
                     held_out_frame=note["template_held_out"],
                     pair=note["pair"],
                     eponym=note["eponym"],
@@ -102,7 +105,9 @@ def choose_threshold(rows, max_leak):
     """
     names = [r for r in rows if r["kind"] == LEAK]
     conditions = [r for r in rows if r["kind"] == OVER]
-    candidates = sorted({r["score"] for r in rows if r["score"] > 0})
+    # between two scores nothing changes, so the lowest useful threshold sits just above a score
+    candidates = {r["score"] for r in rows if r["score"] > 0}
+    candidates |= {math.nextafter(r["score"], 2) for r in conditions}
     within = [t for t in candidates if rate(names, t) <= max_leak]
     if not within:
         return None
