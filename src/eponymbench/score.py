@@ -96,14 +96,17 @@ def pairs_solved(rows, threshold):
 
 
 def choose_threshold(rows, max_leak):
-    """Least over-scrubbing among thresholds whose leak rate is within the limit."""
+    """Least over-scrubbing among thresholds whose leak rate is within the limit.
+
+    Ties go to the lowest threshold, which redacts more: a leak is the worse mistake.
+    """
     names = [r for r in rows if r["kind"] == LEAK]
     conditions = [r for r in rows if r["kind"] == OVER]
     candidates = sorted({r["score"] for r in rows if r["score"] > 0})
     within = [t for t in candidates if rate(names, t) <= max_leak]
     if not within:
         return None
-    return max(within, key=lambda t: (-rate(conditions, t), t))
+    return min(within, key=lambda t: (rate(conditions, t), t))
 
 
 def curve(rows):

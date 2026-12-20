@@ -196,7 +196,7 @@ class Report:
             for r in self.rows[s]:
                 if r["split"] in ("test", "natural") and not r["control"]:
                     if score.failed(r, self.at):
-                        groups[cause(r, self.at)].append(r)
+                        groups[cause(r)].append(r)
             total = sum(map(len, groups.values()))
             chosen = defaultdict(list)
             queues = {c: spread(rows) for c, rows in sorted(groups.items())}
@@ -209,7 +209,8 @@ class Report:
                 out.append(f"\n**{c}** ({len(groups[c])} in all)\n")
                 for r in rows:
                     text = notes[r["note"]]["text"]
-                    out.append(f"- `{r['note']}` {snippet(text, r['start'], r['end'])}")
+                    label = f" (removed as {r['tag']})" if r["kind"] == score.OVER else ""
+                    out.append(f"- `{r['note']}` {snippet(text, r['start'], r['end'])}{label}")
         return "\n".join(out) + "\n"
 
     def pooled(self):
@@ -220,17 +221,21 @@ class Report:
         return self.per_system(["Leak", "Over-scrub"], cells)
 
 
-def cause(row, at):
-    where = {
-        "name": "with a clear name cue",
-        "disease": "with a clear disease cue",
-        "ambiguous": "where only the next sentence decides",
-        "collision": "where one note holds both roles",
-        "natural": "in a free-form note",
-    }[row["context"]]
+def cause(row):
+    """Group by what the system had to work with, since that is what it got wrong."""
     if row["kind"] == score.OVER:
-        return f"Condition removed as {row['tag'].split('-')[-1].upper()}, {where}"
-    return f"Name left visible, {where}"
+        return {
+            "disease": "Condition removed although the sentence says it is a disease",
+            "ambiguous": "Condition removed where only the next sentence decides",
+            "collision": "Condition removed in a note that also names the patient",
+            "natural": "Condition removed in a free-form note",
+        }[row["context"]]
+    return {
+        "name": "Name left visible despite a clear name cue",
+        "ambiguous": "Name left visible where only the next sentence decides",
+        "collision": "Name left visible in a note that also names the condition",
+        "natural": "Name left visible in a free-form note",
+    }[row["context"]]
 
 
 def spread(rows):

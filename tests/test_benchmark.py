@@ -11,6 +11,7 @@ from eponymbench.lexicon import condition_spans, with_lexicon
 from eponymbench.natural import parse_natural
 from eponymbench.systems import Span
 from eponymbench.systems._token_classifier import word_spans
+from eponymbench.systems.qwen_zero_shot import marked_spans
 
 NOTES = load_notes()
 
@@ -89,6 +90,8 @@ def test_threshold_choice_respects_the_leak_limit():
     rows = [row("leak", 0.9), row("leak", 0.6), row("over", 0.7), row("over", 0.2)]
     assert score.choose_threshold(rows, max_leak=0.0) == 0.6
     assert score.choose_threshold(rows, max_leak=0.5) == 0.9
+    tied = [row("leak", 0.9), row("leak", 0.6), row("over", 0.0)]
+    assert score.choose_threshold(tied, max_leak=0.5) == 0.6
     assert score.choose_threshold([row("leak", 0.0), row("over", 0.2)], max_leak=0.0) is None
 
 
@@ -135,3 +138,9 @@ def test_every_result_quoted_in_prose_is_in_the_report():
     for name in ("README.md", "docs/writeup.md"):
         for number in re.findall(r"\d+\.\d%", (ROOT / name).read_text()):
             assert number in report, f"{name} quotes {number}, which the report does not contain"
+
+
+def test_marked_copy_maps_back_to_the_original_note():
+    text = "Ms. Graves has Graves disease. Seen by Dr. Fox."
+    reply = "Ms. [[Graves]] has Graves' disease. Seen by Dr. [[Amy Fox]]."
+    assert [(s.start, s.end) for s in marked_spans(text, reply)] == [(4, 10), (43, 46)]

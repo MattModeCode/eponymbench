@@ -38,6 +38,7 @@ eponymbench = "eponymbench.cli:main"
 
 [tool.ruff]
 line-length = 100
+extend-exclude = ["notebooks"]  # shell cells confuse the linter
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
