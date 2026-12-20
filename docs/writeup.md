@@ -20,7 +20,8 @@ Qwen3-4B with QLoRA. And Qwen3-4B with only a prompt, to show what the training 
 
 **Scoring.** A name leaks if any of its characters stays visible. A condition is over-scrubbed if any of
 its characters is removed. Any label counts as a removal. Intervals are 95% bootstrap intervals
-that resample eponyms. The threshold is 0.5 unless stated.
+that resample eponyms. The threshold is 0.5 unless stated. Fine-tuned
+models were trained five times with different seeds.
 
 ## Results
 
@@ -33,8 +34,8 @@ that resample eponyms. The threshold is 0.5 unless stated.
 | RoBERTa i2b2 | 8.3% | 28.2% | 8.0% | 20.0% | 24.4% |
 | OpenAI Privacy Filter | 16.7% | 38.9% | 52.0% | 20.0% | 8.9% |
 | Qwen3-4B, prompted | 44.4% | 13.5% | 52.0% | 3.3% | 4.4% |
-| Small encoder, fine-tuned | 0.4% | 2.4% | 8.0% | 30.0% | 100.0% |
-| Qwen3-4B, QLoRA | 0.0% | 14.3% | 0.0% | 6.7% | 98.9% |
+| Small encoder, fine-tuned (mean of 5 runs) | 0.1% | 4.4% | 4.8% | 28.0% | 100.0% |
+| Qwen3-4B, QLoRA (mean of 5 runs) | 0.0% | 5.6% | 4.0% | 3.3% | 98.2% |
 
 ![Leak and over-scrub by system](../reports/rates.png)
 
@@ -51,16 +52,19 @@ and RoBERTa show no clear difference.
 added leaks. All of that comes from notes with words such as "disease" or "PMH" beside the eponym. On
 ambiguous pairs and on free-form notes it changes nothing.
 
-**Fine-tuning works, and the generated test flatters it.** The small encoder looks almost solved on
-generated notes, with 0.4% leak and 2.4% over-scrub. On free-form notes it leaks 8.0% and over-scrubs
-30.0%. Qwen3-4B has the opposite profile. It over-scrubs 14.3% on generated notes, yet on free-form notes
-it leaks nothing and over-scrubs 6.7%. The training did this: with only a
-prompt, the same model leaks 44.4% on generated notes and 52.0% on free-form ones.
+**Fine-tuning works.** With only a prompt, Qwen3-4B leaks 44.4% of names on generated notes and 52.0% on
+free-form ones. After training it leaks 0.0% and 4.0%, averaged over five runs.
 
-**New eponyms were not the hard part. New sentences were.** On familiar frames Qwen3-4B over-scrubs 0.0%
-of conditions for eponyms it never saw. On held-out frames that rises to 25.0%. The worst frame, such as
-"Patient: Graves, David. PMH: Graves, gout.", reaches 88.9%. When unsure, it deletes. A benchmark that held out only
-the words would have missed this.
+**Generated notes cannot separate the two fine-tuned models. Free-form notes can.** On generated notes the
+small encoder over-scrubs 4.4% and Qwen3-4B 5.6%. On free-form notes it is 28.0% against 3.3%, and the
+runs do not overlap: 23.3% to 33.3% for the encoder, 0.0% to 6.7% for Qwen3-4B. Judged on generated notes
+alone, the small model would have looked like the better buy.
+
+**New eponyms were not the hard part. New sentences were.** On familiar frames neither model over-scrubs
+more than 0.9% in any run, for eponyms it never saw. On held-out frames the rate runs from 0.0% to 25.0%
+depending on the training seed. The frame that fails most is "Patient: Graves, David. PMH: Graves, gout."
+Holding out only the words would have hidden this, and a single training run would have given the wrong
+size.
 
 ## Recommended threshold policy
 
@@ -68,16 +72,17 @@ the words would have missed this.
 > among those that leak at most 1.0% of names. On a tie, take the lowest. If no threshold qualifies, do
 > not release that tool's output without human review.
 
-No public tool qualifies at any threshold. Both fine-tuned systems do, and at the chosen threshold neither
-leaks a name on the test or free-form notes. The price on free-form notes is 13.3% of diagnoses for
-Qwen3-4B and 60.0% for the small encoder. That gap is why the validation notes must look like the real
-ones: here they were generated, and the small encoder's threshold did not carry over.
+No public tool qualifies at any threshold. Both fine-tuned systems do. With the published weights, neither
+then leaks a name on the test or free-form notes. The price on free-form notes is 13.3% of diagnoses for
+Qwen3-4B and 60.0% for the small encoder. That is why the validation notes must look like the real ones:
+here they were generated, and the small encoder's threshold did not carry over.
 
 ## Limits
 
 - **Synthetic and short.** Real notes are longer and messier. None of these rates estimates performance on
   real records.
-- **The free-form set is small.** Zero leaks in 25 names still allows a true rate of up to 13.7%.
+- **The free-form set is small.** One name is worth 4.0 points, and zero leaks in 25 names still allows a true
+  rate of up to 13.7%.
 - **No clinician was involved.** The free-form notes were written by a language model, and a language model
   did the 100-note label check. Clinical plausibility is not modelled.
 - **The filter and the sentence frames have the same author,** so the filter's gain on generated notes is
@@ -86,7 +91,8 @@ ones: here they were generated, and the small encoder's threshold did not carry 
   1 for the fine-tuned systems. The policy numbers are therefore an illustration, not a clean test.
 - **Privacy Filter** is scored from its word probabilities, without its own span decoder. **Presidio** gives
   every spaCy entity the same score, so its threshold cannot really be tuned.
-- **One training run per model,** so run-to-run variation is not measured.
+- **Training runs differ a lot,** and the intervals cover only the choice of eponyms. The published weights are
+  the run set in the config, not the best one. For Qwen3-4B it over-scrubs generated notes the most of the five.
 
 ## Related work
 

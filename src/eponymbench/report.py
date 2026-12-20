@@ -8,7 +8,7 @@ os.environ["MPLBACKEND"] = "Agg"  # notebooks export a backend this environment 
 import matplotlib.pyplot as plt
 
 from . import ROOT, load_config, score
-from .cli import PREDICTIONS, load_notes
+from .cli import PREDICTIONS, REPLICATES, load_notes
 from .generate import read_jsonl
 
 REPORTS = ROOT / "reports"
@@ -67,6 +67,12 @@ class Report:
                 print(f"Skipping {path.stem}: {len(spans)} of {len(self.notes)} notes")
                 continue
             self.rows[path.stem] = score.collect(self.notes, spans)
+        held_out = [n for n in self.notes if n["split"] in ("test", "natural")]
+        self.extra_runs = defaultdict(dict)
+        for path in sorted(REPLICATES.glob("*-seed*.jsonl")):
+            system, seed = path.stem.split("-seed")
+            spans = {r["id"]: r["spans"] for r in read_jsonl(path)}
+            self.extra_runs[system][f"seed {seed}"] = score.collect(held_out, spans)
         order = list(NAMES)
         self.systems = sorted(
             self.rows, key=lambda s: (order.index(s) if s in order else len(order), s)
@@ -109,6 +115,30 @@ class Report:
             return [self.with_ci(leaks(rows)), self.with_ci(overs(rows))]
 
         return self.per_system(["Leak", "Over-scrub"], cells)
+
+    def training_runs(self):
+        """The published run of each fine-tuned system next to runs with other seeds."""
+        body = []
+        for s in filter(TUNED.__contains__, self.systems):
+            runs = {"published run": self.rows[s], **self.extra_runs[s]}
+            rates = {}
+            for run, rows in runs.items():
+                test, natural = (subset(rows, split=x) for x in ("test", "natural"))
+                picked = [
+                    *(leaks(test), overs(test), overs(subset(test, held_out_frame=False))),
+                    *(overs(subset(test, held_out_frame=True)), leaks(natural), overs(natural)),
+                ]
+                rates[run] = [score.rate(rows, self.at) for rows in picked]
+                rates[run].append(score.pairs_solved(test, self.at))
+                body.append([f"{self.name(s)}, {run}", *map(pct, rates[run])])
+            columns = list(zip(*rates.values(), strict=True))
+            body.append([f"**{self.name(s)}, mean**", *(pct(sum(c) / len(c)) for c in columns)])
+        header = [
+            *("Training run", "Leak", "Over-scrub", "Over-scrub, familiar frames"),
+            *("Over-scrub, held-out frames", "Free-form leak", "Free-form over-scrub"),
+            "Pairs solved",
+        ]
+        return table(header, body)
 
     def by_context(self):
         groups = [
@@ -291,6 +321,10 @@ def plot_rates(report, path):
                 ax.plot([low, high], [y + offset] * 2, color=color, lw=2, solid_capstyle="round")
                 ax.plot(value, y + offset, "o", color=color, ms=8, mec="white", mew=1.5,
                         label=label if y == 0 else None)  # fmt: skip
+                for rows in report.extra_runs[s].values():
+                    value = 100 * score.rate(pick(subset(rows, split=split)), report.at)
+                    ax.plot(value, y + offset * 2.2, "o", color="none", mec=color, ms=5, mew=1.2,
+                            alpha=0.8)  # fmt: skip
         style(ax)
         ax.grid(axis="x", color=GRID, lw=0.8)
         ax.set_xlim(-3, 103)
@@ -298,7 +332,9 @@ def plot_rates(report, path):
         ax.set_xlabel("% of mentions (95% interval)", color=MUTED, fontsize=9)
     axes[0].set_yticks(range(len(systems)), [report.name(s) for s in systems], color=INK)
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper left", ncol=2, frameon=False, fontsize=10)
+    handles.append(plt.Line2D([], [], ls="", marker="o", mfc="none", mec=MUTED, ms=5, mew=1.2))
+    labels.append("Other training runs")
+    fig.legend(handles, labels, loc="upper left", ncol=3, frameon=False, fontsize=10)
     fig.tight_layout(rect=(0, 0, 1, 0.93))
     fig.savefig(path, dpi=160, facecolor="white")
     plt.close(fig)
@@ -383,6 +419,13 @@ The set is small. Zero failures in {mentions["natural"][0]} name mentions still 
 of up to {pct(1 - 0.025 ** (1 / mentions["natural"][0]))} (exact 95% bound, if mentions were
 independent).
 
+## Variation between training runs
+
+The two fine-tuned systems again, trained with other seeds on the same data. Everywhere else in this
+report they stand for one run, the one whose weights are published, so differences smaller than the
+spread here mean little.
+
+{report.training_runs()}
 ## Moving the threshold
 
 ![Leak against over-scrub](curves.png)

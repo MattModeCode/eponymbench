@@ -1,6 +1,7 @@
 """LoRA fine-tuning on the train split. Resumes from the last checkpoint.
 
 python -m eponymbench.train qwen_lora
+python -m eponymbench.train qwen_lora --seed 1    # an extra run, to measure variation
 """
 
 import argparse
@@ -13,8 +14,8 @@ import torch
 from peft import LoraConfig, PeftModel, TaskType, get_peft_model, prepare_model_for_kbit_training
 
 from . import load_config, score
-from .cli import BENCHMARK
-from .generate import read_jsonl
+from .cli import BENCHMARK, REPLICATES, load_notes, predict_note
+from .generate import read_jsonl, write_jsonl
 from .tagger import CHECKPOINTS, LABELS, encode, load_base, make_predict
 
 
@@ -63,11 +64,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("key", help="model key in config.yaml")
     parser.add_argument("--max-steps", type=int, help="stop early, for a smoke test")
+    parser.add_argument("--seed", type=int, help="extra run: save its held-out predictions too")
     args = parser.parse_args()
     config = load_config()
     spec, settings = config["models"][args.key], config["training"]
-    torch.manual_seed(config["seed"])
-    folder = CHECKPOINTS / args.key
+    seed = config["seed"] if args.seed is None else args.seed
+    name = args.key if args.seed is None else f"{args.key}-seed{args.seed}"
+    torch.manual_seed(seed)
+    folder = CHECKPOINTS / name
     last = folder / "last"
 
     tokenizer, model = load_base(spec)
@@ -106,11 +110,11 @@ def main():
     order = []
     for epoch in range(spec["epochs"]):  # fixed in advance, so a resume sees the same batches
         index = list(range(len(examples)))
-        random.Random(f"{config['seed']}:{epoch}").shuffle(index)
+        random.Random(f"{seed}:{epoch}").shuffle(index)
         order += [index[i * size : (i + 1) * size] for i in range(per_epoch)]
 
     model.train()
-    started, log = time.time(), open(CHECKPOINTS / f"{args.key}.log", "a")
+    started, log = time.time(), open(CHECKPOINTS / f"{name}.log", "a")
     while step < total:
         rate = spec["learning_rate"] * min((step + 1) / 30, 1 - 0.9 * step / total)
         for group in optimizer.param_groups:
@@ -138,6 +142,10 @@ def main():
     shutil.rmtree(folder / "final", ignore_errors=True)
     model.save_pretrained(folder / "final")
     print(f"Saved {folder / 'final'}")
+    if args.seed is not None:
+        predict = make_predict(tokenizer, model, spec)
+        held_out = [n for n in load_notes() if n["split"] in ("test", "natural")]
+        write_jsonl(REPLICATES / f"{name}.jsonl", [predict_note(n, predict) for n in held_out])
 
 
 if __name__ == "__main__":

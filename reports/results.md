@@ -53,6 +53,27 @@ The set is small. Zero failures in 25 name mentions still allows a true rate
 of up to 13.7% (exact 95% bound, if mentions were
 independent).
 
+## Variation between training runs
+
+The two fine-tuned systems again, trained with other seeds on the same data. Everywhere else in this
+report they stand for one run, the one whose weights are published, so differences smaller than the
+spread here mean little.
+
+| Training run | Leak | Over-scrub | Over-scrub, familiar frames | Over-scrub, held-out frames | Free-form leak | Free-form over-scrub | Pairs solved |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Small encoder, fine-tuned, published run | 0.4% | 2.4% | 0.0% | 4.2% | 8.0% | 30.0% | 100.0% |
+| Small encoder, fine-tuned, seed 1 | 0.0% | 9.5% | 0.0% | 16.7% | 4.0% | 30.0% | 100.0% |
+| Small encoder, fine-tuned, seed 2 | 0.0% | 0.8% | 0.0% | 1.4% | 4.0% | 23.3% | 100.0% |
+| Small encoder, fine-tuned, seed 3 | 0.0% | 3.6% | 0.0% | 6.2% | 8.0% | 33.3% | 100.0% |
+| Small encoder, fine-tuned, seed 4 | 0.0% | 6.0% | 0.0% | 10.4% | 0.0% | 23.3% | 100.0% |
+| **Small encoder, fine-tuned, mean** | 0.1% | 4.4% | 0.0% | 7.8% | 4.8% | 28.0% | 100.0% |
+| Qwen3-4B, QLoRA, published run | 0.0% | 14.3% | 0.0% | 25.0% | 0.0% | 6.7% | 98.9% |
+| Qwen3-4B, QLoRA, seed 1 | 0.0% | 0.0% | 0.0% | 0.0% | 8.0% | 3.3% | 100.0% |
+| Qwen3-4B, QLoRA, seed 2 | 0.0% | 2.4% | 0.9% | 3.5% | 4.0% | 0.0% | 96.7% |
+| Qwen3-4B, QLoRA, seed 3 | 0.0% | 1.6% | 0.0% | 2.8% | 8.0% | 0.0% | 100.0% |
+| Qwen3-4B, QLoRA, seed 4 | 0.0% | 9.9% | 0.0% | 17.4% | 0.0% | 6.7% | 95.6% |
+| **Qwen3-4B, QLoRA, mean** | 0.0% | 5.6% | 0.2% | 9.7% | 4.0% | 3.3% | 98.2% |
+
 ## Moving the threshold
 
 ![Leak against over-scrub](curves.png)
