@@ -1,11 +1,10 @@
 """Build reports/ from the saved predictions: tables, curves and failure examples."""
 
 import json
+import os
 from collections import defaultdict
 
-import matplotlib
-
-matplotlib.use("Agg")
+os.environ["MPLBACKEND"] = "Agg"  # notebooks export a backend this environment does not have
 import matplotlib.pyplot as plt
 
 from . import ROOT, load_config, score
