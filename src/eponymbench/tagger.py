@@ -8,7 +8,7 @@ from transformers import AutoModelForTokenClassification, AutoTokenizer, BitsAnd
 
 from . import ROOT
 from .systems import Span
-from .systems._token_classifier import best_device, word_spans
+from .systems._token_classifier import best_device, in_pieces, word_spans
 
 LABELS = ["OTHER", "NAME", "CLINICAL"]
 KEEP = {"OTHER", "CLINICAL"}  # every other label means: remove this text
@@ -65,7 +65,7 @@ def make_predict(tokenizer, model, spec):
         found = logits.float().softmax(-1)[:, remove].tolist()
         return word_spans(text, offsets, [(1 - sum(p), *p) for p in found], names)
 
-    return predict
+    return predict if spec["repeat_input"] else in_pieces(tokenizer, predict)
 
 
 def load_tuned(key):

@@ -7,6 +7,8 @@ import pytest
 from eponymbench import load_config
 from eponymbench.generate import read_jsonl
 from eponymbench.score import LEAK, OVER, failed
+from eponymbench.systems import Span
+from eponymbench.systems._token_classifier import in_pieces
 from eponymbench.train import batches
 from eponymbench.v2 import patterns
 from eponymbench.v2.data import LOCAL, gold, load_set, mask, training_notes
@@ -95,3 +97,19 @@ def test_batches_cover_every_note_once_and_repeat():
     assert order == batches(lengths, 4, "s", bucket=True)
     flat = [i for b in order for i in b]
     assert len(order) == 100 and len(set(flat)) == 400
+
+
+def test_long_notes_are_read_in_pieces():
+    def tokenizer(text, **_):
+        return {"offset_mapping": [m.span() for m in re.finditer(r"\S+", text)]}
+
+    seen = []
+
+    def predict(text):
+        seen.append(text)
+        return [Span(*m.span(), "NAME", 1.0) for m in re.finditer("Graves", text)]
+
+    text = "Seen by Graves today. " * 300
+    spans = in_pieces(tokenizer, predict, limit=50)(text)
+    assert "".join(seen) == text and max(len(s.split()) for s in seen) <= 50
+    assert len(spans) == 300 and {text[s.start : s.end] for s in spans} == {"Graves"}

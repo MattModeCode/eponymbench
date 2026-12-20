@@ -32,6 +32,8 @@ def example(tokenizer, note, spec):
         hit = [s["label"] for s in note["spans"] if s["start"] < end and s["end"] > begin]
         label = hit[0] if hit else "OTHER"
         labels.append(-100 if label == "IGNORE" else known.index(label))
+    if not spec["repeat_input"]:  # the encoder reads at most 512 tokens
+        ids, labels = ids[:512], labels[:512]
     return ids, labels
 
 
@@ -93,14 +95,17 @@ def main():
     torch.manual_seed(seed)
     folder = CHECKPOINTS / name
     last = folder / "last"
+    second = "labels" in spec  # version 2
+    trained = second and (folder / "final").exists()  # stopped while predicting: do only that
 
     tokenizer, model = load_base(spec)
     if spec["four_bit"]:
         model = prepare_model_for_kbit_training(
             model, activation_checkpointing_kwargs={"use_reentrant": False}
         )
-    if last.exists():
-        model = PeftModel.from_pretrained(model, last, is_trainable=True)
+    if trained or last.exists():
+        start = folder / "final" if trained else last
+        model = PeftModel.from_pretrained(model, start, is_trainable=True)
     else:
         lora = LoraConfig(
             task_type=TaskType.TOKEN_CLS,
@@ -115,13 +120,12 @@ def main():
     trainable = [p for p in model.parameters() if p.requires_grad]
     optimizer = torch.optim.AdamW(trainable, lr=spec["learning_rate"], weight_decay=0.01)
     step = 0
-    if last.exists():
+    if last.exists() and not trained:
         state = torch.load(last / "state.pt", map_location=model.device)
         optimizer.load_state_dict(state["optimizer"])
         step = state["step"]
         print(f"Resuming at step {step}")
 
-    second = "labels" in spec  # version 2
     notes = v2.training_notes() if second else read_jsonl(BENCHMARK / "train.jsonl")
     validation = read_jsonl(BENCHMARK / "validation.jsonl")
     examples = [example(tokenizer, n, spec) for n in notes]
@@ -134,7 +138,7 @@ def main():
 
     model.train()
     started, log = time.time(), open(CHECKPOINTS / f"{name}.log", "a")
-    while step < total:
+    while step < total and not trained:
         rate = spec["learning_rate"] * min((step + 1) / 30, 1 - 0.9 * step / total)
         for group in optimizer.param_groups:
             group["lr"] = rate
@@ -158,9 +162,10 @@ def main():
         if step % settings["checkpoint_every"] == 0:
             save(last, model, optimizer, step)
 
-    shutil.rmtree(folder / "final", ignore_errors=True)
-    model.save_pretrained(folder / "final")
-    print(f"Saved {folder / 'final'}")
+    if not trained:
+        shutil.rmtree(folder / "final", ignore_errors=True)
+        model.save_pretrained(folder / "final")
+        print(f"Saved {folder / 'final'}")
     if second:
         sets = ["validation"] if args.trial else v2.SETS
         v2.save_predictions(name, make_predict(tokenizer, model, spec), sets)

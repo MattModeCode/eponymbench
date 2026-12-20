@@ -58,10 +58,11 @@ def load():
             return_tensors="pt",
             return_dict=True,
         ).to(device)
+        longest = max(600, batch["input_ids"].shape[1] * 4 // 3)  # room to copy a long note
         # the reply is mostly a copy of the note, so guessing ahead from the prompt is much faster
         # and, with greedy decoding, gives the same text
         output = model.generate(
-            **batch, do_sample=False, max_new_tokens=600, prompt_lookup_num_tokens=10,
+            **batch, do_sample=False, max_new_tokens=longest, prompt_lookup_num_tokens=10,
             temperature=None, top_p=None, top_k=None,
         )  # fmt: skip
         reply = tokenizer.decode(output[0, batch["input_ids"].shape[1] :], skip_special_tokens=True)
