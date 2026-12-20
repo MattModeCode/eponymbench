@@ -2,9 +2,10 @@
 
 Version 1 asked whether a tool can tell Mr. Graves from Graves disease. Version 2 widens that to six
 kinds of clash, every identifier in a note, published case reports and real emergency notes. Version 1
-is unchanged and still has its own [datasheet](../benchmark/README.md).
+is unchanged and still has its own [datasheet](https://github.com/MattModeCode/eponymbench/blob/main/data/benchmark/README.md).
 
-The pass marks and scoring rules were fixed in [PROTOCOL.md](PROTOCOL.md) before any model was trained.
+The pass marks and scoring rules were fixed in [PROTOCOL.md](PROTOCOL.md) before any model was trained. The
+[write-up](https://github.com/MattModeCode/eponymbench/blob/main/docs/writeup_v2.md) says which ones were met.
 
 ## Contents
 
@@ -58,7 +59,7 @@ Bare years, weekdays, states, countries and family words are not identifiers her
 Harbor list.
 
 Labels come from the generator. 82 test notes were read against theirs and none was wrong. See
-[the audit](../../docs/label_audit_v2.md).
+[the audit](https://github.com/MattModeCode/eponymbench/blob/main/docs/label_audit_v2.md).
 
 ## Sources
 
