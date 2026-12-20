@@ -134,10 +134,19 @@ def test_a_new_system_is_one_file(tmp_path, monkeypatch):
 
 
 def test_every_result_quoted_in_prose_is_in_the_report():
-    reported = set(re.findall(r"\d+\.\d+", (ROOT / "reports" / "results.md").read_text()))
-    for name in ("README.md", "docs/writeup.md"):
-        quoted = set(re.findall(r"\d+\.\d+(?=%| points)", (ROOT / name).read_text()))
-        assert quoted and not quoted - reported, f"{name} quotes {quoted - reported}"
+    reported = {
+        v: set(re.findall(r"\d+\.\d+", (ROOT / "reports" / v / "results.md").read_text()))
+        for v in ("", "v2")
+    }
+    second, first = (ROOT / "README.md").read_text().split("## Version 1\n")
+    texts = [("", first), ("v2", second)]
+    for version, name in (("", "writeup.md"), ("v2", "writeup_v2.md")):
+        texts.append((version, (ROOT / "docs" / name).read_text()))
+    for version, text in texts:
+        quoted = set(re.findall(r"\d+\.\d+(?=%| points)", text))
+        assert quoted and not quoted - reported[version], (
+            f"{text[:60]}: {quoted - reported[version]}"
+        )
 
 
 def test_marked_copy_maps_back_to_the_original_note():

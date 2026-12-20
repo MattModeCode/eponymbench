@@ -4,6 +4,7 @@ python -m eponymbench.v2.report
 """
 
 import json
+import re
 from collections import defaultdict
 from functools import cache
 
@@ -29,6 +30,13 @@ OTHERS = {k: v for k, v in NAMES.items() if k not in ("encoder_lora", "qwen_lora
 OTHERS |= {"encoder_lora": "Small encoder, version 1", "qwen_lora": "Qwen3-4B, version 1"}
 NAMES_ONLY = {"qwen_zero_shot", "encoder_lora", "qwen_lora"}
 CLASHES = list(dict.fromkeys(KINDS.values()))
+# wordings that only test notes use: the label they hold, and the text just before it
+UNSEEN = {
+    "Any questions, page **Fox**.": ("NAME", r"\bpage $"),
+    "His mother died at **94**.": ("AGE", r"\bdied at $"),
+    "Amy Fox, **Elm Hospital**, 3 May 2024": ("ORG", r"\n[^\n]+, $"),
+    "Was an inpatient at **Elm Hospital** until May 3.": ("ORG", r"\binp\w+ at $"),
+}
 SET_NAMES = dict(
     generated="New generated notes", case="Case reports", ecream="Real emergency notes"
 )
@@ -116,6 +124,31 @@ def worst_patterns(key, kind, n=10):
                   for (p, held), v in worst if sum(v)])  # fmt: skip
 
 
+def unseen_wording(key):
+    """How much of each identifier type's misses come from a few wordings absent from training."""
+    tally = defaultdict(list)
+    for run in runs(key):
+        for r, note in zip_rows(run):
+            before = note["text"][: r["start"]]
+            where = [w for w, (label, cue) in UNSEEN.items()
+                     if label == r["label"] and re.search(cue, before, re.I)]  # fmt: skip
+            tally[where[0] if where else f"{r['label']}, every other wording"].append(failed(r, AT))
+    rows = [*UNSEEN, *(f"{k}, every other wording" for k in ("NAME", "AGE", "ORG"))]
+    n = len(runs(key))
+    return [(w, len(tally[w]) // n, pct(sum(tally[w]) / len(tally[w]))) for w in rows]
+
+
+def unseen_section(keys):
+    columns = [unseen_wording(k) for k in keys]
+    return table(
+        ["Wording", "Mentions", *(label(k) for k in keys)],
+        [
+            [same[0][0], same[0][1], *(rate for *_, rate in same)]
+            for same in zip(*columns, strict=True)
+        ],
+    )
+
+
 def zip_rows(run):
     notes = {n["id"]: n for n in notes_of("generated")}
     return [(r, notes[r["note"]]) for r in collect(notes.values(), read(run, "generated"))]
@@ -199,6 +232,11 @@ removed is the share of ordinary words lost.
 {grid([("Clash names left", ("generated", "clash names")), ("Ordinary names left", ("generated", "ordinary names")),
        ("Terms removed, new sentences", ("generated", "new sentences")), ("Terms removed, known sentences", ("generated", "known sentences")),
        ("Pairs solved", ("generated", "pairs")), ("Other words removed, real notes", ("ecream", "words"))])}
+## Wordings missing from training
+
+Share of identifiers left in. The part in bold is the one that should go. Each row counts all ten runs.
+
+{unseen_section(tuned)}
 ## Version 1 test set
 
 {grid([(k.capitalize(), ("version1", k)) for k in ("test leak", "test over", "natural leak", "natural over")], tuned)}

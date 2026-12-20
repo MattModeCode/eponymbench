@@ -8,6 +8,66 @@ EponymBench measures both mistakes on the same words:
 - **Leak:** the patient's surname stays in the note.
 - **Over-scrub:** the diagnosis is deleted as if it were a name.
 
+## Version 2
+
+Version 2 covers 406 clashes of six kinds, from Graves disease and the Foley catheter to brown sputum. It also
+scores every other identifier, and it tests on published case reports and 712 real emergency notes. Each
+version 2 model was trained ten times, and its row is the mean.
+
+<!-- table -->
+
+Lower is better. The real notes are [eCREAM](https://huggingface.co/datasets/CLEF-eHealth/eCREAM-de_identification-EN)
+records, translated from Italian, with names already replaced by their authors. They hold only 74 names, so one
+missed name is worth more than a point. They were never trained on.
+
+![Names left in and medical terms removed, per system](reports/v2/rates.png)
+
+**What works.** Qwen3-4B leaves 0.9% of names in the generated notes and 1.6% in the real ones. It removes at most
+1.1% of any kind of medical term, including anatomy, which it never trained on.
+
+**What does not.** The [pass marks](data/v2/PROTOCOL.md) were fixed before training. Qwen3-4B meets 15 of 21 and
+the small encoder 12. Qwen3-4B misses these:
+
+- **Hospital names:** 18.6% stay in the generated notes and 34.2% in the real ones.
+- **Ages of 90 and over:** 70.2% stay. All of those are in one sentence it never trained on, "His mother died at 94."
+- **Version 1's test:** it leaves 2.4% of the names there, and version 1's model left 0.0%.
+
+So this is not a general de-identifier. It handles names and medical terms well, and new wordings still catch it
+out. The [version 2 write-up](docs/writeup_v2.md) explains why, and the [report](reports/v2/results.md) has every run.
+
+### Use the model
+
+```bash
+git clone https://github.com/MattModeCode/eponymbench && cd eponymbench
+uv run hf download MattModeCode/eponymbench-adapters --include 'qwen_lora_v2/final/*' --local-dir checkpoints
+```
+
+```python
+from eponymbench.tagger import load_tuned
+
+note = "Mr. Graves has Graves disease. Seen by Dr. Foley, who placed a Foley catheter."
+for span in reversed(load_tuned("qwen_lora_v2")(note)):
+    if span.score >= 0.5:
+        note = f"{note[:span.start]}[{span.label}]{note[span.end:]}"
+print(note)
+```
+
+Run it with `uv run python`. `encoder_lora_v2` is the small model and needs no GPU. **A person must still check
+the output before any real note is shared.**
+
+### Rebuild the version 2 report
+
+```bash
+uv run python -m eponymbench.v2.report    # from the published predictions, no GPU
+./scripts/train_v2.sh                     # all 20 training runs, about 10 hours on an M5 Pro
+```
+
+Training needs the notes built from outside sources first. See [data/v2](data/v2/README.md#rebuild).
+
+## Version 1
+
+Version 1 asks the question for 60 eponyms, in short generated notes and 50 free-form ones. It scores names only.
+
 | System | Leak, generated | Over-scrub, generated | Leak, free-form | Over-scrub, free-form | Ambiguous pairs solved |
 |---|---:|---:|---:|---:|---:|
 | Presidio | 7.1% | 80.2% | 24.0% | 66.7% | 2.2% |
@@ -29,7 +89,7 @@ training run and the full tables.
 
 Solid markers for the fine-tuned models are the run whose weights are published.
 
-## What it shows
+### What it shows
 
 - No public tool is safe on this problem. Presidio erases 80.2% of the diagnoses, and the Stanford model
   leaks 25.8% of the names.
@@ -94,7 +154,8 @@ tool would remove, whatever it calls it. `score` is its confidence, or 1.0 if it
 
 - Dataset and datasheet: [MattModeCode/eponymbench](https://huggingface.co/datasets/MattModeCode/eponymbench),
   the same files as [data/benchmark](data/benchmark).
-- LoRA adapters: [MattModeCode/eponymbench-adapters](https://huggingface.co/MattModeCode/eponymbench-adapters).
+- Version 2 notes: the `v2` configuration of the same dataset, and [data/v2](data/v2).
+- LoRA adapters for both versions: [MattModeCode/eponymbench-adapters](https://huggingface.co/MattModeCode/eponymbench-adapters).
 
 ```bash
 uv run hf download MattModeCode/eponymbench-adapters --include '*/final/*' --local-dir checkpoints
@@ -111,14 +172,17 @@ uv run hf download MattModeCode/eponymbench-adapters --include '*/final/*' --loc
 | `src/eponymbench/score.py`, `report.py` | matching, intervals, tables, charts, failure examples |
 | `src/eponymbench/train.py`, `tagger.py` | LoRA fine-tuning and inference |
 | `docs/label_audit.md` | the 100-note label check |
+| `data/v2/`, `src/eponymbench/v2/` | version 2: data, locked pass marks, generator, scoring and report |
 
 ## Limits
 
-All notes are invented, short and in English. No clinician reviewed them, and the free-form notes were
-written by a language model. A good score here does not make a tool safe for real records. The
-[write-up](docs/writeup.md#limits) and the [datasheet](data/benchmark/README.md) say more.
+Everything is in English, and no clinician reviewed any of it. Version 1's notes are invented and short, and its
+free-form notes were written by a language model. Version 2's real notes are few. A good score here does not make
+a tool safe for real records. The write-ups ([version 1](docs/writeup.md#limits), [version 2](docs/writeup_v2.md#limits))
+and datasheets ([version 1](data/benchmark/README.md), [version 2](data/v2/README.md)) say more.
 
 ## Licence
 
-MIT for the code and data. Condition names were checked against MeSH, courtesy of the US National Library
+MIT for the code, the generated notes and version 1's data. Version 2's outside sources keep their own licences,
+listed in [data/v2](data/v2/README.md#sources). Condition names were checked against MeSH, courtesy of the US National Library
 of Medicine, which does not endorse this project. Each model keeps its own licence.
