@@ -1,18 +1,40 @@
-# EponymBench
+<div align="center">
+  <h1>EponymBench</h1>
+  <p>A benchmark for clinical de-identification when patient names double as medical terms.</p>
+  <p>
+    <a href="docs/writeup_v2.md">Study</a> ·
+    <a href="reports/v2/results.md">Results</a> ·
+    <a href="data/v2/README.md">Dataset</a> ·
+    <a href="data/v2/PROTOCOL.md">Protocol</a> ·
+    <a href="https://huggingface.co/MattModeCode/eponymbench-adapters">Adapters</a>
+  </p>
+</div>
 
-Graves is a disease. Mr. Graves is a patient. A clinical de-identification tool has to delete one and
-keep the other, and most tools get this wrong.
+```diff
+- Mr. Graves has Graves disease. Dr. Foley placed a Foley catheter.
++ Mr. [NAME] has Graves disease. Dr. [NAME] placed a Foley catheter.
+```
 
-EponymBench measures both mistakes on the same words:
+The first *Graves* identifies a patient. The second names a disease. EponymBench measures both **leaks** (names left behind) and **over-scrubbing** (medical terms removed). A pair counts as solved only when the system handles both uses correctly.
 
-- **Leak:** the patient's surname stays in the note.
-- **Over-scrub:** the diagnosis is deleted as if it were a name.
+## Reproduce the results
 
-## Version 2
+With [uv](https://docs.astral.sh/uv/) and Python 3.12 or later, rebuild the version 2 report from published predictions on a CPU.
 
-Version 2 covers 406 clashes of six kinds, from Graves disease and the Foley catheter to brown sputum. It also
-scores every other identifier, and it tests on published case reports and 712 real emergency notes. Each
-version 2 model was trained ten times, and its row is the mean.
+```sh
+git clone https://github.com/MattModeCode/eponymbench
+cd eponymbench
+uv run python -m eponymbench.v2.report
+```
+
+## Version 2 results
+
+The benchmark covers 406 ambiguous terms across six categories. It tests generated notes, published case reports and 712 translated emergency notes. Each version 2 model row averages ten training runs.
+
+![Names left in and medical terms removed, per system](reports/v2/rates.png)
+
+<details>
+<summary>Compare all nine systems</summary>
 
 | System | Names left, generated | Terms removed, generated | Names left, real | Terms removed, real | Pairs solved |
 |---|---:|---:|---:|---:|---:|
@@ -31,13 +53,17 @@ stays. The real notes are [eCREAM](https://huggingface.co/datasets/CLEF-eHealth/
 records, translated from Italian, with names already replaced by their authors. They hold only 74 names, so one
 missed name is worth more than a point. They were never trained on.
 
-![Names left in and medical terms removed, per system](reports/v2/rates.png)
+</details>
 
-**What works.** Qwen3-4B leaves 0.9% of names in the generated notes and 1.6% in the real ones. It removes at most
-1.1% of any kind of medical term, including anatomy, which it never trained on. Version 1's Qwen3-4B removes
-45.5% of the terms in the same notes.
+Qwen3-4B solved **97.8%** of matched pairs with the version 2 adapter, up from **19.2%** with the version 1 adapter. On generated notes, the proportion of medical terms it removed fell from 45.5% to 0.7%. The removal rate stayed at or below 1.1% in every medical category, including anatomy, which was absent from training.
 
-**What does not.** The [pass marks](data/v2/PROTOCOL.md) were fixed before training. Qwen3-4B meets 15 of 21 and
+> [!WARNING]
+> These models are experimental. The best model met only 15 of 21 [predefined criteria](data/v2/PROTOCOL.md). The real notes contain just 74 replacement names. New wording can still expose identifiers. Review every output before sharing clinical text.
+
+<details>
+<summary>Failure cases and missed criteria</summary>
+
+The [pass marks](data/v2/PROTOCOL.md) were fixed before training. Qwen3-4B meets 15 of 21 and
 the small encoder 12. Qwen3-4B misses these:
 
 - **Hospital names:** 18.6% stay in the generated notes and 34.2% in the real ones.
@@ -45,13 +71,13 @@ the small encoder 12. Qwen3-4B misses these:
 - **Version 1's notes:** it leaves 2.4% of the names in that test and 7.6% in the free-form notes, where version 1's
   model left 0.0% and 4.0%. It also removes 6.3% of the free-form terms, up from 3.3%.
 
-So this is not a general de-identifier. It handles names and medical terms well, and new wordings still catch it
-out. The [version 2 write-up](docs/writeup_v2.md) explains why, and the [report](reports/v2/results.md) has every run.
+</details>
 
-### Use the model
+## Use the model
 
-```bash
-git clone https://github.com/MattModeCode/eponymbench && cd eponymbench
+From the checkout, download the version 2 adapter.
+
+```sh
 uv run hf download MattModeCode/eponymbench-adapters --include 'qwen_lora_v2/final/*' --local-dir checkpoints
 ```
 
@@ -68,18 +94,16 @@ print(note)
 Run it with `uv run python`. `encoder_lora_v2` is the small model and needs no GPU. **A person must still check
 the output before any real note is shared.**
 
-### Rebuild the version 2 report
+## Training
 
-```bash
-uv run python -m eponymbench.v2.report    # from the published predictions, no GPU
-./scripts/train_v2.sh                     # all 20 training runs, about 10 hours on an M5 Pro
-```
-
-Training needs the notes built from outside sources first. See [data/v2](data/v2/README.md#rebuild).
+[Rebuild the source data](data/v2/README.md#rebuild) before running `./scripts/train_v2.sh`. All 20 training runs took about 10 hours on an M5 Pro.
 
 ## Version 1
 
-Version 1 asks the question for 60 eponyms, in short generated notes and 50 free-form ones. It scores names only.
+The original benchmark scores names across 60 eponyms in short generated notes and 50 free-form notes. See the [paper](docs/writeup.pdf), [results](reports/results.md) and [failure examples](reports/failures.md).
+
+<details>
+<summary>Original results and interpretation</summary>
 
 | System | Leak, generated | Over-scrub, generated | Leak, free-form | Over-scrub, free-form | Ambiguous pairs solved |
 |---|---:|---:|---:|---:|---:|
@@ -118,7 +142,12 @@ Solid markers for the fine-tuned models are the run whose weights are published.
 The two-page [write-up](docs/writeup.md) ([PDF](docs/writeup.pdf)) has the method, limits and a recommended threshold policy.
 [reports/failures.md](reports/failures.md) has ten failures per system, grouped by cause.
 
-## Get the table
+</details>
+
+<details>
+<summary>Reproduce version 1 or add a system</summary>
+
+### Get the table
 
 You need [uv](https://docs.astral.sh/uv/). This scores the published predictions, with no GPU:
 
@@ -130,7 +159,7 @@ To rebuild the dataset and every prediction, run `./reproduce.sh`. It downloads 
 Apple silicon Mac is strongly advised. To do it on a free Colab T4, open
 [the notebook](https://colab.research.google.com/github/MattModeCode/eponymbench/blob/main/notebooks/eponymbench_colab.ipynb).
 
-## Commands
+### Commands
 
 ```bash
 uv run eponymbench generate                            # write data/benchmark; same seed, same bytes
@@ -145,7 +174,7 @@ uv run pytest
 `run` saves as it goes and resumes where it stopped. `score` leaves out any system that has not covered
 every note. Settings are in [config.yaml](config.yaml).
 
-## Add a system
+### Add a system
 
 Add one file, `src/eponymbench/systems/my_tool.py`:
 
@@ -163,6 +192,8 @@ def load():
 Then run `uv run eponymbench run --system my_tool` and `uv run eponymbench score`. Return every span your
 tool would remove, whatever it calls it. `score` is its confidence, or 1.0 if it has none.
 
+</details>
+
 ## Data and weights
 
 - Dataset and datasheet: [MattModeCode/eponymbench](https://huggingface.co/datasets/MattModeCode/eponymbench),
@@ -174,7 +205,8 @@ tool would remove, whatever it calls it. `score` is its confidence, or 1.0 if it
 uv run hf download MattModeCode/eponymbench-adapters --include '*/final/*' --local-dir checkpoints
 ```
 
-## How it is built
+<details>
+<summary>Repository layout</summary>
 
 | Path | What it does |
 |---|---|
@@ -187,6 +219,8 @@ uv run hf download MattModeCode/eponymbench-adapters --include '*/final/*' --loc
 | `docs/label_audit.md` | the 100-note label check |
 | `data/v2/`, `src/eponymbench/v2/` | version 2: data, locked pass marks, generator, scoring and report |
 
+</details>
+
 ## Limits
 
 Everything is in English, and no clinician reviewed any of it. Version 1's notes are invented and short, and its
@@ -196,6 +230,6 @@ and datasheets ([version 1](data/benchmark/README.md), [version 2](data/v2/READM
 
 ## Licence
 
-MIT for the code, the generated notes and version 1's data. Version 2's outside sources keep their own licences,
+[MIT](LICENSE) for the code, the generated notes and version 1's data. Version 2's outside sources keep their own licences,
 listed in [data/v2](data/v2/README.md#sources). Condition names were checked against MeSH, courtesy of the US National Library
 of Medicine, which does not endorse this project. Each model keeps its own licence.
